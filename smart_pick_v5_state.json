@@ -1,28 +1,48 @@
 {
   "Active": {
-    "Ticker": "MSFT",
+    "Ticker": "AAPL",
     "Direction": "LONG",
-    "EntryPrice": 520.35,
-    "CurrentPrice": 520.35,
+    "EntryPrice": 350.95,
+    "CurrentPrice": 350.95,
     "CurrentReturn": 0.0,
-    "OpenedAt": "2026-11-11T15:35:48.6283441Z",
+    "OpenedAt": "2026-12-02T15:36:48.481477Z",
     "TargetPct": 3.5,
     "StopPct": 2.0,
     "MaxDays": 7,
     "EntryRegime": "SIDEWAYS",
-    "Thesis": "LONG MSFT (TECH) macro=GREEN regime=SIDEWAYS score 0.15 from 6 signals",
+    "Thesis": "LONG AAPL (TECH) macro=GREEN regime=SIDEWAYS score 0.13 from 4 signals",
     "SourceScanners": [
       "ADAPTIVE__chameleon",
       "KESTREL__kestrel",
       "SCALPER__scalp",
-      "STOCKS_NEWSCANNER__altdata",
-      "STOCKS_ONEPERCENT__onepct",
-      "STOCKS_SENTIMENT_V5__sentiment_v5"
+      "STOCKS_NEWSCANNER__altdata"
     ],
     "MacroRegimeAtEntry": "GREEN",
     "MacroSizeMult": 1.0
   },
   "History": [
+    {
+      "Ticker": "MSFT",
+      "Direction": "LONG",
+      "EntryPrice": 520.35,
+      "ExitPrice": 505.293,
+      "FinalReturn": -2.89,
+      "OpenedAt": "2026-11-11T15:35:48.6283441Z",
+      "ClosedAt": "2026-11-17T15:36:08.6059347Z",
+      "EntryRegime": "SIDEWAYS",
+      "Status": "STOPPED",
+      "Thesis": "LONG MSFT (TECH) macro=GREEN regime=SIDEWAYS score 0.15 from 6 signals",
+      "SourceScanners": [
+        "ADAPTIVE__chameleon",
+        "KESTREL__kestrel",
+        "SCALPER__scalp",
+        "STOCKS_NEWSCANNER__altdata",
+        "STOCKS_ONEPERCENT__onepct",
+        "STOCKS_SENTIMENT_V5__sentiment_v5"
+      ],
+      "MacroRegimeAtEntry": "GREEN",
+      "MacroSizeMult": 1.0
+    },
     {
       "Ticker": "ABBV",
       "Direction": "LONG",
@@ -106,6 +126,7 @@
     "AMD": "2026-08-17T15:25:08.5490215Z",
     "MRK": "2026-08-24T15:25:11.3003841Z",
     "AMAT": "2026-09-01T15:27:56.4470252Z",
-    "ABBV": "2026-09-09T15:34:49.6663622Z"
+    "ABBV": "2026-09-09T15:34:49.6663622Z",
+    "MSFT": "2026-11-22T15:36:08.6060394Z"
   }
 }
