@@ -1,24 +1,42 @@
 {
   "Active": {
-    "Ticker": "ISRG",
+    "Ticker": "NYT",
     "Direction": "LONG",
-    "EntryPrice": 448.08,
-    "CurrentPrice": 448.08,
+    "EntryPrice": 70.175,
+    "CurrentPrice": 70.175,
     "CurrentReturn": 0.0,
-    "OpenedAt": "2026-11-11T15:35:40.9305053Z",
+    "OpenedAt": "2026-12-02T15:36:40.9025316Z",
     "TargetPct": 3.5,
     "StopPct": 2.0,
     "MaxDays": 7,
     "EntryRegime": "SIDEWAYS",
-    "Thesis": "LONG ISRG (HC) macro=GREEN regime=SIDEWAYS score 0.36 from 2 signals",
+    "Thesis": "LONG NYT (OTHER) macro=GREEN regime=SIDEWAYS score 0.44 from 2 signals",
     "SourceScanners": [
-      "ADAPTIVE__chameleon",
-      "STOCKS_ONEPERCENT__onepct"
+      "STOCKS_NEWSCANNER__altdata",
+      "STOCKS_SENTIMENT_V5__sentiment_v5"
     ],
     "MacroRegimeAtEntry": "GREEN",
     "MacroSizeMult": 1.0
   },
   "History": [
+    {
+      "Ticker": "ISRG",
+      "Direction": "LONG",
+      "EntryPrice": 448.08,
+      "ExitPrice": 437.775,
+      "FinalReturn": -2.3,
+      "OpenedAt": "2026-11-11T15:35:40.9305053Z",
+      "ClosedAt": "2026-11-17T15:36:06.1677951Z",
+      "EntryRegime": "SIDEWAYS",
+      "Status": "STOPPED",
+      "Thesis": "LONG ISRG (HC) macro=GREEN regime=SIDEWAYS score 0.36 from 2 signals",
+      "SourceScanners": [
+        "ADAPTIVE__chameleon",
+        "STOCKS_ONEPERCENT__onepct"
+      ],
+      "MacroRegimeAtEntry": "GREEN",
+      "MacroSizeMult": 1.0
+    },
     {
       "Ticker": "CSCO",
       "Direction": "LONG",
@@ -500,6 +518,7 @@
     "CRM": "2026-09-02T15:27:55.6927853Z",
     "JNJ": "2026-09-08T15:29:06.1932321Z",
     "MNST": "2026-09-19T15:33:44.0009422Z",
-    "CSCO": "2026-10-07T15:26:20.2505543Z"
+    "CSCO": "2026-10-07T15:26:20.2505543Z",
+    "ISRG": "2026-11-22T15:36:06.1679157Z"
   }
 }
