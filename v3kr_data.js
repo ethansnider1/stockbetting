@@ -1,5 +1,5 @@
 window.V3KR_DATA = {
-  "generatedAt": "2026-12-01T15:36:41Z",
+  "generatedAt": "2026-12-02T15:36:56Z",
   "totalClosed": 0,
   "totalOpen": 0,
   "winRate": 0.0,
