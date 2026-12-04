@@ -1,24 +1,43 @@
 {
   "Active": {
-    "Ticker": "NYT",
+    "Ticker": "COP",
     "Direction": "LONG",
-    "EntryPrice": 70.175,
-    "CurrentPrice": 70.175,
+    "EntryPrice": 136.875,
+    "CurrentPrice": 136.875,
     "CurrentReturn": 0.0,
-    "OpenedAt": "2026-12-02T15:36:40.9025316Z",
+    "OpenedAt": "2026-12-04T15:35:38.5289355Z",
     "TargetPct": 3.5,
     "StopPct": 2.0,
     "MaxDays": 7,
-    "EntryRegime": "SIDEWAYS",
-    "Thesis": "LONG NYT (OTHER) macro=GREEN regime=SIDEWAYS score 0.44 from 2 signals",
+    "EntryRegime": "BEAR_TRENDING",
+    "Thesis": "LONG COP (ENERGY) macro=GREEN regime=BEAR_TRENDING score 0.56 from 3 signals",
     "SourceScanners": [
-      "STOCKS_NEWSCANNER__altdata",
-      "STOCKS_SENTIMENT_V5__sentiment_v5"
+      "SCALPER__scalp",
+      "STOCKS_ONEPERCENT__onepct",
+      "STOCKS_ONEPERCENT_V2__onepct"
     ],
     "MacroRegimeAtEntry": "GREEN",
     "MacroSizeMult": 1.0
   },
   "History": [
+    {
+      "Ticker": "NYT",
+      "Direction": "LONG",
+      "EntryPrice": 70.175,
+      "ExitPrice": 73.485,
+      "FinalReturn": 4.72,
+      "OpenedAt": "2026-12-02T15:36:40.9025316Z",
+      "ClosedAt": "2026-12-04T15:35:38.4417645Z",
+      "EntryRegime": "SIDEWAYS",
+      "Status": "TARGET",
+      "Thesis": "LONG NYT (OTHER) macro=GREEN regime=SIDEWAYS score 0.44 from 2 signals",
+      "SourceScanners": [
+        "STOCKS_NEWSCANNER__altdata",
+        "STOCKS_SENTIMENT_V5__sentiment_v5"
+      ],
+      "MacroRegimeAtEntry": "GREEN",
+      "MacroSizeMult": 1.0
+    },
     {
       "Ticker": "ISRG",
       "Direction": "LONG",
@@ -519,6 +538,7 @@
     "JNJ": "2026-09-08T15:29:06.1932321Z",
     "MNST": "2026-09-19T15:33:44.0009422Z",
     "CSCO": "2026-10-07T15:26:20.2505543Z",
-    "ISRG": "2026-11-22T15:36:06.1679157Z"
+    "ISRG": "2026-11-22T15:36:06.1679157Z",
+    "NYT": "2026-12-09T15:35:38.4418815Z"
   }
 }
