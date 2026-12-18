@@ -1,71 +1,63 @@
 {
-  "aggregator": "ZS:short",
   "ai": "EURN",
   "ai_2": "HES",
-  "altdata": "AVGO",
-  "buyback_timing": "JBS",
-  "cassandra": "PFE:short",
-  "ceo_linkedin": "TNYA:short",
-  "chameleon": "CRM:short",
+  "altdata": "SPCX",
+  "buyback_timing": "TRMB",
+  "cassandra": "AVGO",
+  "ceo_linkedin": "BLCO:short",
+  "chameleon": "MCD",
   "cobra": "AAPL:short",
-  "coiled": "RTX",
-  "daily": "AAPL",
-  "date": "2026-12-18",
+  "coiled": "WM",
+  "daily": "LLY",
+  "date": "2026-12-21",
   "donchian": "LULU:short",
   "dualmomentum": "VEU",
-  "electricity": "EQIX",
+  "electricity": "CEG",
   "elite": "PFE",
-  "fda_calendar": "PVLA",
+  "fda_calendar": "KYTX",
   "filing": "CXDO",
-  "gapfill": "SPOT",
+  "fridaymon": "MU",
+  "gapfill": "MU",
   "golden_stack": "AAPL",
-  "ichimoku": "BX:short",
-  "inverse_stc": "IBM",
-  "kestrel_ibs_mean_rev": "CSX:short",
-  "kestrel_nr7_breakout": "TMUS:short",
-  "macro": "XLC",
-  "momentum": "AMC",
-  "multi_winners_connor": "V",
+  "ichimoku": "TT:short",
+  "inverse_stc": "PLD",
+  "kestrel_ibs_mean_rev": "LIN:short",
+  "kestrel_nr7_breakout": "GLD:short",
+  "macro": "AMT",
+  "momentum": "PLTR",
+  "multi_winners_connor": "KLAC",
   "multi_winners_ibs_me": "XLRE",
   "multi_winners_nr7_br": "EOG",
   "multi_winners_oops_r": "MRVL",
-  "onepct": "IBM",
-  "onepct_2": "CHTR",
-  "onepct_v3": "P",
-  "onepct_v3_2": "GRND",
-  "onepct_v3_ascendent": "PLTR",
-  "options_flow": "PLTR",
-  "options_flow_v2": "PFE:short",
-  "oracle": "AMC:short",
+  "onepct": "GILD",
+  "onepct_2": "AWK",
+  "onepct_v3": "PANW",
+  "onepct_v3_2": "CALY",
+  "onepct_v3_ascendent": "ANET",
+  "options_flow": "SHOP",
+  "options_flow_v2": "PANW",
+  "oracle": "APD",
   "pead": "GTLB",
-  "previral": "QTUM",
-  "riskreversal": "BAC",
-  "scalp": "SLB:short",
-  "scalp_inverse": "CMG:short",
-  "scalp_v3": "INTC:short",
+  "previral": "GLP",
+  "riskreversal": "ORCL",
+  "scalp": "SHOP",
+  "scalp_inverse": "SPOT:short",
+  "scalp_v3": "MSFT:short",
   "sentiment": "EB",
-  "sentiment_v5": "ET",
+  "sentiment_v5": "GM",
   "squeeze": "PLTR",
-  "sss": "DRI",
-  "stc": "DVN:short",
-  "ta": "CELH",
-  "tariff_impact": "COOK:short",
-  "threedown": "PG",
-  "vulture": "TSLA:short",
-  "weather": "NRG",
+  "sss": "TXRH:short",
+  "stc": "BTDR:short",
+  "ta": "V",
+  "tariff_impact": "MWYN:short",
+  "threedown": "PENN",
+  "vulture": "BNTX:short",
+  "weather": "SOYB",
   "weird": "TXRH:short",
   "wiki": "MSFT:short",
-  "winnersonly": "RELY",
+  "winnersonly": "TENB",
   "witching": "PLTR",
   "swing": {
-    "aggregator": [
-      {
-        "t": "ZS",
-        "side": "short",
-        "entry": 262.6099853515625,
-        "date": "2026-12-14"
-      }
-    ],
     "ai": [
       {
         "t": "EURN",
@@ -130,12 +122,6 @@
     ],
     "altdata": [
       {
-        "t": "AVGO",
-        "side": "long",
-        "entry": 362.75,
-        "date": "2026-12-14"
-      },
-      {
         "t": "SPCX",
         "side": "long",
         "entry": 148.49,
@@ -152,6 +138,18 @@
         "side": "long",
         "entry": 67.825,
         "date": "2026-12-16"
+      },
+      {
+        "t": "HBM",
+        "side": "long",
+        "entry": 18.58,
+        "date": "2026-12-18"
+      },
+      {
+        "t": "UP",
+        "side": "long",
+        "entry": 1.1,
+        "date": "2026-12-18"
       }
     ],
     "buyback_timing": [
@@ -198,12 +196,6 @@
         "date": "2026-12-17"
       },
       {
-        "t": "KMX",
-        "side": "long",
-        "entry": 54.7,
-        "date": "2026-12-17"
-      },
-      {
         "t": "LYTS",
         "side": "long",
         "entry": 13.92,
@@ -214,21 +206,27 @@
         "side": "long",
         "entry": 13.295,
         "date": "2026-12-17"
+      },
+      {
+        "t": "DRI",
+        "side": "long",
+        "entry": 244.19,
+        "date": "2026-12-18"
+      },
+      {
+        "t": "WY",
+        "side": "long",
+        "entry": 19.17,
+        "date": "2026-12-18"
+      },
+      {
+        "t": "OPTU",
+        "side": "long",
+        "entry": 0.4888,
+        "date": "2026-12-18"
       }
     ],
     "cassandra": [
-      {
-        "t": "ABBV",
-        "side": "short",
-        "entry": 289.29998779296875,
-        "date": "2026-12-08"
-      },
-      {
-        "t": "CSCO",
-        "side": "long",
-        "entry": 118.08000183105469,
-        "date": "2026-12-09"
-      },
       {
         "t": "COST",
         "side": "short",
@@ -239,12 +237,6 @@
         "t": "TGT",
         "side": "long",
         "entry": 166.07000732421875,
-        "date": "2026-12-10"
-      },
-      {
-        "t": "NKE",
-        "side": "short",
-        "entry": 34.68000030517578,
         "date": "2026-12-10"
       },
       {
@@ -272,22 +264,10 @@
         "date": "2026-12-11"
       },
       {
-        "t": "AVGO",
-        "side": "long",
-        "entry": 361.6050109863281,
-        "date": "2026-12-14"
-      },
-      {
         "t": "COP",
         "side": "short",
         "entry": 126.58999633789062,
         "date": "2026-12-14"
-      },
-      {
-        "t": "SLB",
-        "side": "short",
-        "entry": 42.18000030517578,
-        "date": "2026-12-15"
       },
       {
         "t": "AAPL",
@@ -306,6 +286,36 @@
         "side": "short",
         "entry": 421.1499938964844,
         "date": "2026-12-17"
+      },
+      {
+        "t": "AMD",
+        "side": "long",
+        "entry": 496.80499267578125,
+        "date": "2026-12-18"
+      },
+      {
+        "t": "CRM",
+        "side": "short",
+        "entry": 158.39999389648438,
+        "date": "2026-12-18"
+      },
+      {
+        "t": "AVGO",
+        "side": "long",
+        "entry": 385.385009765625,
+        "date": "2026-12-18"
+      },
+      {
+        "t": "ADBE",
+        "side": "short",
+        "entry": 203.47000122070312,
+        "date": "2026-12-18"
+      },
+      {
+        "t": "JPM",
+        "side": "long",
+        "entry": 303.5400085449219,
+        "date": "2026-12-18"
       }
     ],
     "ceo_linkedin": [
@@ -358,12 +368,6 @@
         "date": "2026-12-15"
       },
       {
-        "t": "PRGO",
-        "side": "short",
-        "entry": 15.04,
-        "date": "2026-12-16"
-      },
-      {
         "t": "BSRR",
         "side": "short",
         "entry": 34.835,
@@ -382,10 +386,28 @@
         "date": "2026-12-17"
       },
       {
-        "t": "TNYA",
+        "t": "SNPS",
         "side": "short",
-        "entry": 0.2738,
-        "date": "2026-12-17"
+        "entry": 479.027,
+        "date": "2026-12-18"
+      },
+      {
+        "t": "SIG",
+        "side": "short",
+        "entry": 99.57,
+        "date": "2026-12-18"
+      },
+      {
+        "t": "CDP",
+        "side": "short",
+        "entry": 31.39,
+        "date": "2026-12-18"
+      },
+      {
+        "t": "POWI",
+        "side": "short",
+        "entry": 44.91,
+        "date": "2026-12-18"
       }
     ],
     "chameleon": [
@@ -414,12 +436,6 @@
         "date": "2026-12-17"
       },
       {
-        "t": "ACN",
-        "side": "long",
-        "entry": 214.42999267578125,
-        "date": "2026-12-17"
-      },
-      {
         "t": "MCD",
         "side": "long",
         "entry": 277.9100036621094,
@@ -430,15 +446,15 @@
         "side": "long",
         "entry": 332.239990234375,
         "date": "2026-12-17"
+      },
+      {
+        "t": "JNJ",
+        "side": "long",
+        "entry": 252.8350067138672,
+        "date": "2026-12-18"
       }
     ],
     "cobra": [
-      {
-        "t": "BA",
-        "side": "short",
-        "entry": 151.835,
-        "date": "2026-12-14"
-      },
       {
         "t": "AAPL",
         "side": "short",
@@ -461,12 +477,6 @@
       }
     ],
     "desk_rule": [
-      {
-        "t": "CL",
-        "side": "long",
-        "entry": 95.84500122070312,
-        "date": "2026-12-14"
-      },
       {
         "t": "PENN",
         "side": "long",
@@ -522,21 +532,9 @@
         "date": "2026-12-16"
       },
       {
-        "t": "SOFI",
-        "side": "long",
-        "entry": 11.985,
-        "date": "2026-12-16"
-      },
-      {
         "t": "MSTR",
         "side": "long",
         "entry": 58.03,
-        "date": "2026-12-17"
-      },
-      {
-        "t": "PLTR",
-        "side": "long",
-        "entry": 190.26,
         "date": "2026-12-17"
       },
       {
@@ -544,6 +542,18 @@
         "side": "long",
         "entry": 70.19,
         "date": "2026-12-17"
+      },
+      {
+        "t": "PLTR",
+        "side": "long",
+        "entry": 203.41,
+        "date": "2026-12-18"
+      },
+      {
+        "t": "SOFI",
+        "side": "long",
+        "entry": 12.838,
+        "date": "2026-12-18"
       },
       {
         "t": "GME",
@@ -568,6 +578,12 @@
         "side": "long",
         "entry": 92.11,
         "date": "2026-12-17"
+      },
+      {
+        "t": "PLTR",
+        "side": "long",
+        "entry": 204.86,
+        "date": "2026-12-18"
       },
       {
         "t": "HD",
@@ -702,18 +718,6 @@
         "date": "2026-12-15"
       },
       {
-        "t": "SMH",
-        "side": "long",
-        "entry": 427.1700134277344,
-        "date": "2026-12-16"
-      },
-      {
-        "t": "MU",
-        "side": "short",
-        "entry": 790.8400268554688,
-        "date": "2026-12-16"
-      },
-      {
         "t": "CL",
         "side": "long",
         "entry": 93.8499984741211,
@@ -736,6 +740,30 @@
         "side": "short",
         "entry": 188.89999389648438,
         "date": "2026-12-17"
+      },
+      {
+        "t": "LRCX",
+        "side": "long",
+        "entry": 190.83999633789062,
+        "date": "2026-12-18"
+      },
+      {
+        "t": "AMD",
+        "side": "short",
+        "entry": 495.6600036621094,
+        "date": "2026-12-18"
+      },
+      {
+        "t": "AMAT",
+        "side": "long",
+        "entry": 313.19500732421875,
+        "date": "2026-12-18"
+      },
+      {
+        "t": "ARM",
+        "side": "short",
+        "entry": 188.97999572753906,
+        "date": "2026-12-18"
       }
     ],
     "donchian": [
@@ -826,10 +854,16 @@
         "date": "2026-12-16"
       },
       {
-        "t": "HRMY",
+        "t": "KYTX",
         "side": "long",
-        "entry": 35.4,
-        "date": "2026-12-16"
+        "entry": 6.135,
+        "date": "2026-12-18"
+      },
+      {
+        "t": "IRON",
+        "side": "long",
+        "entry": 83.83,
+        "date": "2026-12-18"
       }
     ],
     "filing": [
@@ -848,30 +882,110 @@
     ],
     "flow_fade": [
       {
-        "t": "LLY",
-        "side": "long",
-        "entry": 1336.55,
-        "date": "2026-12-16"
+        "t": "JPM",
+        "side": "short",
+        "entry": 303.36,
+        "date": "2026-12-18"
       },
       {
-        "t": "COST",
+        "t": "HOOD",
+        "side": "short",
+        "entry": 72.13,
+        "date": "2026-12-18"
+      },
+      {
+        "t": "LLY",
         "side": "long",
-        "entry": 1010.34,
-        "date": "2026-12-16"
+        "entry": 1294.42,
+        "date": "2026-12-18"
+      },
+      {
+        "t": "PLTR",
+        "side": "short",
+        "entry": 203.61,
+        "date": "2026-12-18"
+      },
+      {
+        "t": "SNOW",
+        "side": "short",
+        "entry": 294.7,
+        "date": "2026-12-18"
+      },
+      {
+        "t": "NET",
+        "side": "short",
+        "entry": 384.825,
+        "date": "2026-12-18"
+      },
+      {
+        "t": "PANW",
+        "side": "short",
+        "entry": 498.665,
+        "date": "2026-12-18"
+      }
+    ],
+    "fridaymon": [
+      {
+        "t": "MU",
+        "side": "long",
+        "entry": 772.9,
+        "date": "2026-12-18"
+      },
+      {
+        "t": "MRNA",
+        "side": "long",
+        "entry": 227.54,
+        "date": "2026-12-18"
+      },
+      {
+        "t": "INTC",
+        "side": "long",
+        "entry": 56.3,
+        "date": "2026-12-18"
+      },
+      {
+        "t": "AMD",
+        "side": "long",
+        "entry": 495.49,
+        "date": "2026-12-18"
+      },
+      {
+        "t": "LLY",
+        "side": "long",
+        "entry": 1297.39,
+        "date": "2026-12-18"
       }
     ],
     "gapfill": [
       {
-        "t": "CMG",
+        "t": "MU",
         "side": "long",
-        "entry": 34.65999984741211,
-        "date": "2026-12-17"
+        "entry": 797.8200073242188,
+        "date": "2026-12-18"
       },
       {
-        "t": "SPOT",
+        "t": "COIN",
         "side": "long",
-        "entry": 600,
-        "date": "2026-12-17"
+        "entry": 89.86000061035156,
+        "date": "2026-12-18"
+      },
+      {
+        "t": "INTC",
+        "side": "long",
+        "entry": 57.119998931884766,
+        "date": "2026-12-18"
+      },
+      {
+        "t": "RIOT",
+        "side": "long",
+        "entry": 17.145000457763672,
+        "date": "2026-12-18"
+      },
+      {
+        "t": "HOOD",
+        "side": "long",
+        "entry": 70.92500305175781,
+        "date": "2026-12-18"
       }
     ],
     "golden_stack": [
@@ -884,24 +998,6 @@
     ],
     "ichimoku": [
       {
-        "t": "SCHW",
-        "side": "short",
-        "entry": 91.2300033569336,
-        "date": "2026-12-11"
-      },
-      {
-        "t": "GOOGL",
-        "side": "short",
-        "entry": 266.114990234375,
-        "date": "2026-12-11"
-      },
-      {
-        "t": "GOOG",
-        "side": "short",
-        "entry": 262.1499938964844,
-        "date": "2026-12-11"
-      },
-      {
         "t": "XLE",
         "side": "short",
         "entry": 58.685001373291016,
@@ -912,12 +1008,6 @@
         "side": "short",
         "entry": 151.4149932861328,
         "date": "2026-12-15"
-      },
-      {
-        "t": "CAT",
-        "side": "short",
-        "entry": 544,
-        "date": "2026-12-16"
       },
       {
         "t": "INTC",
@@ -942,6 +1032,18 @@
         "side": "short",
         "entry": 391.9750061035156,
         "date": "2026-12-17"
+      },
+      {
+        "t": "PCAR",
+        "side": "short",
+        "entry": 103.6500015258789,
+        "date": "2026-12-18"
+      },
+      {
+        "t": "CAT",
+        "side": "short",
+        "entry": 568.2849731445312,
+        "date": "2026-12-18"
       }
     ],
     "inverse_stc": [
@@ -958,33 +1060,15 @@
         "date": "2026-12-15"
       },
       {
-        "t": "PEP",
-        "side": "long",
-        "entry": 137.85499572753906,
-        "date": "2026-12-15"
-      },
-      {
         "t": "BSX",
         "side": "long",
         "entry": 45.119998931884766,
         "date": "2026-12-15"
       },
       {
-        "t": "MCD",
-        "side": "long",
-        "entry": 284.44000244140625,
-        "date": "2026-12-15"
-      },
-      {
         "t": "RBLX",
         "side": "long",
         "entry": 68.94999694824219,
-        "date": "2026-12-16"
-      },
-      {
-        "t": "IBM",
-        "side": "long",
-        "entry": 266.4700012207031,
         "date": "2026-12-16"
       },
       {
@@ -1012,21 +1096,9 @@
         "date": "2026-12-16"
       },
       {
-        "t": "REGN",
-        "side": "long",
-        "entry": 1022.780029296875,
-        "date": "2026-12-16"
-      },
-      {
         "t": "CTAS",
         "side": "long",
         "entry": 221.83999633789062,
-        "date": "2026-12-17"
-      },
-      {
-        "t": "FTNT",
-        "side": "long",
-        "entry": 176.47999572753906,
         "date": "2026-12-17"
       },
       {
@@ -1034,15 +1106,45 @@
         "side": "long",
         "entry": 5.520199775695801,
         "date": "2026-12-17"
+      },
+      {
+        "t": "MCK",
+        "side": "long",
+        "entry": 1064.3050537109375,
+        "date": "2026-12-18"
+      },
+      {
+        "t": "BLK",
+        "side": "long",
+        "entry": 1107.97998046875,
+        "date": "2026-12-18"
+      },
+      {
+        "t": "TXN",
+        "side": "long",
+        "entry": 289.06500244140625,
+        "date": "2026-12-18"
+      },
+      {
+        "t": "GM",
+        "side": "long",
+        "entry": 84.77999877929688,
+        "date": "2026-12-18"
+      },
+      {
+        "t": "ISRG",
+        "side": "long",
+        "entry": 420.125,
+        "date": "2026-12-18"
+      },
+      {
+        "t": "PLD",
+        "side": "long",
+        "entry": 129.5449981689453,
+        "date": "2026-12-18"
       }
     ],
     "kestrel": [
-      {
-        "t": "PDD",
-        "side": "short",
-        "entry": 87.7300033569336,
-        "date": "2026-12-15"
-      },
       {
         "t": "CSX",
         "side": "short",
@@ -1062,10 +1164,10 @@
         "date": "2026-12-16"
       },
       {
-        "t": "TMUS",
+        "t": "AON",
         "side": "short",
-        "entry": 153.77499389648438,
-        "date": "2026-12-16"
+        "entry": 321.9700012207031,
+        "date": "2026-12-18"
       }
     ],
     "macro": [
@@ -1170,6 +1272,24 @@
         "side": "short",
         "entry": 44.01,
         "date": "2026-12-15"
+      },
+      {
+        "t": "CEG",
+        "side": "long",
+        "entry": 269.92,
+        "date": "2026-12-18"
+      },
+      {
+        "t": "SMR",
+        "side": "long",
+        "entry": 2.711,
+        "date": "2026-12-18"
+      },
+      {
+        "t": "OKLO",
+        "side": "long",
+        "entry": 20.709,
+        "date": "2026-12-18"
       }
     ],
     "momentum": [
@@ -1196,6 +1316,12 @@
         "side": "long",
         "entry": 92.11,
         "date": "2026-12-17"
+      },
+      {
+        "t": "PLTR",
+        "side": "long",
+        "entry": 204.86,
+        "date": "2026-12-18"
       }
     ],
     "multi_winners": [
@@ -1298,87 +1424,15 @@
     ],
     "onepct": [
       {
-        "t": "MRK",
-        "side": "long",
-        "entry": 137.36500549316406,
-        "date": "2026-12-14"
-      },
-      {
-        "t": "PG",
-        "side": "long",
-        "entry": 172.8800048828125,
-        "date": "2026-12-14"
-      },
-      {
-        "t": "CL",
-        "side": "long",
-        "entry": 95.48999786376953,
-        "date": "2026-12-14"
-      },
-      {
         "t": "GILD",
         "side": "long",
         "entry": 156.5399932861328,
         "date": "2026-12-15"
       },
       {
-        "t": "IBM",
-        "side": "long",
-        "entry": 264.3575134277344,
-        "date": "2026-12-15"
-      },
-      {
-        "t": "KO",
-        "side": "long",
-        "entry": 91.88500213623047,
-        "date": "2026-12-16"
-      },
-      {
-        "t": "DG",
-        "side": "long",
-        "entry": 136.12319946289062,
-        "date": "2026-12-16"
-      },
-      {
-        "t": "LMT",
-        "side": "long",
-        "entry": 576.7899780273438,
-        "date": "2026-12-16"
-      },
-      {
-        "t": "EL",
-        "side": "long",
-        "entry": 103.8550033569336,
-        "date": "2026-12-17"
-      },
-      {
-        "t": "BBY",
-        "side": "long",
-        "entry": 93.77999877929688,
-        "date": "2026-12-14"
-      },
-      {
-        "t": "CAH",
-        "side": "long",
-        "entry": 265.32000732421875,
-        "date": "2026-12-14"
-      },
-      {
-        "t": "CHD",
-        "side": "long",
-        "entry": 110.6050033569336,
-        "date": "2026-12-14"
-      },
-      {
         "t": "AAPL",
         "side": "long",
         "entry": 330.760009765625,
-        "date": "2026-12-15"
-      },
-      {
-        "t": "ABT",
-        "side": "long",
-        "entry": 103.55999755859375,
         "date": "2026-12-15"
       },
       {
@@ -1412,30 +1466,6 @@
         "date": "2026-12-16"
       },
       {
-        "t": "HST",
-        "side": "long",
-        "entry": 23.681699752807617,
-        "date": "2026-12-16"
-      },
-      {
-        "t": "MCK",
-        "side": "long",
-        "entry": 1015.5570068359375,
-        "date": "2026-12-17"
-      },
-      {
-        "t": "CHTR",
-        "side": "long",
-        "entry": 169.5500030517578,
-        "date": "2026-12-17"
-      },
-      {
-        "t": "EG",
-        "side": "long",
-        "entry": 382.7699890136719,
-        "date": "2026-12-17"
-      },
-      {
         "t": "LLY",
         "side": "long",
         "entry": 1319.47509765625,
@@ -1446,6 +1476,18 @@
         "side": "long",
         "entry": 25.260000228881836,
         "date": "2026-12-17"
+      },
+      {
+        "t": "FOX",
+        "side": "long",
+        "entry": 60.650001525878906,
+        "date": "2026-12-18"
+      },
+      {
+        "t": "FOXA",
+        "side": "long",
+        "entry": 68.02999877929688,
+        "date": "2026-12-18"
       }
     ],
     "onepct_v3": [
@@ -2066,12 +2108,6 @@
         "date": "2026-12-14"
       },
       {
-        "t": "SNOW",
-        "side": "short",
-        "entry": 283.61,
-        "date": "2026-12-14"
-      },
-      {
         "t": "GME",
         "side": "long",
         "entry": 20.935,
@@ -2081,30 +2117,6 @@
         "t": "AAPL",
         "side": "short",
         "entry": 329.254,
-        "date": "2026-12-15"
-      },
-      {
-        "t": "NFLX",
-        "side": "long",
-        "entry": 58.07,
-        "date": "2026-12-15"
-      },
-      {
-        "t": "ADBE",
-        "side": "short",
-        "entry": 198.27,
-        "date": "2026-12-15"
-      },
-      {
-        "t": "JPM",
-        "side": "long",
-        "entry": 291.095,
-        "date": "2026-12-15"
-      },
-      {
-        "t": "PYPL",
-        "side": "short",
-        "entry": 53.58,
         "date": "2026-12-15"
       },
       {
@@ -2126,12 +2138,6 @@
         "date": "2026-12-15"
       },
       {
-        "t": "DKNG",
-        "side": "short",
-        "entry": 15.83,
-        "date": "2026-12-15"
-      },
-      {
         "t": "BABA",
         "side": "long",
         "entry": 84.07,
@@ -2144,46 +2150,10 @@
         "date": "2026-12-16"
       },
       {
-        "t": "LLY",
-        "side": "long",
-        "entry": 1337.79,
-        "date": "2026-12-16"
-      },
-      {
         "t": "PFE",
         "side": "long",
         "entry": 25.865,
         "date": "2026-12-16"
-      },
-      {
-        "t": "XOM",
-        "side": "long",
-        "entry": 146.37,
-        "date": "2026-12-16"
-      },
-      {
-        "t": "DIS",
-        "side": "short",
-        "entry": 124.855,
-        "date": "2026-12-16"
-      },
-      {
-        "t": "NKE",
-        "side": "long",
-        "entry": 33.855,
-        "date": "2026-12-16"
-      },
-      {
-        "t": "SBUX",
-        "side": "long",
-        "entry": 101.34,
-        "date": "2026-12-16"
-      },
-      {
-        "t": "MSFT",
-        "side": "short",
-        "entry": 435.853,
-        "date": "2026-12-17"
       },
       {
         "t": "GOOGL",
@@ -2201,12 +2171,6 @@
         "t": "NVDA",
         "side": "long",
         "entry": 132.905,
-        "date": "2026-12-17"
-      },
-      {
-        "t": "META",
-        "side": "short",
-        "entry": 697.2,
         "date": "2026-12-17"
       },
       {
@@ -2246,12 +2210,6 @@
         "date": "2026-12-17"
       },
       {
-        "t": "BAC",
-        "side": "short",
-        "entry": 45.525,
-        "date": "2026-12-17"
-      },
-      {
         "t": "GS",
         "side": "long",
         "entry": 812.46,
@@ -2264,27 +2222,9 @@
         "date": "2026-12-17"
       },
       {
-        "t": "HOOD",
-        "side": "long",
-        "entry": 69.525,
-        "date": "2026-12-17"
-      },
-      {
-        "t": "SOFI",
-        "side": "short",
-        "entry": 12.427,
-        "date": "2026-12-17"
-      },
-      {
         "t": "UNH",
         "side": "short",
         "entry": 345.25,
-        "date": "2026-12-17"
-      },
-      {
-        "t": "HD",
-        "side": "short",
-        "entry": 325.215,
         "date": "2026-12-17"
       },
       {
@@ -2318,30 +2258,6 @@
         "date": "2026-12-17"
       },
       {
-        "t": "PLTR",
-        "side": "long",
-        "entry": 189,
-        "date": "2026-12-17"
-      },
-      {
-        "t": "NET",
-        "side": "long",
-        "entry": 358.655,
-        "date": "2026-12-17"
-      },
-      {
-        "t": "PANW",
-        "side": "long",
-        "entry": 457.485,
-        "date": "2026-12-17"
-      },
-      {
-        "t": "MU",
-        "side": "long",
-        "entry": 828.325,
-        "date": "2026-12-17"
-      },
-      {
         "t": "TSM",
         "side": "long",
         "entry": 350.585,
@@ -2358,6 +2274,138 @@
         "side": "short",
         "entry": 18.168,
         "date": "2026-12-17"
+      },
+      {
+        "t": "MSFT",
+        "side": "long",
+        "entry": 447.605,
+        "date": "2026-12-18"
+      },
+      {
+        "t": "META",
+        "side": "short",
+        "entry": 712.16,
+        "date": "2026-12-18"
+      },
+      {
+        "t": "NFLX",
+        "side": "short",
+        "entry": 61.26,
+        "date": "2026-12-18"
+      },
+      {
+        "t": "ADBE",
+        "side": "long",
+        "entry": 203.52,
+        "date": "2026-12-18"
+      },
+      {
+        "t": "JPM",
+        "side": "long",
+        "entry": 303.46,
+        "date": "2026-12-18"
+      },
+      {
+        "t": "BAC",
+        "side": "long",
+        "entry": 46.499,
+        "date": "2026-12-18"
+      },
+      {
+        "t": "HOOD",
+        "side": "short",
+        "entry": 72.125,
+        "date": "2026-12-18"
+      },
+      {
+        "t": "SOFI",
+        "side": "short",
+        "entry": 12.84,
+        "date": "2026-12-18"
+      },
+      {
+        "t": "PYPL",
+        "side": "long",
+        "entry": 54.77,
+        "date": "2026-12-18"
+      },
+      {
+        "t": "LLY",
+        "side": "short",
+        "entry": 1294.376,
+        "date": "2026-12-18"
+      },
+      {
+        "t": "CVX",
+        "side": "long",
+        "entry": 198.66,
+        "date": "2026-12-18"
+      },
+      {
+        "t": "XOM",
+        "side": "short",
+        "entry": 152.44,
+        "date": "2026-12-18"
+      },
+      {
+        "t": "DIS",
+        "side": "short",
+        "entry": 128.54,
+        "date": "2026-12-18"
+      },
+      {
+        "t": "HD",
+        "side": "short",
+        "entry": 331.799,
+        "date": "2026-12-18"
+      },
+      {
+        "t": "NKE",
+        "side": "long",
+        "entry": 32.215,
+        "date": "2026-12-18"
+      },
+      {
+        "t": "SBUX",
+        "side": "short",
+        "entry": 104.73,
+        "date": "2026-12-18"
+      },
+      {
+        "t": "DKNG",
+        "side": "long",
+        "entry": 17.02,
+        "date": "2026-12-18"
+      },
+      {
+        "t": "PLTR",
+        "side": "long",
+        "entry": 203.777,
+        "date": "2026-12-18"
+      },
+      {
+        "t": "NET",
+        "side": "long",
+        "entry": 385,
+        "date": "2026-12-18"
+      },
+      {
+        "t": "CRWD",
+        "side": "short",
+        "entry": 260.44,
+        "date": "2026-12-18"
+      },
+      {
+        "t": "PANW",
+        "side": "short",
+        "entry": 498.84,
+        "date": "2026-12-18"
+      },
+      {
+        "t": "MU",
+        "side": "short",
+        "entry": 767.95,
+        "date": "2026-12-18"
       }
     ],
     "options_flow_v2": [
@@ -2386,45 +2434,15 @@
         "date": "2026-12-14"
       },
       {
-        "t": "SNOW",
-        "side": "short",
-        "entry": 283.5,
-        "date": "2026-12-14"
-      },
-      {
         "t": "GME",
         "side": "short",
         "entry": 20.93,
         "date": "2026-12-14"
       },
       {
-        "t": "NFLX",
-        "side": "long",
-        "entry": 58.0703,
-        "date": "2026-12-15"
-      },
-      {
-        "t": "ADBE",
-        "side": "short",
-        "entry": 198.2494,
-        "date": "2026-12-15"
-      },
-      {
-        "t": "JPM",
-        "side": "long",
-        "entry": 291.09,
-        "date": "2026-12-15"
-      },
-      {
         "t": "V",
         "side": "short",
         "entry": 424.3499,
-        "date": "2026-12-15"
-      },
-      {
-        "t": "PYPL",
-        "side": "short",
-        "entry": 53.55,
         "date": "2026-12-15"
       },
       {
@@ -2452,27 +2470,9 @@
         "date": "2026-12-15"
       },
       {
-        "t": "AAPL",
-        "side": "long",
-        "entry": 324.87,
-        "date": "2026-12-16"
-      },
-      {
-        "t": "LLY",
-        "side": "short",
-        "entry": 1336.55,
-        "date": "2026-12-16"
-      },
-      {
         "t": "PFE",
         "side": "short",
         "entry": 25.8701,
-        "date": "2026-12-16"
-      },
-      {
-        "t": "DIS",
-        "side": "short",
-        "entry": 124.97,
         "date": "2026-12-16"
       },
       {
@@ -2482,57 +2482,9 @@
         "date": "2026-12-16"
       },
       {
-        "t": "COST",
-        "side": "short",
-        "entry": 1010.34,
-        "date": "2026-12-16"
-      },
-      {
-        "t": "NKE",
-        "side": "short",
-        "entry": 33.83,
-        "date": "2026-12-16"
-      },
-      {
-        "t": "DKNG",
-        "side": "short",
-        "entry": 15.78,
-        "date": "2026-12-16"
-      },
-      {
-        "t": "MSFT",
-        "side": "short",
-        "entry": 435.77,
-        "date": "2026-12-17"
-      },
-      {
         "t": "GOOGL",
         "side": "short",
         "entry": 276.2322,
-        "date": "2026-12-17"
-      },
-      {
-        "t": "AMZN",
-        "side": "short",
-        "entry": 258.15,
-        "date": "2026-12-17"
-      },
-      {
-        "t": "NVDA",
-        "side": "short",
-        "entry": 132.9268,
-        "date": "2026-12-17"
-      },
-      {
-        "t": "META",
-        "side": "short",
-        "entry": 697.2539,
-        "date": "2026-12-17"
-      },
-      {
-        "t": "TSLA",
-        "side": "short",
-        "entry": 377.21,
         "date": "2026-12-17"
       },
       {
@@ -2566,12 +2518,6 @@
         "date": "2026-12-17"
       },
       {
-        "t": "BAC",
-        "side": "short",
-        "entry": 45.51,
-        "date": "2026-12-17"
-      },
-      {
         "t": "GS",
         "side": "long",
         "entry": 812.79,
@@ -2581,18 +2527,6 @@
         "t": "COIN",
         "side": "short",
         "entry": 91,
-        "date": "2026-12-17"
-      },
-      {
-        "t": "HOOD",
-        "side": "long",
-        "entry": 69.555,
-        "date": "2026-12-17"
-      },
-      {
-        "t": "SOFI",
-        "side": "short",
-        "entry": 12.435,
         "date": "2026-12-17"
       },
       {
@@ -2614,12 +2548,6 @@
         "date": "2026-12-17"
       },
       {
-        "t": "SHOP",
-        "side": "short",
-        "entry": 165.045,
-        "date": "2026-12-17"
-      },
-      {
         "t": "UBER",
         "side": "long",
         "entry": 58.87,
@@ -2635,30 +2563,6 @@
         "t": "ARM",
         "side": "short",
         "entry": 188.87,
-        "date": "2026-12-17"
-      },
-      {
-        "t": "PLTR",
-        "side": "long",
-        "entry": 188.94,
-        "date": "2026-12-17"
-      },
-      {
-        "t": "NET",
-        "side": "short",
-        "entry": 358.88,
-        "date": "2026-12-17"
-      },
-      {
-        "t": "PANW",
-        "side": "long",
-        "entry": 457.78,
-        "date": "2026-12-17"
-      },
-      {
-        "t": "MU",
-        "side": "short",
-        "entry": 827.4,
         "date": "2026-12-17"
       },
       {
@@ -2678,27 +2582,165 @@
         "side": "short",
         "entry": 18.15,
         "date": "2026-12-17"
-      }
-    ],
-    "oracle": [
-      {
-        "t": "ADBE",
-        "side": "long",
-        "entry": 202.22500610351562,
-        "date": "2026-12-10"
       },
       {
-        "t": "RBLX",
+        "t": "AAPL",
+        "side": "long",
+        "entry": 335.7801,
+        "date": "2026-12-18"
+      },
+      {
+        "t": "MSFT",
+        "side": "long",
+        "entry": 447.61,
+        "date": "2026-12-18"
+      },
+      {
+        "t": "AMZN",
         "side": "short",
-        "entry": 70.98999786376953,
-        "date": "2026-12-10"
+        "entry": 264.1001,
+        "date": "2026-12-18"
+      },
+      {
+        "t": "NVDA",
+        "side": "short",
+        "entry": 135.67,
+        "date": "2026-12-18"
       },
       {
         "t": "META",
         "side": "short",
-        "entry": 675.5,
-        "date": "2026-12-11"
+        "entry": 713.0325,
+        "date": "2026-12-18"
       },
+      {
+        "t": "TSLA",
+        "side": "short",
+        "entry": 386.06,
+        "date": "2026-12-18"
+      },
+      {
+        "t": "NFLX",
+        "side": "short",
+        "entry": 61.25,
+        "date": "2026-12-18"
+      },
+      {
+        "t": "ADBE",
+        "side": "long",
+        "entry": 203.38,
+        "date": "2026-12-18"
+      },
+      {
+        "t": "JPM",
+        "side": "long",
+        "entry": 303.36,
+        "date": "2026-12-18"
+      },
+      {
+        "t": "BAC",
+        "side": "long",
+        "entry": 46.485,
+        "date": "2026-12-18"
+      },
+      {
+        "t": "HOOD",
+        "side": "long",
+        "entry": 72.13,
+        "date": "2026-12-18"
+      },
+      {
+        "t": "SOFI",
+        "side": "short",
+        "entry": 12.835,
+        "date": "2026-12-18"
+      },
+      {
+        "t": "PYPL",
+        "side": "long",
+        "entry": 54.8003,
+        "date": "2026-12-18"
+      },
+      {
+        "t": "LLY",
+        "side": "short",
+        "entry": 1294.42,
+        "date": "2026-12-18"
+      },
+      {
+        "t": "CVX",
+        "side": "long",
+        "entry": 198.615,
+        "date": "2026-12-18"
+      },
+      {
+        "t": "DIS",
+        "side": "short",
+        "entry": 128.5,
+        "date": "2026-12-18"
+      },
+      {
+        "t": "COST",
+        "side": "long",
+        "entry": 1031.79,
+        "date": "2026-12-18"
+      },
+      {
+        "t": "NKE",
+        "side": "short",
+        "entry": 32.21,
+        "date": "2026-12-18"
+      },
+      {
+        "t": "DKNG",
+        "side": "short",
+        "entry": 17.045,
+        "date": "2026-12-18"
+      },
+      {
+        "t": "SHOP",
+        "side": "short",
+        "entry": 169.475,
+        "date": "2026-12-18"
+      },
+      {
+        "t": "PLTR",
+        "side": "long",
+        "entry": 203.61,
+        "date": "2026-12-18"
+      },
+      {
+        "t": "SNOW",
+        "side": "long",
+        "entry": 294.7,
+        "date": "2026-12-18"
+      },
+      {
+        "t": "NET",
+        "side": "long",
+        "entry": 384.825,
+        "date": "2026-12-18"
+      },
+      {
+        "t": "CRWD",
+        "side": "short",
+        "entry": 260.41,
+        "date": "2026-12-18"
+      },
+      {
+        "t": "PANW",
+        "side": "long",
+        "entry": 498.665,
+        "date": "2026-12-18"
+      },
+      {
+        "t": "MU",
+        "side": "short",
+        "entry": 766.5,
+        "date": "2026-12-18"
+      }
+    ],
+    "oracle": [
       {
         "t": "AFL",
         "side": "long",
@@ -2715,12 +2757,6 @@
         "t": "BMY",
         "side": "long",
         "entry": 55.025001525878906,
-        "date": "2026-12-14"
-      },
-      {
-        "t": "HAL",
-        "side": "long",
-        "entry": 27.3799991607666,
         "date": "2026-12-14"
       },
       {
@@ -2766,12 +2802,6 @@
         "date": "2026-12-16"
       },
       {
-        "t": "LYFT",
-        "side": "long",
-        "entry": 14.010000228881836,
-        "date": "2026-12-16"
-      },
-      {
         "t": "PATH",
         "side": "long",
         "entry": 8.920999526977539,
@@ -2808,16 +2838,40 @@
         "date": "2026-12-17"
       },
       {
-        "t": "CSCO",
-        "side": "short",
-        "entry": 123.72000122070312,
-        "date": "2026-12-17"
-      },
-      {
         "t": "LSCC",
         "side": "short",
         "entry": 180.77499389648438,
         "date": "2026-12-17"
+      },
+      {
+        "t": "LYFT",
+        "side": "long",
+        "entry": 14.755000114440918,
+        "date": "2026-12-18"
+      },
+      {
+        "t": "CARR",
+        "side": "long",
+        "entry": 49.209999084472656,
+        "date": "2026-12-18"
+      },
+      {
+        "t": "APD",
+        "side": "long",
+        "entry": 288.7349853515625,
+        "date": "2026-12-18"
+      },
+      {
+        "t": "CSCO",
+        "side": "short",
+        "entry": 130.25999450683594,
+        "date": "2026-12-18"
+      },
+      {
+        "t": "RBLX",
+        "side": "short",
+        "entry": 71.44000244140625,
+        "date": "2026-12-18"
       }
     ],
     "pairtrader": [
@@ -2954,18 +3008,6 @@
         "date": "2026-12-15"
       },
       {
-        "t": "SMH",
-        "side": "long",
-        "entry": 427.1700134277344,
-        "date": "2026-12-16"
-      },
-      {
-        "t": "MU",
-        "side": "short",
-        "entry": 790.8400268554688,
-        "date": "2026-12-16"
-      },
-      {
         "t": "CL",
         "side": "long",
         "entry": 93.8499984741211,
@@ -2988,6 +3030,30 @@
         "side": "short",
         "entry": 188.89999389648438,
         "date": "2026-12-17"
+      },
+      {
+        "t": "LRCX",
+        "side": "long",
+        "entry": 190.83999633789062,
+        "date": "2026-12-18"
+      },
+      {
+        "t": "AMD",
+        "side": "short",
+        "entry": 495.6600036621094,
+        "date": "2026-12-18"
+      },
+      {
+        "t": "AMAT",
+        "side": "long",
+        "entry": 313.19500732421875,
+        "date": "2026-12-18"
+      },
+      {
+        "t": "ARM",
+        "side": "short",
+        "entry": 188.97999572753906,
+        "date": "2026-12-18"
       }
     ],
     "pead": [
@@ -3006,28 +3072,10 @@
     ],
     "previral": [
       {
-        "t": "QTUM",
-        "side": "long",
-        "entry": 124.2,
-        "date": "2026-12-14"
-      },
-      {
         "t": "HBM",
         "side": "long",
         "entry": 18.125,
         "date": "2026-12-14"
-      },
-      {
-        "t": "FCF",
-        "side": "long",
-        "entry": 17.815,
-        "date": "2026-12-15"
-      },
-      {
-        "t": "HR",
-        "side": "long",
-        "entry": 20.345,
-        "date": "2026-12-15"
       },
       {
         "t": "GLP",
@@ -3039,12 +3087,6 @@
         "t": "LULU",
         "side": "long",
         "entry": 87.92,
-        "date": "2026-12-16"
-      },
-      {
-        "t": "WAY",
-        "side": "long",
-        "entry": 26.34,
         "date": "2026-12-16"
       }
     ],
@@ -3082,117 +3124,15 @@
     ],
     "scalp": [
       {
-        "t": "V",
-        "side": "long",
-        "entry": 424.1650085449219,
-        "date": "2026-12-15"
-      },
-      {
-        "t": "MRK",
-        "side": "long",
-        "entry": 135.60499572753906,
-        "date": "2026-12-15"
-      },
-      {
-        "t": "ABBV",
-        "side": "long",
-        "entry": 284.44500732421875,
-        "date": "2026-12-15"
-      },
-      {
-        "t": "ABT",
-        "side": "long",
-        "entry": 102.7249984741211,
-        "date": "2026-12-15"
-      },
-      {
-        "t": "PYPL",
-        "side": "long",
-        "entry": 53.61000061035156,
-        "date": "2026-12-15"
-      },
-      {
-        "t": "AAPL",
-        "side": "long",
-        "entry": 324.8699951171875,
-        "date": "2026-12-16"
-      },
-      {
-        "t": "DIS",
-        "side": "long",
-        "entry": 124.73500061035156,
-        "date": "2026-12-16"
-      },
-      {
-        "t": "COST",
-        "side": "long",
-        "entry": 1010.4199829101562,
-        "date": "2026-12-16"
-      },
-      {
-        "t": "WMT",
-        "side": "long",
-        "entry": 119.69499969482422,
-        "date": "2026-12-16"
-      },
-      {
         "t": "MCD",
         "side": "long",
         "entry": 281.1199951171875,
         "date": "2026-12-16"
       },
       {
-        "t": "MSFT",
-        "side": "short",
-        "entry": 436.125,
-        "date": "2026-12-17"
-      },
-      {
         "t": "GOOGL",
         "side": "short",
         "entry": 275.95001220703125,
-        "date": "2026-12-17"
-      },
-      {
-        "t": "NVDA",
-        "side": "short",
-        "entry": 132.875,
-        "date": "2026-12-17"
-      },
-      {
-        "t": "NFLX",
-        "side": "short",
-        "entry": 59.55500030517578,
-        "date": "2026-12-17"
-      },
-      {
-        "t": "INTC",
-        "side": "short",
-        "entry": 57.20000076293945,
-        "date": "2026-12-17"
-      },
-      {
-        "t": "ORCL",
-        "side": "short",
-        "entry": 117.51000213623047,
-        "date": "2026-12-17"
-      },
-      {
-        "t": "JPM",
-        "side": "short",
-        "entry": 298.2099914550781,
-        "date": "2026-12-17"
-      },
-      {
-        "t": "BAC",
-        "side": "short",
-        "entry": 45.494998931884766,
-        "date": "2026-12-17"
-      },
-      {
-        "t": "WFC",
-        "side": "short",
-        "entry": 75.93000030517578,
         "date": "2026-12-17"
       },
       {
@@ -3202,63 +3142,15 @@
         "date": "2026-12-17"
       },
       {
-        "t": "MS",
-        "side": "short",
-        "entry": 166.14999389648438,
-        "date": "2026-12-17"
-      },
-      {
-        "t": "HOOD",
-        "side": "short",
-        "entry": 69.45500183105469,
-        "date": "2026-12-17"
-      },
-      {
-        "t": "UNH",
-        "side": "short",
-        "entry": 345.1099853515625,
-        "date": "2026-12-17"
-      },
-      {
-        "t": "LLY",
-        "side": "long",
-        "entry": 1318.985107421875,
-        "date": "2026-12-17"
-      },
-      {
         "t": "CVX",
         "side": "short",
         "entry": 196.58999633789062,
         "date": "2026-12-17"
       },
       {
-        "t": "XOM",
-        "side": "short",
-        "entry": 149.6699981689453,
-        "date": "2026-12-17"
-      },
-      {
-        "t": "SLB",
-        "side": "short",
-        "entry": 43.1150016784668,
-        "date": "2026-12-17"
-      },
-      {
         "t": "BA",
         "side": "short",
         "entry": 153.07000732421875,
-        "date": "2026-12-17"
-      },
-      {
-        "t": "CMG",
-        "side": "long",
-        "entry": 34.415000915527344,
-        "date": "2026-12-17"
-      },
-      {
-        "t": "SHOP",
-        "side": "long",
-        "entry": 164.8300018310547,
         "date": "2026-12-17"
       },
       {
@@ -3280,21 +3172,9 @@
         "date": "2026-12-17"
       },
       {
-        "t": "SMCI",
-        "side": "short",
-        "entry": 24.540000915527344,
-        "date": "2026-12-17"
-      },
-      {
         "t": "ARM",
         "side": "short",
         "entry": 189.11000061035156,
-        "date": "2026-12-17"
-      },
-      {
-        "t": "MDB",
-        "side": "short",
-        "entry": 268.1700134277344,
         "date": "2026-12-17"
       },
       {
@@ -3316,61 +3196,157 @@
         "date": "2026-12-17"
       },
       {
-        "t": "XLE",
-        "side": "short",
-        "entry": 58.47999954223633,
-        "date": "2026-12-17"
-      },
-      {
-        "t": "XLF",
-        "side": "short",
-        "entry": 53.834999084472656,
-        "date": "2026-12-17"
-      },
-      {
-        "t": "XLK",
-        "side": "short",
-        "entry": 162.5500030517578,
-        "date": "2026-12-17"
-      },
-      {
         "t": "SMH",
         "side": "short",
         "entry": 457.635009765625,
         "date": "2026-12-17"
+      },
+      {
+        "t": "MSFT",
+        "side": "short",
+        "entry": 447.7650146484375,
+        "date": "2026-12-18"
+      },
+      {
+        "t": "NFLX",
+        "side": "short",
+        "entry": 61.279998779296875,
+        "date": "2026-12-18"
+      },
+      {
+        "t": "ADBE",
+        "side": "short",
+        "entry": 203.81349182128906,
+        "date": "2026-12-18"
+      },
+      {
+        "t": "JPM",
+        "side": "short",
+        "entry": 303.6050109863281,
+        "date": "2026-12-18"
+      },
+      {
+        "t": "BAC",
+        "side": "short",
+        "entry": 46.494998931884766,
+        "date": "2026-12-18"
+      },
+      {
+        "t": "WFC",
+        "side": "short",
+        "entry": 78.21389770507812,
+        "date": "2026-12-18"
+      },
+      {
+        "t": "MS",
+        "side": "short",
+        "entry": 168.5500030517578,
+        "date": "2026-12-18"
+      },
+      {
+        "t": "COIN",
+        "side": "long",
+        "entry": 92.3499984741211,
+        "date": "2026-12-18"
+      },
+      {
+        "t": "SOFI",
+        "side": "long",
+        "entry": 12.846099853515625,
+        "date": "2026-12-18"
+      },
+      {
+        "t": "HOOD",
+        "side": "short",
+        "entry": 72.11000061035156,
+        "date": "2026-12-18"
+      },
+      {
+        "t": "UNH",
+        "side": "short",
+        "entry": 350.3599853515625,
+        "date": "2026-12-18"
+      },
+      {
+        "t": "LLY",
+        "side": "long",
+        "entry": 1295.2049560546875,
+        "date": "2026-12-18"
+      },
+      {
+        "t": "XOM",
+        "side": "short",
+        "entry": 152.3800048828125,
+        "date": "2026-12-18"
+      },
+      {
+        "t": "SLB",
+        "side": "short",
+        "entry": 44.33000183105469,
+        "date": "2026-12-18"
+      },
+      {
+        "t": "LOW",
+        "side": "short",
+        "entry": 218.07000732421875,
+        "date": "2026-12-18"
+      },
+      {
+        "t": "DKNG",
+        "side": "short",
+        "entry": 17.030000686645508,
+        "date": "2026-12-18"
+      },
+      {
+        "t": "SHOP",
+        "side": "long",
+        "entry": 169.4676971435547,
+        "date": "2026-12-18"
+      },
+      {
+        "t": "SNAP",
+        "side": "short",
+        "entry": 5.554999828338623,
+        "date": "2026-12-18"
+      },
+      {
+        "t": "SMCI",
+        "side": "short",
+        "entry": 25.161399841308594,
+        "date": "2026-12-18"
+      },
+      {
+        "t": "SNOW",
+        "side": "long",
+        "entry": 294.989990234375,
+        "date": "2026-12-18"
+      },
+      {
+        "t": "MDB",
+        "side": "short",
+        "entry": 272.4200134277344,
+        "date": "2026-12-18"
+      },
+      {
+        "t": "DDOG",
+        "side": "short",
+        "entry": 205.6898956298828,
+        "date": "2026-12-18"
+      },
+      {
+        "t": "XLE",
+        "side": "short",
+        "entry": 59.625,
+        "date": "2026-12-18"
+      },
+      {
+        "t": "XLK",
+        "side": "short",
+        "entry": 165.27999877929688,
+        "date": "2026-12-18"
       }
     ],
     "scalp_inverse": [
-      {
-        "t": "AAPL",
-        "side": "short",
-        "entry": 329.510009765625,
-        "date": "2026-12-15"
-      },
-      {
-        "t": "V",
-        "side": "short",
-        "entry": 424.2349853515625,
-        "date": "2026-12-15"
-      },
-      {
-        "t": "ABBV",
-        "side": "short",
-        "entry": 284.3699951171875,
-        "date": "2026-12-15"
-      },
-      {
-        "t": "ABT",
-        "side": "short",
-        "entry": 102.75,
-        "date": "2026-12-15"
-      },
-      {
-        "t": "PYPL",
-        "side": "short",
-        "entry": 53.580101013183594,
-        "date": "2026-12-15"
-      },
       {
         "t": "JNJ",
         "side": "short",
@@ -3378,34 +3354,10 @@
         "date": "2026-12-16"
       },
       {
-        "t": "COST",
-        "side": "short",
-        "entry": 1010.5150146484375,
-        "date": "2026-12-16"
-      },
-      {
-        "t": "WMT",
-        "side": "short",
-        "entry": 119.65184020996094,
-        "date": "2026-12-16"
-      },
-      {
         "t": "MCD",
         "side": "short",
         "entry": 280.94000244140625,
         "date": "2026-12-16"
-      },
-      {
-        "t": "FTNT",
-        "side": "long",
-        "entry": 173.30999755859375,
-        "date": "2026-12-16"
-      },
-      {
-        "t": "MSFT",
-        "side": "long",
-        "entry": 436.1700134277344,
-        "date": "2026-12-17"
       },
       {
         "t": "GOOGL",
@@ -3420,39 +3372,9 @@
         "date": "2026-12-17"
       },
       {
-        "t": "NFLX",
-        "side": "long",
-        "entry": 59.61000061035156,
-        "date": "2026-12-17"
-      },
-      {
-        "t": "INTC",
-        "side": "long",
-        "entry": 57.2400016784668,
-        "date": "2026-12-17"
-      },
-      {
         "t": "ORCL",
         "side": "long",
         "entry": 117.77249908447266,
-        "date": "2026-12-17"
-      },
-      {
-        "t": "JPM",
-        "side": "long",
-        "entry": 298.2200012207031,
-        "date": "2026-12-17"
-      },
-      {
-        "t": "BAC",
-        "side": "long",
-        "entry": 45.51499938964844,
-        "date": "2026-12-17"
-      },
-      {
-        "t": "WFC",
-        "side": "long",
-        "entry": 75.97000122070312,
         "date": "2026-12-17"
       },
       {
@@ -3468,21 +3390,9 @@
         "date": "2026-12-17"
       },
       {
-        "t": "HOOD",
-        "side": "long",
-        "entry": 69.5999984741211,
-        "date": "2026-12-17"
-      },
-      {
         "t": "UNH",
         "side": "long",
         "entry": 345.114990234375,
-        "date": "2026-12-17"
-      },
-      {
-        "t": "LLY",
-        "side": "short",
-        "entry": 1319.3349609375,
         "date": "2026-12-17"
       },
       {
@@ -3492,33 +3402,9 @@
         "date": "2026-12-17"
       },
       {
-        "t": "XOM",
-        "side": "long",
-        "entry": 149.6999969482422,
-        "date": "2026-12-17"
-      },
-      {
-        "t": "SLB",
-        "side": "long",
-        "entry": 43.11000061035156,
-        "date": "2026-12-17"
-      },
-      {
         "t": "BA",
         "side": "long",
         "entry": 153.04510498046875,
-        "date": "2026-12-17"
-      },
-      {
-        "t": "CMG",
-        "side": "short",
-        "entry": 34.404998779296875,
-        "date": "2026-12-17"
-      },
-      {
-        "t": "SHOP",
-        "side": "short",
-        "entry": 164.6999969482422,
         "date": "2026-12-17"
       },
       {
@@ -3540,12 +3426,6 @@
         "date": "2026-12-17"
       },
       {
-        "t": "SMCI",
-        "side": "long",
-        "entry": 24.514999389648438,
-        "date": "2026-12-17"
-      },
-      {
         "t": "ARM",
         "side": "long",
         "entry": 189.15499877929688,
@@ -3564,33 +3444,9 @@
         "date": "2026-12-17"
       },
       {
-        "t": "BABA",
-        "side": "long",
-        "entry": 84.08000183105469,
-        "date": "2026-12-17"
-      },
-      {
         "t": "QCOM",
         "side": "long",
         "entry": 165.0399932861328,
-        "date": "2026-12-17"
-      },
-      {
-        "t": "XLE",
-        "side": "long",
-        "entry": 58.47999954223633,
-        "date": "2026-12-17"
-      },
-      {
-        "t": "XLF",
-        "side": "long",
-        "entry": 53.845001220703125,
-        "date": "2026-12-17"
-      },
-      {
-        "t": "XLK",
-        "side": "long",
-        "entry": 162.42999267578125,
         "date": "2026-12-17"
       },
       {
@@ -3598,6 +3454,126 @@
         "side": "long",
         "entry": 456.9599914550781,
         "date": "2026-12-17"
+      },
+      {
+        "t": "MSFT",
+        "side": "long",
+        "entry": 447.5899963378906,
+        "date": "2026-12-18"
+      },
+      {
+        "t": "NFLX",
+        "side": "long",
+        "entry": 61.2400016784668,
+        "date": "2026-12-18"
+      },
+      {
+        "t": "ADBE",
+        "side": "long",
+        "entry": 203.7050018310547,
+        "date": "2026-12-18"
+      },
+      {
+        "t": "JPM",
+        "side": "long",
+        "entry": 303.6300048828125,
+        "date": "2026-12-18"
+      },
+      {
+        "t": "BAC",
+        "side": "long",
+        "entry": 46.5099983215332,
+        "date": "2026-12-18"
+      },
+      {
+        "t": "WFC",
+        "side": "long",
+        "entry": 78.28500366210938,
+        "date": "2026-12-18"
+      },
+      {
+        "t": "COIN",
+        "side": "short",
+        "entry": 92.30500030517578,
+        "date": "2026-12-18"
+      },
+      {
+        "t": "SOFI",
+        "side": "short",
+        "entry": 12.842300415039062,
+        "date": "2026-12-18"
+      },
+      {
+        "t": "HOOD",
+        "side": "long",
+        "entry": 72.16000366210938,
+        "date": "2026-12-18"
+      },
+      {
+        "t": "LLY",
+        "side": "short",
+        "entry": 1294.1075439453125,
+        "date": "2026-12-18"
+      },
+      {
+        "t": "XOM",
+        "side": "long",
+        "entry": 152.44500732421875,
+        "date": "2026-12-18"
+      },
+      {
+        "t": "SLB",
+        "side": "long",
+        "entry": 44.34000015258789,
+        "date": "2026-12-18"
+      },
+      {
+        "t": "LOW",
+        "side": "long",
+        "entry": 218.08999633789062,
+        "date": "2026-12-18"
+      },
+      {
+        "t": "DKNG",
+        "side": "long",
+        "entry": 17.030000686645508,
+        "date": "2026-12-18"
+      },
+      {
+        "t": "SHOP",
+        "side": "short",
+        "entry": 169.39999389648438,
+        "date": "2026-12-18"
+      },
+      {
+        "t": "SNAP",
+        "side": "long",
+        "entry": 5.554999828338623,
+        "date": "2026-12-18"
+      },
+      {
+        "t": "SNOW",
+        "side": "short",
+        "entry": 294.9200134277344,
+        "date": "2026-12-18"
+      },
+      {
+        "t": "DDOG",
+        "side": "long",
+        "entry": 205.85499572753906,
+        "date": "2026-12-18"
+      },
+      {
+        "t": "XLE",
+        "side": "long",
+        "entry": 59.6505012512207,
+        "date": "2026-12-18"
+      },
+      {
+        "t": "XLK",
+        "side": "long",
+        "entry": 165.32620239257812,
+        "date": "2026-12-18"
       }
     ],
     "scalp_v3": [
@@ -3605,12 +3581,6 @@
         "t": "NVDA",
         "side": "short",
         "entry": 132.8800048828125,
-        "date": "2026-12-17"
-      },
-      {
-        "t": "HOOD",
-        "side": "short",
-        "entry": 69.55000305175781,
         "date": "2026-12-17"
       },
       {
@@ -3642,6 +3612,18 @@
         "side": "short",
         "entry": 188.75999450683594,
         "date": "2026-12-17"
+      },
+      {
+        "t": "XLE",
+        "side": "short",
+        "entry": 59.6349983215332,
+        "date": "2026-12-18"
+      },
+      {
+        "t": "MSFT",
+        "side": "short",
+        "entry": 447.6600036621094,
+        "date": "2026-12-18"
       }
     ],
     "sentiment": [
@@ -3682,6 +3664,12 @@
         "side": "long",
         "entry": 166,
         "date": "2026-12-17"
+      },
+      {
+        "t": "GM",
+        "side": "long",
+        "entry": 84.925,
+        "date": "2026-12-18"
       }
     ],
     "squeeze": [
@@ -3722,33 +3710,15 @@
         "side": "long",
         "entry": 232.61,
         "date": "2026-12-10"
+      },
+      {
+        "t": "TXRH",
+        "side": "short",
+        "entry": 179.93,
+        "date": "2026-12-18"
       }
     ],
     "stc": [
-      {
-        "t": "PANW",
-        "side": "short",
-        "entry": 453.6320495605469,
-        "date": "2026-12-10"
-      },
-      {
-        "t": "AMAT",
-        "side": "short",
-        "entry": 312.44500732421875,
-        "date": "2026-12-10"
-      },
-      {
-        "t": "SLV",
-        "side": "short",
-        "entry": 40.314998626708984,
-        "date": "2026-12-10"
-      },
-      {
-        "t": "ENPH",
-        "side": "short",
-        "entry": 20.045000076293945,
-        "date": "2026-12-10"
-      },
       {
         "t": "XLI",
         "side": "short",
@@ -3828,21 +3798,9 @@
         "date": "2026-12-15"
       },
       {
-        "t": "AXON",
-        "side": "short",
-        "entry": 392.2550048828125,
-        "date": "2026-12-15"
-      },
-      {
         "t": "MSTR",
         "side": "long",
         "entry": 57.25,
-        "date": "2026-12-15"
-      },
-      {
-        "t": "FAS",
-        "side": "long",
-        "entry": 133.4199981689453,
         "date": "2026-12-15"
       },
       {
@@ -3864,45 +3822,15 @@
         "date": "2026-12-15"
       },
       {
-        "t": "CLF",
-        "side": "long",
-        "entry": 10.109999656677246,
-        "date": "2026-12-15"
-      },
-      {
-        "t": "DFEN",
-        "side": "short",
-        "entry": 46.1349983215332,
-        "date": "2026-12-16"
-      },
-      {
-        "t": "CRWD",
-        "side": "short",
-        "entry": 236.85000610351562,
-        "date": "2026-12-16"
-      },
-      {
         "t": "ABBV",
         "side": "long",
         "entry": 279.5400085449219,
         "date": "2026-12-16"
       },
       {
-        "t": "NFLX",
-        "side": "short",
-        "entry": 58.95500183105469,
-        "date": "2026-12-16"
-      },
-      {
         "t": "INTU",
         "side": "long",
         "entry": 266.9700012207031,
-        "date": "2026-12-16"
-      },
-      {
-        "t": "MPC",
-        "side": "long",
-        "entry": 331.989990234375,
         "date": "2026-12-16"
       },
       {
@@ -3915,12 +3843,6 @@
         "t": "TXN",
         "side": "long",
         "entry": 269.8699951171875,
-        "date": "2026-12-16"
-      },
-      {
-        "t": "USO",
-        "side": "long",
-        "entry": 130.5850067138672,
         "date": "2026-12-16"
       },
       {
@@ -3939,18 +3861,6 @@
         "t": "MRVL",
         "side": "short",
         "entry": 169.97000122070312,
-        "date": "2026-12-17"
-      },
-      {
-        "t": "PLTR",
-        "side": "short",
-        "entry": 190.80499267578125,
-        "date": "2026-12-17"
-      },
-      {
-        "t": "RDDT",
-        "side": "short",
-        "entry": 99.93000030517578,
         "date": "2026-12-17"
       },
       {
@@ -4006,37 +3916,103 @@
         "side": "short",
         "entry": 171,
         "date": "2026-12-17"
+      },
+      {
+        "t": "JPM",
+        "side": "long",
+        "entry": 303.0199890136719,
+        "date": "2026-12-18"
+      },
+      {
+        "t": "NFLX",
+        "side": "short",
+        "entry": 61.18000030517578,
+        "date": "2026-12-18"
+      },
+      {
+        "t": "ADBE",
+        "side": "long",
+        "entry": 204.18499755859375,
+        "date": "2026-12-18"
+      },
+      {
+        "t": "PLTR",
+        "side": "short",
+        "entry": 204.10690307617188,
+        "date": "2026-12-18"
+      },
+      {
+        "t": "PANW",
+        "side": "short",
+        "entry": 493.54998779296875,
+        "date": "2026-12-18"
+      },
+      {
+        "t": "AXON",
+        "side": "short",
+        "entry": 426.6499938964844,
+        "date": "2026-12-18"
+      },
+      {
+        "t": "ENPH",
+        "side": "short",
+        "entry": 21.469999313354492,
+        "date": "2026-12-18"
+      },
+      {
+        "t": "RDDT",
+        "side": "short",
+        "entry": 104.77999877929688,
+        "date": "2026-12-18"
+      },
+      {
+        "t": "FAS",
+        "side": "long",
+        "entry": 144.9149932861328,
+        "date": "2026-12-18"
+      },
+      {
+        "t": "SLV",
+        "side": "short",
+        "entry": 38.242801666259766,
+        "date": "2026-12-18"
+      },
+      {
+        "t": "CVX",
+        "side": "long",
+        "entry": 198.6699981689453,
+        "date": "2026-12-18"
+      },
+      {
+        "t": "OXY",
+        "side": "long",
+        "entry": 49.744998931884766,
+        "date": "2026-12-18"
+      },
+      {
+        "t": "AVGO",
+        "side": "short",
+        "entry": 384.3800048828125,
+        "date": "2026-12-18"
+      },
+      {
+        "t": "MAR",
+        "side": "long",
+        "entry": 400.125,
+        "date": "2026-12-18"
+      },
+      {
+        "t": "VMC",
+        "side": "long",
+        "entry": 276.9100036621094,
+        "date": "2026-12-18"
       }
     ],
     "ta": [
       {
-        "t": "AAPL",
-        "side": "long",
-        "entry": 330.2900085449219,
-        "date": "2026-12-15"
-      },
-      {
-        "t": "LLY",
-        "side": "long",
-        "entry": 1356.125,
-        "date": "2026-12-15"
-      },
-      {
         "t": "PG",
         "side": "long",
         "entry": 172.24000549316406,
-        "date": "2026-12-15"
-      },
-      {
-        "t": "COST",
-        "side": "long",
-        "entry": 1030.25,
-        "date": "2026-12-15"
-      },
-      {
-        "t": "CRWD",
-        "side": "long",
-        "entry": 228,
         "date": "2026-12-15"
       },
       {
@@ -4052,39 +4028,9 @@
         "date": "2026-12-15"
       },
       {
-        "t": "XLV",
-        "side": "long",
-        "entry": 176.86000061035156,
-        "date": "2026-12-15"
-      },
-      {
-        "t": "XLP",
-        "side": "long",
-        "entry": 88.90499877929688,
-        "date": "2026-12-15"
-      },
-      {
         "t": "V",
         "side": "long",
         "entry": 423.05499267578125,
-        "date": "2026-12-15"
-      },
-      {
-        "t": "LLY",
-        "side": "long",
-        "entry": 1356.125,
-        "date": "2026-12-15"
-      },
-      {
-        "t": "UNP",
-        "side": "long",
-        "entry": 283.9750061035156,
-        "date": "2026-12-15"
-      },
-      {
-        "t": "CSX",
-        "side": "long",
-        "entry": 47.79999923706055,
         "date": "2026-12-15"
       },
       {
@@ -4094,63 +4040,15 @@
         "date": "2026-12-15"
       },
       {
-        "t": "DAL",
-        "side": "long",
-        "entry": 81.63999938964844,
-        "date": "2026-12-15"
-      },
-      {
-        "t": "MPC",
-        "side": "long",
-        "entry": 341.3599853515625,
-        "date": "2026-12-15"
-      },
-      {
-        "t": "VLO",
-        "side": "long",
-        "entry": 330.701904296875,
-        "date": "2026-12-15"
-      },
-      {
-        "t": "PSX",
-        "side": "long",
-        "entry": 232.48500061035156,
-        "date": "2026-12-15"
-      },
-      {
-        "t": "VMC",
-        "side": "long",
-        "entry": 282.05499267578125,
-        "date": "2026-12-15"
-      },
-      {
-        "t": "NUE",
-        "side": "long",
-        "entry": 239.69009399414062,
-        "date": "2026-12-16"
-      },
-      {
         "t": "MU",
         "side": "short",
         "entry": 796.0640258789062,
         "date": "2026-12-16"
       },
       {
-        "t": "PSX",
-        "side": "long",
-        "entry": 229.38009643554688,
-        "date": "2026-12-16"
-      },
-      {
         "t": "AAPL",
         "side": "long",
         "entry": 326.69000244140625,
-        "date": "2026-12-16"
-      },
-      {
-        "t": "MA",
-        "side": "long",
-        "entry": 635.7150268554688,
         "date": "2026-12-16"
       },
       {
@@ -4172,28 +4070,22 @@
         "date": "2026-12-16"
       },
       {
-        "t": "RCL",
-        "side": "long",
-        "entry": 307.6099853515625,
-        "date": "2026-12-16"
-      },
-      {
         "t": "XLP",
         "side": "long",
         "entry": 87.08999633789062,
         "date": "2026-12-16"
       },
       {
-        "t": "RCL",
+        "t": "LLY",
         "side": "long",
-        "entry": 305.8599853515625,
-        "date": "2026-12-17"
+        "entry": 1298.0799560546875,
+        "date": "2026-12-18"
       },
       {
-        "t": "CELH",
+        "t": "VMC",
         "side": "long",
-        "entry": 33.709999084472656,
-        "date": "2026-12-17"
+        "entry": 276.67498779296875,
+        "date": "2026-12-18"
       }
     ],
     "tariff_impact": [
@@ -4270,57 +4162,39 @@
         "date": "2026-12-16"
       },
       {
-        "t": "RVP",
-        "side": "short",
-        "entry": 0.581,
-        "date": "2026-12-16"
-      },
-      {
         "t": "HOUR",
         "side": "short",
         "entry": 1.25,
         "date": "2026-12-17"
+      },
+      {
+        "t": "MWYN",
+        "side": "short",
+        "entry": 0.64,
+        "date": "2026-12-18"
+      },
+      {
+        "t": "FLEX",
+        "side": "short",
+        "entry": 87.78,
+        "date": "2026-12-18"
+      },
+      {
+        "t": "FLNC",
+        "side": "short",
+        "entry": 6.2,
+        "date": "2026-12-18"
       }
     ],
     "threedown": [
-      {
-        "t": "PG",
-        "side": "long",
-        "entry": 173,
-        "date": "2026-12-14"
-      },
-      {
-        "t": "CL",
-        "side": "long",
-        "entry": 95.84500122070312,
-        "date": "2026-12-14"
-      },
       {
         "t": "PENN",
         "side": "long",
         "entry": 18.25,
         "date": "2026-12-16"
-      },
-      {
-        "t": "MCD",
-        "side": "long",
-        "entry": 278.06500244140625,
-        "date": "2026-12-17"
       }
     ],
     "vulture": [
-      {
-        "t": "CRWD",
-        "side": "short",
-        "entry": 236.4199981689453,
-        "date": "2026-12-11"
-      },
-      {
-        "t": "PINS",
-        "side": "short",
-        "entry": 18.844999313354492,
-        "date": "2026-12-15"
-      },
       {
         "t": "BNTX",
         "side": "short",
@@ -4332,6 +4206,18 @@
         "side": "short",
         "entry": 378.3999938964844,
         "date": "2026-12-17"
+      },
+      {
+        "t": "INTC",
+        "side": "short",
+        "entry": 56.2599983215332,
+        "date": "2026-12-18"
+      },
+      {
+        "t": "PINS",
+        "side": "short",
+        "entry": 19.844999313354492,
+        "date": "2026-12-18"
       }
     ],
     "weather": [
@@ -4470,21 +4356,9 @@
         "date": "2026-12-16"
       },
       {
-        "t": "SOFI",
-        "side": "long",
-        "entry": 11.985,
-        "date": "2026-12-16"
-      },
-      {
         "t": "MSTR",
         "side": "long",
         "entry": 58.03,
-        "date": "2026-12-17"
-      },
-      {
-        "t": "PLTR",
-        "side": "long",
-        "entry": 190.26,
         "date": "2026-12-17"
       },
       {
@@ -4492,27 +4366,39 @@
         "side": "long",
         "entry": 70.19,
         "date": "2026-12-17"
+      },
+      {
+        "t": "PLTR",
+        "side": "long",
+        "entry": 203.41,
+        "date": "2026-12-18"
+      },
+      {
+        "t": "SOFI",
+        "side": "long",
+        "entry": 12.838,
+        "date": "2026-12-18"
       }
     ]
   },
   "swingRecords": {
-    "aggregator": "72-75",
+    "aggregator": "72-76",
     "ai": "167-170",
-    "altdata": "261-380",
-    "buyback_timing": "207-198",
-    "cassandra": "139-207",
-    "ceo_linkedin": "198-260",
-    "chameleon": "243-310",
+    "altdata": "262-380",
+    "buyback_timing": "208-198",
+    "cassandra": "143-208",
+    "ceo_linkedin": "199-261",
+    "chameleon": "244-310",
     "chaos": "57-75",
-    "cobra": "14-36",
+    "cobra": "14-37",
     "coiled": "22-45",
     "congress": "13-5",
-    "corrbreak": "48-67",
+    "corrbreak": "49-67",
     "crash": "37-18",
     "crash_inverse_shadow": "10-6",
     "crash_winners": "2-2",
     "darkpool": "2-1",
-    "desk_rule": "105-119",
+    "desk_rule": "108-120",
     "disagreement": "5-7",
     "divcap": "27-41",
     "donchian": "8-9",
@@ -4520,38 +4406,38 @@
     "earnings__whisper": "109-97",
     "earnings_gap_d1": "123-129",
     "electricity": "35-52",
-    "fda_calendar": "71-107",
+    "fda_calendar": "72-107",
     "filing": "70-81",
-    "flow_fade": "73-68",
+    "flow_fade": "74-69",
     "fridaymon": "96-101",
-    "gapfill": "253-263",
+    "gapfill": "254-264",
     "golden_stack": "54-86",
     "household": "19-28",
-    "ichimoku": "76-111",
-    "inverse_stc": "420-571",
+    "ichimoku": "76-115",
+    "inverse_stc": "424-572",
     "kalshi_winners": "10-6",
-    "kestrel": "404-335",
+    "kestrel": "405-336",
     "kestrel_elite": "55-82",
     "leader_pullback": "89-163",
     "macro": "10-19",
     "momentum": "27-21",
     "multi_winners": "79-68",
-    "onepct": "745-596",
+    "onepct": "758-599",
     "onepct_v2_winners": "12-9",
     "onepct_v3": "1512-1160",
     "onepct_v3_ascendent": "885-887",
-    "options_flow": "1414-1571",
-    "options_flow_v2": "1491-1667",
-    "oracle": "564-552",
-    "pairtrader": "115-101",
+    "options_flow": "1422-1584",
+    "options_flow_v2": "1500-1682",
+    "oracle": "567-555",
+    "pairtrader": "116-101",
     "pead": "65-102",
     "post_fomc": "5-7",
-    "previral": "304-354",
+    "previral": "306-356",
     "riskreversal": "56-69",
     "rs_new_leader": "16-20",
-    "scalp": "1397-1489",
-    "scalp_inverse": "1384-1447",
-    "scalp_v3": "177-161",
+    "scalp": "1409-1507",
+    "scalp_inverse": "1398-1458",
+    "scalp_v3": "177-162",
     "sentiment": "95-90",
     "sentiment_v4": "8-15",
     "sentiment_v4_winners": "3-2",
@@ -4560,21 +4446,30 @@
     "shipping": "3-4",
     "squeeze": "72-124",
     "sss": "21-36",
-    "stc": "958-1244",
+    "stc": "964-1252",
     "supertrend": "3-8",
-    "ta": "1118-1356",
-    "tariff_impact": "228-226",
-    "threedown": "623-531",
+    "ta": "1132-1362",
+    "tariff_impact": "229-226",
+    "threedown": "625-532",
     "v3_winners": "10-9",
-    "vulture": "83-115",
+    "vulture": "83-117",
     "weekend": "5-2",
     "weird": "13-7",
     "wiki": "14-10",
     "winnersonly": "16-18",
-    "witching": "24-18"
+    "witching": "26-18"
   },
   "swingLog": {
     "aggregator": [
+      {
+        "t": "ZS",
+        "side": "short",
+        "entry": 262.6099853515625,
+        "exit": 283.13,
+        "date": "2026-12-14",
+        "exitDate": "2026-12-18",
+        "pct": -7.81
+      },
       {
         "t": "ZS",
         "side": "short",
@@ -5105,15 +5000,6 @@
         "date": "2026-06-02",
         "exitDate": "2026-06-04",
         "pct": 6.99
-      },
-      {
-        "t": "LNG",
-        "side": "short",
-        "entry": 229.02999877929688,
-        "exit": 240.685,
-        "date": "2026-06-01",
-        "exitDate": "2026-06-03",
-        "pct": -5.09
       }
     ],
     "ai": [
@@ -6744,6 +6630,51 @@
     ],
     "cassandra": [
       {
+        "t": "ABBV",
+        "side": "short",
+        "entry": 289.29998779296875,
+        "exit": 285.115,
+        "date": "2026-12-08",
+        "exitDate": "2026-12-18",
+        "pct": 1.45
+      },
+      {
+        "t": "CSCO",
+        "side": "long",
+        "entry": 118.08000183105469,
+        "exit": 130.065,
+        "date": "2026-12-09",
+        "exitDate": "2026-12-18",
+        "pct": 10.15
+      },
+      {
+        "t": "NKE",
+        "side": "short",
+        "entry": 34.68000030517578,
+        "exit": 32.155,
+        "date": "2026-12-10",
+        "exitDate": "2026-12-18",
+        "pct": 7.28
+      },
+      {
+        "t": "AVGO",
+        "side": "long",
+        "entry": 361.6050109863281,
+        "exit": 385.28,
+        "date": "2026-12-14",
+        "exitDate": "2026-12-18",
+        "pct": 6.55
+      },
+      {
+        "t": "SLB",
+        "side": "short",
+        "entry": 42.18000030517578,
+        "exit": 44.36,
+        "date": "2026-12-15",
+        "exitDate": "2026-12-18",
+        "pct": -5.17
+      },
+      {
         "t": "GS",
         "side": "short",
         "entry": 809.5900268554688,
@@ -7237,51 +7168,6 @@
         "date": "2026-11-17",
         "exitDate": "2026-11-19",
         "pct": -5.1
-      },
-      {
-        "t": "GOOGL",
-        "side": "long",
-        "entry": 295.8999938964844,
-        "exit": 282.04,
-        "date": "2026-11-12",
-        "exitDate": "2026-11-17",
-        "pct": -4.68
-      },
-      {
-        "t": "INTC",
-        "side": "long",
-        "entry": 57.099998474121094,
-        "exit": 54.17,
-        "date": "2026-11-13",
-        "exitDate": "2026-11-17",
-        "pct": -5.13
-      },
-      {
-        "t": "SMCI",
-        "side": "short",
-        "entry": 26.174999237060547,
-        "exit": 23.9,
-        "date": "2026-11-13",
-        "exitDate": "2026-11-17",
-        "pct": 8.69
-      },
-      {
-        "t": "PLTR",
-        "side": "long",
-        "entry": 165,
-        "exit": 158.295,
-        "date": "2026-11-13",
-        "exitDate": "2026-11-17",
-        "pct": -4.06
-      },
-      {
-        "t": "CAT",
-        "side": "short",
-        "entry": 586.7100219726562,
-        "exit": 579.525,
-        "date": "2026-11-04",
-        "exitDate": "2026-11-16",
-        "pct": 1.22
       }
     ],
     "ceo_linkedin": [
@@ -7828,6 +7714,15 @@
     ],
     "chameleon": [
       {
+        "t": "ACN",
+        "side": "long",
+        "entry": 214.42999267578125,
+        "exit": 223.315,
+        "date": "2026-12-17",
+        "exitDate": "2026-12-18",
+        "pct": 4.14
+      },
+      {
         "t": "NOW",
         "side": "short",
         "entry": 78.11000061035156,
@@ -8357,15 +8252,6 @@
         "date": "2026-12-01",
         "exitDate": "2026-12-03",
         "pct": -0.44
-      },
-      {
-        "t": "PANW",
-        "side": "long",
-        "entry": 396.6600036621094,
-        "exit": 464.85,
-        "date": "2026-12-02",
-        "exitDate": "2026-12-03",
-        "pct": 17.19
       }
     ],
     "chaos": [
@@ -8911,6 +8797,15 @@
       }
     ],
     "cobra": [
+      {
+        "t": "BA",
+        "side": "short",
+        "entry": 151.835,
+        "exit": 154.385,
+        "date": "2026-12-14",
+        "exitDate": "2026-12-18",
+        "pct": -1.68
+      },
       {
         "t": "AAPL",
         "side": "long",
@@ -11322,6 +11217,42 @@
     ],
     "desk_rule": [
       {
+        "t": "CL",
+        "side": "long",
+        "entry": null,
+        "exit": null,
+        "date": "2026-12-14",
+        "exitDate": "2026-12-18",
+        "pct": -1.22
+      },
+      {
+        "t": "SOFI",
+        "side": "long",
+        "entry": null,
+        "exit": null,
+        "date": "2026-12-16",
+        "exitDate": "2026-12-18",
+        "pct": 7.12
+      },
+      {
+        "t": "PLTR",
+        "side": "long",
+        "entry": null,
+        "exit": null,
+        "date": "2026-12-17",
+        "exitDate": "2026-12-18",
+        "pct": 6.91
+      },
+      {
+        "t": "MU/SMH",
+        "side": "pair",
+        "entry": null,
+        "exit": null,
+        "date": "2026-12-16",
+        "exitDate": "2026-12-18",
+        "pct": 4.5
+      },
+      {
         "t": "DUK",
         "side": "long",
         "entry": null,
@@ -11824,42 +11755,6 @@
         "date": "2026-11-23",
         "exitDate": "2026-12-09",
         "pct": 0.38
-      },
-      {
-        "t": "COP/XOP",
-        "side": "pair",
-        "entry": null,
-        "exit": null,
-        "date": "2026-11-23",
-        "exitDate": "2026-12-09",
-        "pct": 0.1
-      },
-      {
-        "t": "PENN",
-        "side": "long",
-        "entry": null,
-        "exit": null,
-        "date": "2026-12-02",
-        "exitDate": "2026-12-07",
-        "pct": 2.02
-      },
-      {
-        "t": "EPD",
-        "side": "long",
-        "entry": null,
-        "exit": null,
-        "date": "2026-12-02",
-        "exitDate": "2026-12-07",
-        "pct": -1.25
-      },
-      {
-        "t": "BKR",
-        "side": "long",
-        "entry": null,
-        "exit": null,
-        "date": "2026-12-03",
-        "exitDate": "2026-12-07",
-        "pct": -1.35
       }
     ],
     "disagreement": [
@@ -15392,6 +15287,24 @@
     ],
     "flow_fade": [
       {
+        "t": "LLY",
+        "side": "long",
+        "entry": null,
+        "exit": null,
+        "date": "2026-12-16",
+        "exitDate": "2026-12-18",
+        "pct": -3.17
+      },
+      {
+        "t": "COST",
+        "side": "long",
+        "entry": null,
+        "exit": null,
+        "date": "2026-12-16",
+        "exitDate": "2026-12-18",
+        "pct": 2.16
+      },
+      {
         "t": "AVGO",
         "side": "short",
         "entry": null,
@@ -15912,24 +15825,6 @@
         "date": "2026-11-13",
         "exitDate": "2026-11-17",
         "pct": 3.27
-      },
-      {
-        "t": "SNOW",
-        "side": "short",
-        "entry": null,
-        "exit": null,
-        "date": "2026-11-13",
-        "exitDate": "2026-11-17",
-        "pct": 6.06
-      },
-      {
-        "t": "PANW",
-        "side": "short",
-        "entry": null,
-        "exit": null,
-        "date": "2026-11-13",
-        "exitDate": "2026-11-17",
-        "pct": 3.69
       }
     ],
     "fridaymon": [
@@ -16476,6 +16371,24 @@
     ],
     "gapfill": [
       {
+        "t": "CMG",
+        "side": "long",
+        "entry": 34.65999984741211,
+        "exit": 35.28,
+        "date": "2026-12-17",
+        "exitDate": "2026-12-18",
+        "pct": 1.79
+      },
+      {
+        "t": "SPOT",
+        "side": "long",
+        "entry": 600,
+        "exit": 584.115,
+        "date": "2026-12-17",
+        "exitDate": "2026-12-18",
+        "pct": -2.65
+      },
+      {
         "t": "UNH",
         "side": "long",
         "entry": 326.94000244140625,
@@ -16996,24 +16909,6 @@
         "date": "2026-11-17",
         "exitDate": "2026-11-18",
         "pct": -9.36
-      },
-      {
-        "t": "AMGN",
-        "side": "long",
-        "entry": 453.0320129394531,
-        "exit": 450.81,
-        "date": "2026-11-17",
-        "exitDate": "2026-11-18",
-        "pct": -0.49
-      },
-      {
-        "t": "AMD",
-        "side": "long",
-        "entry": 566.6699829101562,
-        "exit": 508.52,
-        "date": "2026-11-13",
-        "exitDate": "2026-11-16",
-        "pct": -10.26
       }
     ],
     "golden_stack": [
@@ -17985,6 +17880,42 @@
     ],
     "ichimoku": [
       {
+        "t": "SCHW",
+        "side": "short",
+        "entry": 91.2300033569336,
+        "exit": 92.86000061035156,
+        "date": "2026-12-11",
+        "exitDate": "2026-12-18",
+        "pct": -1.79
+      },
+      {
+        "t": "GOOGL",
+        "side": "short",
+        "entry": 266.114990234375,
+        "exit": 278.385009765625,
+        "date": "2026-12-11",
+        "exitDate": "2026-12-18",
+        "pct": -4.61
+      },
+      {
+        "t": "GOOG",
+        "side": "short",
+        "entry": 262.1499938964844,
+        "exit": 274.260009765625,
+        "date": "2026-12-11",
+        "exitDate": "2026-12-18",
+        "pct": -4.62
+      },
+      {
+        "t": "CAT",
+        "side": "short",
+        "entry": 544,
+        "exit": 568.7000122070312,
+        "date": "2026-12-16",
+        "exitDate": "2026-12-18",
+        "pct": -4.54
+      },
+      {
         "t": "QCOM",
         "side": "short",
         "entry": 154.1300048828125,
@@ -18487,45 +18418,54 @@
         "date": "2026-09-22",
         "exitDate": "2026-10-08",
         "pct": -0.12
-      },
-      {
-        "t": "ANET",
-        "side": "long",
-        "entry": 205.00010681152344,
-        "exit": 214.19500732421875,
-        "date": "2026-09-22",
-        "exitDate": "2026-10-08",
-        "pct": 4.49
-      },
-      {
-        "t": "DHR",
-        "side": "long",
-        "entry": 224.09500122070312,
-        "exit": 212.05999755859375,
-        "date": "2026-09-25",
-        "exitDate": "2026-10-08",
-        "pct": -5.37
-      },
-      {
-        "t": "COIN",
-        "side": "long",
-        "entry": 191.52499389648438,
-        "exit": 178.22999572753906,
-        "date": "2026-09-29",
-        "exitDate": "2026-10-07",
-        "pct": -6.94
-      },
-      {
-        "t": "CDNS",
-        "side": "long",
-        "entry": 358.0299987792969,
-        "exit": 356.29998779296875,
-        "date": "2026-10-05",
-        "exitDate": "2026-10-07",
-        "pct": -0.48
       }
     ],
     "inverse_stc": [
+      {
+        "t": "PEP",
+        "side": "long",
+        "entry": 137.85499572753906,
+        "exit": 138.74,
+        "date": "2026-12-15",
+        "exitDate": "2026-12-18",
+        "pct": 0.64
+      },
+      {
+        "t": "MCD",
+        "side": "long",
+        "entry": 284.44000244140625,
+        "exit": 281.82,
+        "date": "2026-12-15",
+        "exitDate": "2026-12-18",
+        "pct": -0.92
+      },
+      {
+        "t": "IBM",
+        "side": "long",
+        "entry": 266.4700012207031,
+        "exit": 281.87,
+        "date": "2026-12-16",
+        "exitDate": "2026-12-18",
+        "pct": 5.78
+      },
+      {
+        "t": "REGN",
+        "side": "long",
+        "entry": 1022.780029296875,
+        "exit": 1022.98,
+        "date": "2026-12-16",
+        "exitDate": "2026-12-18",
+        "pct": 0.02
+      },
+      {
+        "t": "FTNT",
+        "side": "long",
+        "entry": 176.47999572753906,
+        "exit": 194.78,
+        "date": "2026-12-17",
+        "exitDate": "2026-12-18",
+        "pct": 10.37
+      },
       {
         "t": "AMGN",
         "side": "long",
@@ -19020,51 +18960,6 @@
         "date": "2026-12-03",
         "exitDate": "2026-12-07",
         "pct": -0.27
-      },
-      {
-        "t": "XLV",
-        "side": "long",
-        "entry": 185.69000244140625,
-        "exit": 185.46,
-        "date": "2026-12-04",
-        "exitDate": "2026-12-07",
-        "pct": -0.12
-      },
-      {
-        "t": "ROP",
-        "side": "long",
-        "entry": 503.20001220703125,
-        "exit": 496.275,
-        "date": "2026-12-04",
-        "exitDate": "2026-12-07",
-        "pct": -1.38
-      },
-      {
-        "t": "PG",
-        "side": "long",
-        "entry": 177.5800018310547,
-        "exit": 177.175,
-        "date": "2026-12-04",
-        "exitDate": "2026-12-07",
-        "pct": -0.23
-      },
-      {
-        "t": "MCD",
-        "side": "long",
-        "entry": 285.93499755859375,
-        "exit": 287.8,
-        "date": "2026-12-04",
-        "exitDate": "2026-12-07",
-        "pct": 0.65
-      },
-      {
-        "t": "VZ",
-        "side": "long",
-        "entry": 46.595001220703125,
-        "exit": 49.16,
-        "date": "2026-11-30",
-        "exitDate": "2026-12-04",
-        "pct": 5.5
       }
     ],
     "kalshi_winners": [
@@ -19214,6 +19109,24 @@
       }
     ],
     "kestrel": [
+      {
+        "t": "PDD",
+        "side": "short",
+        "entry": 87.7300033569336,
+        "exit": 87.51000213623047,
+        "date": "2026-12-15",
+        "exitDate": "2026-12-18",
+        "pct": 0.25
+      },
+      {
+        "t": "TMUS",
+        "side": "short",
+        "entry": 153.77499389648438,
+        "exit": 162.27999877929688,
+        "date": "2026-12-16",
+        "exitDate": "2026-12-18",
+        "pct": -5.53
+      },
       {
         "t": "USB",
         "side": "short",
@@ -19735,24 +19648,6 @@
         "date": "2026-11-16",
         "exitDate": "2026-11-19",
         "pct": 1.21
-      },
-      {
-        "t": "DE",
-        "side": "long",
-        "entry": 665.719970703125,
-        "exit": 626.2899780273438,
-        "date": "2026-11-16",
-        "exitDate": "2026-11-19",
-        "pct": -5.92
-      },
-      {
-        "t": "XLU",
-        "side": "long",
-        "entry": 44.35499954223633,
-        "exit": 43.025001525878906,
-        "date": "2026-11-16",
-        "exitDate": "2026-11-19",
-        "pct": -3
       }
     ],
     "kestrel_elite": [
@@ -22080,6 +21975,150 @@
     ],
     "onepct": [
       {
+        "t": "MRK",
+        "side": "long",
+        "entry": 137.36500549316406,
+        "exit": 136.337,
+        "date": "2026-12-14",
+        "exitDate": "2026-12-18",
+        "pct": -0.75
+      },
+      {
+        "t": "PG",
+        "side": "long",
+        "entry": 172.8800048828125,
+        "exit": 173.19,
+        "date": "2026-12-14",
+        "exitDate": "2026-12-18",
+        "pct": 0.18
+      },
+      {
+        "t": "CL",
+        "side": "long",
+        "entry": 95.48999786376953,
+        "exit": 94.71,
+        "date": "2026-12-14",
+        "exitDate": "2026-12-18",
+        "pct": -0.82
+      },
+      {
+        "t": "IBM",
+        "side": "long",
+        "entry": 264.3575134277344,
+        "exit": 277.48,
+        "date": "2026-12-15",
+        "exitDate": "2026-12-18",
+        "pct": 4.96
+      },
+      {
+        "t": "KO",
+        "side": "long",
+        "entry": 91.88500213623047,
+        "exit": 93.12,
+        "date": "2026-12-16",
+        "exitDate": "2026-12-18",
+        "pct": 1.34
+      },
+      {
+        "t": "DG",
+        "side": "long",
+        "entry": 136.12319946289062,
+        "exit": 141.84,
+        "date": "2026-12-16",
+        "exitDate": "2026-12-18",
+        "pct": 4.2
+      },
+      {
+        "t": "LMT",
+        "side": "long",
+        "entry": 576.7899780273438,
+        "exit": 587.415,
+        "date": "2026-12-16",
+        "exitDate": "2026-12-18",
+        "pct": 1.84
+      },
+      {
+        "t": "EL",
+        "side": "long",
+        "entry": 103.8550033569336,
+        "exit": 107.76,
+        "date": "2026-12-17",
+        "exitDate": "2026-12-18",
+        "pct": 3.76
+      },
+      {
+        "t": "BBY",
+        "side": "long",
+        "entry": 93.77999877929688,
+        "exit": 95.21,
+        "date": "2026-12-14",
+        "exitDate": "2026-12-18",
+        "pct": 1.52
+      },
+      {
+        "t": "CAH",
+        "side": "long",
+        "entry": 265.32000732421875,
+        "exit": 268.277,
+        "date": "2026-12-14",
+        "exitDate": "2026-12-18",
+        "pct": 1.11
+      },
+      {
+        "t": "CHD",
+        "side": "long",
+        "entry": 110.6050033569336,
+        "exit": 109.985,
+        "date": "2026-12-14",
+        "exitDate": "2026-12-18",
+        "pct": -0.56
+      },
+      {
+        "t": "ABT",
+        "side": "long",
+        "entry": 103.55999755859375,
+        "exit": 104.74,
+        "date": "2026-12-15",
+        "exitDate": "2026-12-18",
+        "pct": 1.14
+      },
+      {
+        "t": "HST",
+        "side": "long",
+        "entry": 23.681699752807617,
+        "exit": 23.94,
+        "date": "2026-12-16",
+        "exitDate": "2026-12-18",
+        "pct": 1.09
+      },
+      {
+        "t": "MCK",
+        "side": "long",
+        "entry": 1015.5570068359375,
+        "exit": 1063.265,
+        "date": "2026-12-17",
+        "exitDate": "2026-12-18",
+        "pct": 4.7
+      },
+      {
+        "t": "CHTR",
+        "side": "long",
+        "entry": 169.5500030517578,
+        "exit": 179.44,
+        "date": "2026-12-17",
+        "exitDate": "2026-12-18",
+        "pct": 5.83
+      },
+      {
+        "t": "EG",
+        "side": "long",
+        "entry": 382.7699890136719,
+        "exit": 389.47,
+        "date": "2026-12-17",
+        "exitDate": "2026-12-18",
+        "pct": 1.75
+      },
+      {
         "t": "UPS",
         "side": "long",
         "entry": 106.93000030517578,
@@ -22474,150 +22513,6 @@
         "date": "2026-12-09",
         "exitDate": "2026-12-10",
         "pct": -4.14
-      },
-      {
-        "t": "AEP",
-        "side": "long",
-        "entry": 129.1699981689453,
-        "exit": 125.81,
-        "date": "2026-12-07",
-        "exitDate": "2026-12-09",
-        "pct": -2.6
-      },
-      {
-        "t": "NEE",
-        "side": "long",
-        "entry": 87.29000091552734,
-        "exit": 85.17,
-        "date": "2026-12-07",
-        "exitDate": "2026-12-09",
-        "pct": -2.43
-      },
-      {
-        "t": "AEP",
-        "side": "long",
-        "entry": 129.1699981689453,
-        "exit": 125.855,
-        "date": "2026-12-07",
-        "exitDate": "2026-12-09",
-        "pct": -2.57
-      },
-      {
-        "t": "CCI",
-        "side": "long",
-        "entry": 84.9749984741211,
-        "exit": 86.35,
-        "date": "2026-12-08",
-        "exitDate": "2026-12-09",
-        "pct": 1.62
-      },
-      {
-        "t": "AMZN",
-        "side": "long",
-        "entry": 254.46499633789062,
-        "exit": 258.03,
-        "date": "2026-12-04",
-        "exitDate": "2026-12-08",
-        "pct": 1.4
-      },
-      {
-        "t": "BXP",
-        "side": "long",
-        "entry": 63.04499816894531,
-        "exit": 62.85,
-        "date": "2026-12-04",
-        "exitDate": "2026-12-08",
-        "pct": -0.31
-      },
-      {
-        "t": "HLT",
-        "side": "long",
-        "entry": 368.5199890136719,
-        "exit": 373.8,
-        "date": "2026-12-04",
-        "exitDate": "2026-12-08",
-        "pct": 1.43
-      },
-      {
-        "t": "AON",
-        "side": "long",
-        "entry": 340.9800109863281,
-        "exit": 338.78,
-        "date": "2026-12-01",
-        "exitDate": "2026-12-07",
-        "pct": -0.65
-      },
-      {
-        "t": "AIG",
-        "side": "long",
-        "entry": 81.80000305175781,
-        "exit": 80.81,
-        "date": "2026-12-01",
-        "exitDate": "2026-12-07",
-        "pct": -1.21
-      },
-      {
-        "t": "ABBV",
-        "side": "long",
-        "entry": 289.5419921875,
-        "exit": 291.25,
-        "date": "2026-12-01",
-        "exitDate": "2026-12-07",
-        "pct": 0.59
-      },
-      {
-        "t": "GILD",
-        "side": "long",
-        "entry": 174.86000061035156,
-        "exit": 174.988,
-        "date": "2026-12-01",
-        "exitDate": "2026-12-07",
-        "pct": 0.07
-      },
-      {
-        "t": "COP",
-        "side": "long",
-        "entry": 137.07000732421875,
-        "exit": 139.42,
-        "date": "2026-12-04",
-        "exitDate": "2026-12-07",
-        "pct": 1.71
-      },
-      {
-        "t": "EOG",
-        "side": "long",
-        "entry": 149.27999877929688,
-        "exit": 151.95,
-        "date": "2026-12-04",
-        "exitDate": "2026-12-07",
-        "pct": 1.79
-      },
-      {
-        "t": "ABBV",
-        "side": "long",
-        "entry": 289.4049987792969,
-        "exit": 290.51,
-        "date": "2026-12-01",
-        "exitDate": "2026-12-07",
-        "pct": 0.38
-      },
-      {
-        "t": "AFL",
-        "side": "long",
-        "entry": 125.33000183105469,
-        "exit": 125.47,
-        "date": "2026-12-01",
-        "exitDate": "2026-12-07",
-        "pct": 0.11
-      },
-      {
-        "t": "AVY",
-        "side": "long",
-        "entry": 187.0850067138672,
-        "exit": 185.8,
-        "date": "2026-12-01",
-        "exitDate": "2026-12-07",
-        "pct": -0.69
       }
     ],
     "onepct_v2_winners": [
@@ -23897,6 +23792,195 @@
     ],
     "options_flow": [
       {
+        "t": "SNOW",
+        "side": "short",
+        "entry": 283.61,
+        "exit": 294.92,
+        "date": "2026-12-14",
+        "exitDate": "2026-12-18",
+        "pct": -3.99
+      },
+      {
+        "t": "NFLX",
+        "side": "long",
+        "entry": 58.07,
+        "exit": 61.26,
+        "date": "2026-12-15",
+        "exitDate": "2026-12-18",
+        "pct": 5.49
+      },
+      {
+        "t": "ADBE",
+        "side": "short",
+        "entry": 198.27,
+        "exit": 203.52,
+        "date": "2026-12-15",
+        "exitDate": "2026-12-18",
+        "pct": -2.65
+      },
+      {
+        "t": "JPM",
+        "side": "long",
+        "entry": 291.095,
+        "exit": 303.46,
+        "date": "2026-12-15",
+        "exitDate": "2026-12-18",
+        "pct": 4.25
+      },
+      {
+        "t": "PYPL",
+        "side": "short",
+        "entry": 53.58,
+        "exit": 54.77,
+        "date": "2026-12-15",
+        "exitDate": "2026-12-18",
+        "pct": -2.22
+      },
+      {
+        "t": "DKNG",
+        "side": "short",
+        "entry": 15.83,
+        "exit": 17.02,
+        "date": "2026-12-15",
+        "exitDate": "2026-12-18",
+        "pct": -7.52
+      },
+      {
+        "t": "LLY",
+        "side": "long",
+        "entry": 1337.79,
+        "exit": 1294.376,
+        "date": "2026-12-16",
+        "exitDate": "2026-12-18",
+        "pct": -3.25
+      },
+      {
+        "t": "XOM",
+        "side": "long",
+        "entry": 146.37,
+        "exit": 152.44,
+        "date": "2026-12-16",
+        "exitDate": "2026-12-18",
+        "pct": 4.15
+      },
+      {
+        "t": "DIS",
+        "side": "short",
+        "entry": 124.855,
+        "exit": 128.54,
+        "date": "2026-12-16",
+        "exitDate": "2026-12-18",
+        "pct": -2.95
+      },
+      {
+        "t": "NKE",
+        "side": "long",
+        "entry": 33.855,
+        "exit": 32.215,
+        "date": "2026-12-16",
+        "exitDate": "2026-12-18",
+        "pct": -4.84
+      },
+      {
+        "t": "SBUX",
+        "side": "long",
+        "entry": 101.34,
+        "exit": 104.73,
+        "date": "2026-12-16",
+        "exitDate": "2026-12-18",
+        "pct": 3.35
+      },
+      {
+        "t": "MSFT",
+        "side": "short",
+        "entry": 435.853,
+        "exit": 447.605,
+        "date": "2026-12-17",
+        "exitDate": "2026-12-18",
+        "pct": -2.7
+      },
+      {
+        "t": "META",
+        "side": "short",
+        "entry": 697.2,
+        "exit": 712.16,
+        "date": "2026-12-17",
+        "exitDate": "2026-12-18",
+        "pct": -2.15
+      },
+      {
+        "t": "BAC",
+        "side": "short",
+        "entry": 45.525,
+        "exit": 46.499,
+        "date": "2026-12-17",
+        "exitDate": "2026-12-18",
+        "pct": -2.14
+      },
+      {
+        "t": "HOOD",
+        "side": "long",
+        "entry": 69.525,
+        "exit": 72.125,
+        "date": "2026-12-17",
+        "exitDate": "2026-12-18",
+        "pct": 3.74
+      },
+      {
+        "t": "SOFI",
+        "side": "short",
+        "entry": 12.427,
+        "exit": 12.84,
+        "date": "2026-12-17",
+        "exitDate": "2026-12-18",
+        "pct": -3.32
+      },
+      {
+        "t": "HD",
+        "side": "short",
+        "entry": 325.215,
+        "exit": 331.799,
+        "date": "2026-12-17",
+        "exitDate": "2026-12-18",
+        "pct": -2.02
+      },
+      {
+        "t": "PLTR",
+        "side": "long",
+        "entry": 189,
+        "exit": 203.777,
+        "date": "2026-12-17",
+        "exitDate": "2026-12-18",
+        "pct": 7.82
+      },
+      {
+        "t": "NET",
+        "side": "long",
+        "entry": 358.655,
+        "exit": 385,
+        "date": "2026-12-17",
+        "exitDate": "2026-12-18",
+        "pct": 7.35
+      },
+      {
+        "t": "PANW",
+        "side": "long",
+        "entry": 457.485,
+        "exit": 498.84,
+        "date": "2026-12-17",
+        "exitDate": "2026-12-18",
+        "pct": 9.04
+      },
+      {
+        "t": "MU",
+        "side": "long",
+        "entry": 828.325,
+        "exit": 767.95,
+        "date": "2026-12-17",
+        "exitDate": "2026-12-18",
+        "pct": -7.29
+      },
+      {
         "t": "META",
         "side": "short",
         "entry": 677.362,
@@ -24246,198 +24330,225 @@
         "date": "2026-12-14",
         "exitDate": "2026-12-16",
         "pct": -3.18
-      },
+      }
+    ],
+    "options_flow_v2": [
       {
-        "t": "MA",
-        "side": "long",
-        "entry": 660.455,
-        "exit": 642.81,
+        "t": "SNOW",
+        "side": "short",
+        "entry": 283.5,
+        "exit": 294.85,
         "date": "2026-12-14",
-        "exitDate": "2026-12-16",
-        "pct": -2.67
+        "exitDate": "2026-12-18",
+        "pct": -4
       },
       {
-        "t": "DIS",
-        "side": "short",
-        "entry": 132.81,
-        "exit": 124.855,
-        "date": "2026-12-14",
-        "exitDate": "2026-12-16",
-        "pct": 5.99
-      },
-      {
-        "t": "NKE",
-        "side": "short",
-        "entry": 35.025,
-        "exit": 33.855,
-        "date": "2026-12-14",
-        "exitDate": "2026-12-16",
-        "pct": 3.34
-      },
-      {
-        "t": "ARM",
+        "t": "NFLX",
         "side": "long",
-        "entry": 160.435,
-        "exit": 167.92,
-        "date": "2026-12-14",
-        "exitDate": "2026-12-16",
-        "pct": 4.67
+        "entry": 58.0703,
+        "exit": 61.26,
+        "date": "2026-12-15",
+        "exitDate": "2026-12-18",
+        "pct": 5.49
       },
       {
-        "t": "AMD",
+        "t": "ADBE",
         "side": "short",
-        "entry": 407.86,
-        "exit": 441.85,
+        "entry": 198.2494,
+        "exit": 203.49,
         "date": "2026-12-15",
-        "exitDate": "2026-12-16",
-        "pct": -8.33
+        "exitDate": "2026-12-18",
+        "pct": -2.64
       },
       {
-        "t": "COIN",
+        "t": "JPM",
+        "side": "long",
+        "entry": 291.09,
+        "exit": 303.36,
+        "date": "2026-12-15",
+        "exitDate": "2026-12-18",
+        "pct": 4.22
+      },
+      {
+        "t": "PYPL",
         "side": "short",
-        "entry": 90.688,
-        "exit": 86.572,
+        "entry": 53.55,
+        "exit": 54.805,
         "date": "2026-12-15",
-        "exitDate": "2026-12-16",
-        "pct": 4.54
+        "exitDate": "2026-12-18",
+        "pct": -2.34
       },
       {
-        "t": "PFE",
-        "side": "short",
-        "entry": 26.785,
-        "exit": 25.865,
-        "date": "2026-12-15",
-        "exitDate": "2026-12-16",
-        "pct": 3.43
-      },
-      {
-        "t": "MU",
+        "t": "AAPL",
         "side": "long",
-        "entry": 758.35,
-        "exit": 786.021,
-        "date": "2026-12-15",
-        "exitDate": "2026-12-16",
-        "pct": 3.65
-      },
-      {
-        "t": "TSM",
-        "side": "long",
-        "entry": 318.98,
-        "exit": 330.77,
-        "date": "2026-12-15",
-        "exitDate": "2026-12-16",
-        "pct": 3.7
-      },
-      {
-        "t": "XYZ",
-        "side": "long",
-        "entry": 73.96,
-        "exit": 72.92,
-        "date": "2026-12-10",
-        "exitDate": "2026-12-15",
-        "pct": -1.41
+        "entry": 324.87,
+        "exit": 335.75,
+        "date": "2026-12-16",
+        "exitDate": "2026-12-18",
+        "pct": 3.35
       },
       {
         "t": "LLY",
         "side": "short",
-        "entry": 1393.04,
-        "exit": 1356.555,
-        "date": "2026-12-10",
-        "exitDate": "2026-12-15",
-        "pct": 2.62
+        "entry": 1336.55,
+        "exit": 1294.13,
+        "date": "2026-12-16",
+        "exitDate": "2026-12-18",
+        "pct": 3.17
       },
       {
-        "t": "HD",
+        "t": "DIS",
         "side": "short",
-        "entry": 344.321,
-        "exit": 335.48,
-        "date": "2026-12-10",
-        "exitDate": "2026-12-15",
-        "pct": 2.57
+        "entry": 124.97,
+        "exit": 128.535,
+        "date": "2026-12-16",
+        "exitDate": "2026-12-18",
+        "pct": -2.85
       },
       {
-        "t": "SBUX",
+        "t": "COST",
         "side": "short",
-        "entry": 105.519,
-        "exit": 103.68,
-        "date": "2026-12-10",
-        "exitDate": "2026-12-15",
-        "pct": 1.74
+        "entry": 1010.34,
+        "exit": 1032.125,
+        "date": "2026-12-16",
+        "exitDate": "2026-12-18",
+        "pct": -2.16
       },
       {
-        "t": "TSM",
+        "t": "NKE",
         "side": "short",
-        "entry": 329.75,
-        "exit": 318.85,
-        "date": "2026-12-10",
-        "exitDate": "2026-12-15",
-        "pct": 3.31
+        "entry": 33.83,
+        "exit": 32.22,
+        "date": "2026-12-16",
+        "exitDate": "2026-12-18",
+        "pct": 4.76
       },
       {
-        "t": "AAPL",
+        "t": "DKNG",
         "side": "short",
-        "entry": 339.68,
-        "exit": 329.254,
-        "date": "2026-12-11",
-        "exitDate": "2026-12-15",
-        "pct": 3.07
+        "entry": 15.78,
+        "exit": 17.04,
+        "date": "2026-12-16",
+        "exitDate": "2026-12-18",
+        "pct": -7.98
+      },
+      {
+        "t": "MSFT",
+        "side": "short",
+        "entry": 435.77,
+        "exit": 447.75,
+        "date": "2026-12-17",
+        "exitDate": "2026-12-18",
+        "pct": -2.75
+      },
+      {
+        "t": "AMZN",
+        "side": "short",
+        "entry": 258.15,
+        "exit": 264.13,
+        "date": "2026-12-17",
+        "exitDate": "2026-12-18",
+        "pct": -2.32
       },
       {
         "t": "NVDA",
         "side": "short",
-        "entry": 125.667,
-        "exit": 120.5,
-        "date": "2026-12-11",
-        "exitDate": "2026-12-15",
-        "pct": 4.11
+        "entry": 132.9268,
+        "exit": 135.63,
+        "date": "2026-12-17",
+        "exitDate": "2026-12-18",
+        "pct": -2.03
       },
       {
-        "t": "INTC",
+        "t": "META",
         "side": "short",
-        "entry": 54.4,
-        "exit": 51.735,
-        "date": "2026-12-11",
-        "exitDate": "2026-12-15",
-        "pct": 4.9
+        "entry": 697.2539,
+        "exit": 712.915,
+        "date": "2026-12-17",
+        "exitDate": "2026-12-18",
+        "pct": -2.25
+      },
+      {
+        "t": "TSLA",
+        "side": "short",
+        "entry": 377.21,
+        "exit": 385.755,
+        "date": "2026-12-17",
+        "exitDate": "2026-12-18",
+        "pct": -2.27
       },
       {
         "t": "BAC",
         "side": "short",
-        "entry": 45.725,
-        "exit": 43.995,
-        "date": "2026-12-11",
-        "exitDate": "2026-12-15",
-        "pct": 3.78
+        "entry": 45.51,
+        "exit": 46.49,
+        "date": "2026-12-17",
+        "exitDate": "2026-12-18",
+        "pct": -2.15
       },
       {
         "t": "HOOD",
-        "side": "short",
-        "entry": 68.27,
-        "exit": 65.21,
-        "date": "2026-12-11",
-        "exitDate": "2026-12-15",
-        "pct": 4.48
+        "side": "long",
+        "entry": 69.555,
+        "exit": 72.19,
+        "date": "2026-12-17",
+        "exitDate": "2026-12-18",
+        "pct": 3.79
       },
       {
         "t": "SOFI",
         "side": "short",
-        "entry": 12.845,
-        "exit": 12.245,
-        "date": "2026-12-11",
-        "exitDate": "2026-12-15",
-        "pct": 4.67
+        "entry": 12.435,
+        "exit": 12.845,
+        "date": "2026-12-17",
+        "exitDate": "2026-12-18",
+        "pct": -3.3
       },
       {
-        "t": "COST",
+        "t": "SHOP",
+        "side": "short",
+        "entry": 165.045,
+        "exit": 169.42,
+        "date": "2026-12-17",
+        "exitDate": "2026-12-18",
+        "pct": -2.65
+      },
+      {
+        "t": "PLTR",
         "side": "long",
-        "entry": 1053.27,
-        "exit": 1026.25,
-        "date": "2026-12-11",
-        "exitDate": "2026-12-15",
-        "pct": -2.57
-      }
-    ],
-    "options_flow_v2": [
+        "entry": 188.94,
+        "exit": 203.655,
+        "date": "2026-12-17",
+        "exitDate": "2026-12-18",
+        "pct": 7.79
+      },
+      {
+        "t": "NET",
+        "side": "short",
+        "entry": 358.88,
+        "exit": 384.856,
+        "date": "2026-12-17",
+        "exitDate": "2026-12-18",
+        "pct": -7.24
+      },
+      {
+        "t": "PANW",
+        "side": "long",
+        "entry": 457.78,
+        "exit": 498.655,
+        "date": "2026-12-17",
+        "exitDate": "2026-12-18",
+        "pct": 8.93
+      },
+      {
+        "t": "MU",
+        "side": "short",
+        "entry": 827.4,
+        "exit": 767.675,
+        "date": "2026-12-17",
+        "exitDate": "2026-12-18",
+        "pct": 7.22
+      },
       {
         "t": "META",
         "side": "short",
@@ -24761,225 +24872,63 @@
         "date": "2026-12-11",
         "exitDate": "2026-12-16",
         "pct": 4.09
-      },
-      {
-        "t": "UBER",
-        "side": "short",
-        "entry": 60.33,
-        "exit": 56.415,
-        "date": "2026-12-11",
-        "exitDate": "2026-12-16",
-        "pct": 6.49
-      },
-      {
-        "t": "SMCI",
-        "side": "short",
-        "entry": 21.74,
-        "exit": 22.19,
-        "date": "2026-12-11",
-        "exitDate": "2026-12-16",
-        "pct": -2.07
-      },
-      {
-        "t": "NET",
-        "side": "long",
-        "entry": 327.5,
-        "exit": 348.44,
-        "date": "2026-12-11",
-        "exitDate": "2026-12-16",
-        "pct": 6.39
-      },
-      {
-        "t": "MSFT",
-        "side": "short",
-        "entry": 436.765,
-        "exit": 420.308,
-        "date": "2026-12-14",
-        "exitDate": "2026-12-16",
-        "pct": 3.77
-      },
-      {
-        "t": "GOOGL",
-        "side": "short",
-        "entry": 272.445,
-        "exit": 260.95,
-        "date": "2026-12-14",
-        "exitDate": "2026-12-16",
-        "pct": 4.22
-      },
-      {
-        "t": "AMZN",
-        "side": "long",
-        "entry": 255.2099,
-        "exit": 246.88,
-        "date": "2026-12-14",
-        "exitDate": "2026-12-16",
-        "pct": -3.26
-      },
-      {
-        "t": "DIS",
-        "side": "short",
-        "entry": 132.86,
-        "exit": 124.86,
-        "date": "2026-12-14",
-        "exitDate": "2026-12-16",
-        "pct": 6.02
-      },
-      {
-        "t": "HD",
-        "side": "short",
-        "entry": 344.4,
-        "exit": 326.59,
-        "date": "2026-12-14",
-        "exitDate": "2026-12-16",
-        "pct": 5.17
-      },
-      {
-        "t": "NKE",
-        "side": "short",
-        "entry": 35.0005,
-        "exit": 33.828,
-        "date": "2026-12-14",
-        "exitDate": "2026-12-16",
-        "pct": 3.35
-      },
-      {
-        "t": "DKNG",
-        "side": "short",
-        "entry": 16.31,
-        "exit": 15.77,
-        "date": "2026-12-14",
-        "exitDate": "2026-12-16",
-        "pct": 3.31
-      },
-      {
-        "t": "ARM",
-        "side": "short",
-        "entry": 160.81,
-        "exit": 167.54,
-        "date": "2026-12-14",
-        "exitDate": "2026-12-16",
-        "pct": -4.19
-      },
-      {
-        "t": "AMD",
-        "side": "short",
-        "entry": 408.36,
-        "exit": 441.705,
-        "date": "2026-12-15",
-        "exitDate": "2026-12-16",
-        "pct": -8.17
-      },
-      {
-        "t": "CRM",
-        "side": "short",
-        "entry": 161.955,
-        "exit": 154.56,
-        "date": "2026-12-15",
-        "exitDate": "2026-12-16",
-        "pct": 4.57
-      },
-      {
-        "t": "AVGO",
-        "side": "short",
-        "entry": 352.37,
-        "exit": 359.44,
-        "date": "2026-12-15",
-        "exitDate": "2026-12-16",
-        "pct": -2.01
-      },
-      {
-        "t": "ORCL",
-        "side": "short",
-        "entry": 107.69,
-        "exit": 110.57,
-        "date": "2026-12-15",
-        "exitDate": "2026-12-16",
-        "pct": -2.67
-      },
-      {
-        "t": "COIN",
-        "side": "short",
-        "entry": 90.89,
-        "exit": 86.485,
-        "date": "2026-12-15",
-        "exitDate": "2026-12-16",
-        "pct": 4.85
-      },
-      {
-        "t": "SOFI",
-        "side": "short",
-        "entry": 12.255,
-        "exit": 11.88,
-        "date": "2026-12-15",
-        "exitDate": "2026-12-16",
-        "pct": 3.06
-      },
-      {
-        "t": "PFE",
-        "side": "short",
-        "entry": 26.74,
-        "exit": 25.875,
-        "date": "2026-12-15",
-        "exitDate": "2026-12-16",
-        "pct": 3.23
-      },
-      {
-        "t": "MU",
-        "side": "long",
-        "entry": 757.32,
-        "exit": 785.67,
-        "date": "2026-12-15",
-        "exitDate": "2026-12-16",
-        "pct": 3.74
-      },
-      {
-        "t": "TSM",
-        "side": "short",
-        "entry": 318.7325,
-        "exit": 330.68,
-        "date": "2026-12-15",
-        "exitDate": "2026-12-16",
-        "pct": -3.75
-      },
-      {
-        "t": "CRM",
-        "side": "short",
-        "entry": 170.1701,
-        "exit": 161.934,
-        "date": "2026-12-10",
-        "exitDate": "2026-12-15",
-        "pct": 4.84
-      },
-      {
-        "t": "BAC",
-        "side": "short",
-        "entry": 45.92,
-        "exit": 43.995,
-        "date": "2026-12-10",
-        "exitDate": "2026-12-15",
-        "pct": 4.19
-      },
-      {
-        "t": "MRK",
-        "side": "short",
-        "entry": 140.925,
-        "exit": 135.615,
-        "date": "2026-12-10",
-        "exitDate": "2026-12-15",
-        "pct": 3.77
-      },
-      {
-        "t": "SBUX",
-        "side": "short",
-        "entry": 105.49,
-        "exit": 103.65,
-        "date": "2026-12-10",
-        "exitDate": "2026-12-15",
-        "pct": 1.74
       }
     ],
     "oracle": [
+      {
+        "t": "ADBE",
+        "side": "long",
+        "entry": 202.22500610351562,
+        "exit": 204.07,
+        "date": "2026-12-10",
+        "exitDate": "2026-12-18",
+        "pct": 0.91
+      },
+      {
+        "t": "RBLX",
+        "side": "short",
+        "entry": 70.98999786376953,
+        "exit": 71.31,
+        "date": "2026-12-10",
+        "exitDate": "2026-12-18",
+        "pct": -0.45
+      },
+      {
+        "t": "META",
+        "side": "short",
+        "entry": 675.5,
+        "exit": 715.15,
+        "date": "2026-12-11",
+        "exitDate": "2026-12-18",
+        "pct": -5.87
+      },
+      {
+        "t": "HAL",
+        "side": "long",
+        "entry": 27.3799991607666,
+        "exit": 29.205,
+        "date": "2026-12-14",
+        "exitDate": "2026-12-18",
+        "pct": 6.67
+      },
+      {
+        "t": "LYFT",
+        "side": "long",
+        "entry": 14.010000228881836,
+        "exit": 14.742,
+        "date": "2026-12-16",
+        "exitDate": "2026-12-18",
+        "pct": 5.22
+      },
+      {
+        "t": "CSCO",
+        "side": "short",
+        "entry": 123.72000122070312,
+        "exit": 130.23,
+        "date": "2026-12-17",
+        "exitDate": "2026-12-18",
+        "pct": -5.26
+      },
       {
         "t": "LSCC",
         "side": "short",
@@ -25465,63 +25414,18 @@
         "date": "2026-12-04",
         "exitDate": "2026-12-08",
         "pct": 4.71
-      },
-      {
-        "t": "NIO",
-        "side": "long",
-        "entry": 2.388400077819824,
-        "exit": 2.275,
-        "date": "2026-12-07",
-        "exitDate": "2026-12-08",
-        "pct": -4.75
-      },
-      {
-        "t": "CHPT",
-        "side": "long",
-        "entry": 7.650000095367432,
-        "exit": 7.34,
-        "date": "2026-12-07",
-        "exitDate": "2026-12-08",
-        "pct": -4.05
-      },
-      {
-        "t": "ROP",
-        "side": "long",
-        "entry": 484.30499267578125,
-        "exit": 496.695,
-        "date": "2026-11-27",
-        "exitDate": "2026-12-07",
-        "pct": 2.56
-      },
-      {
-        "t": "KO",
-        "side": "long",
-        "entry": 97.15499877929688,
-        "exit": 96.33,
-        "date": "2026-11-27",
-        "exitDate": "2026-12-07",
-        "pct": -0.85
-      },
-      {
-        "t": "SHOP",
-        "side": "long",
-        "entry": 135.61000061035156,
-        "exit": 155.125,
-        "date": "2026-11-30",
-        "exitDate": "2026-12-07",
-        "pct": 14.39
-      },
-      {
-        "t": "TSLA",
-        "side": "short",
-        "entry": 420.0306091308594,
-        "exit": 364.6,
-        "date": "2026-12-01",
-        "exitDate": "2026-12-07",
-        "pct": 13.2
       }
     ],
     "pairtrader": [
+      {
+        "t": "MU/SMH",
+        "side": "pair",
+        "entry": null,
+        "exit": null,
+        "date": "2026-12-16",
+        "exitDate": "2026-12-18",
+        "pct": 4.5
+      },
       {
         "t": "CL/PG",
         "side": "pair",
@@ -26052,15 +25956,6 @@
         "date": "2026-10-22",
         "exitDate": "2026-11-06",
         "pct": -0.83
-      },
-      {
-        "t": "SLB/HAL",
-        "side": "pair",
-        "entry": null,
-        "exit": null,
-        "date": "2026-10-16",
-        "exitDate": "2026-11-02",
-        "pct": 1.19
       }
     ],
     "pead": [
@@ -26717,6 +26612,42 @@
     ],
     "previral": [
       {
+        "t": "QTUM",
+        "side": "long",
+        "entry": 124.2,
+        "exit": 131.56,
+        "date": "2026-12-14",
+        "exitDate": "2026-12-18",
+        "pct": 5.93
+      },
+      {
+        "t": "FCF",
+        "side": "long",
+        "entry": 17.815,
+        "exit": 17.81,
+        "date": "2026-12-15",
+        "exitDate": "2026-12-18",
+        "pct": -0.03
+      },
+      {
+        "t": "HR",
+        "side": "long",
+        "entry": 20.345,
+        "exit": 20.31,
+        "date": "2026-12-15",
+        "exitDate": "2026-12-18",
+        "pct": -0.17
+      },
+      {
+        "t": "WAY",
+        "side": "long",
+        "entry": 26.34,
+        "exit": 28.351,
+        "date": "2026-12-16",
+        "exitDate": "2026-12-18",
+        "pct": 7.63
+      },
+      {
         "t": "NBIS",
         "side": "long",
         "entry": 89.26,
@@ -27219,42 +27150,6 @@
         "date": "2026-10-28",
         "exitDate": "2026-10-29",
         "pct": 4.95
-      },
-      {
-        "t": "SPCX",
-        "side": "long",
-        "entry": 144.995,
-        "exit": 143.35,
-        "date": "2026-10-26",
-        "exitDate": "2026-10-28",
-        "pct": -1.13
-      },
-      {
-        "t": "TP",
-        "side": "long",
-        "entry": 8.4,
-        "exit": 8.5386,
-        "date": "2026-10-21",
-        "exitDate": "2026-10-27",
-        "pct": 1.65
-      },
-      {
-        "t": "TXN",
-        "side": "long",
-        "entry": 282.99,
-        "exit": 302.38,
-        "date": "2026-10-22",
-        "exitDate": "2026-10-27",
-        "pct": 6.85
-      },
-      {
-        "t": "NYT",
-        "side": "long",
-        "entry": 69.255,
-        "exit": 69.485,
-        "date": "2026-10-22",
-        "exitDate": "2026-10-27",
-        "pct": 0.33
       }
     ],
     "riskreversal": [
@@ -28127,6 +28022,276 @@
     ],
     "scalp": [
       {
+        "t": "V",
+        "side": "long",
+        "entry": 424.1650085449219,
+        "exit": 430.215,
+        "date": "2026-12-15",
+        "exitDate": "2026-12-18",
+        "pct": 1.43
+      },
+      {
+        "t": "MRK",
+        "side": "long",
+        "entry": 135.60499572753906,
+        "exit": 136.695,
+        "date": "2026-12-15",
+        "exitDate": "2026-12-18",
+        "pct": 0.8
+      },
+      {
+        "t": "ABBV",
+        "side": "long",
+        "entry": 284.44500732421875,
+        "exit": 285.05,
+        "date": "2026-12-15",
+        "exitDate": "2026-12-18",
+        "pct": 0.21
+      },
+      {
+        "t": "ABT",
+        "side": "long",
+        "entry": 102.7249984741211,
+        "exit": 105.35,
+        "date": "2026-12-15",
+        "exitDate": "2026-12-18",
+        "pct": 2.56
+      },
+      {
+        "t": "PYPL",
+        "side": "long",
+        "entry": 53.61000061035156,
+        "exit": 54.84,
+        "date": "2026-12-15",
+        "exitDate": "2026-12-18",
+        "pct": 2.29
+      },
+      {
+        "t": "AAPL",
+        "side": "long",
+        "entry": 324.8699951171875,
+        "exit": 335.377,
+        "date": "2026-12-16",
+        "exitDate": "2026-12-18",
+        "pct": 3.23
+      },
+      {
+        "t": "DIS",
+        "side": "long",
+        "entry": 124.73500061035156,
+        "exit": 128.59,
+        "date": "2026-12-16",
+        "exitDate": "2026-12-18",
+        "pct": 3.09
+      },
+      {
+        "t": "COST",
+        "side": "long",
+        "entry": 1010.4199829101562,
+        "exit": 1032.535,
+        "date": "2026-12-16",
+        "exitDate": "2026-12-18",
+        "pct": 2.19
+      },
+      {
+        "t": "WMT",
+        "side": "long",
+        "entry": 119.69499969482422,
+        "exit": 121.85,
+        "date": "2026-12-16",
+        "exitDate": "2026-12-18",
+        "pct": 1.8
+      },
+      {
+        "t": "MSFT",
+        "side": "short",
+        "entry": 436.125,
+        "exit": 447.875,
+        "date": "2026-12-17",
+        "exitDate": "2026-12-18",
+        "pct": -2.69
+      },
+      {
+        "t": "NVDA",
+        "side": "short",
+        "entry": 132.875,
+        "exit": 135.41,
+        "date": "2026-12-17",
+        "exitDate": "2026-12-18",
+        "pct": -1.91
+      },
+      {
+        "t": "NFLX",
+        "side": "short",
+        "entry": 59.55500030517578,
+        "exit": 61.27,
+        "date": "2026-12-17",
+        "exitDate": "2026-12-18",
+        "pct": -2.88
+      },
+      {
+        "t": "INTC",
+        "side": "short",
+        "entry": 57.20000076293945,
+        "exit": 56.028,
+        "date": "2026-12-17",
+        "exitDate": "2026-12-18",
+        "pct": 2.05
+      },
+      {
+        "t": "ORCL",
+        "side": "short",
+        "entry": 117.51000213623047,
+        "exit": 119.07,
+        "date": "2026-12-17",
+        "exitDate": "2026-12-18",
+        "pct": -1.33
+      },
+      {
+        "t": "JPM",
+        "side": "short",
+        "entry": 298.2099914550781,
+        "exit": 303.605,
+        "date": "2026-12-17",
+        "exitDate": "2026-12-18",
+        "pct": -1.81
+      },
+      {
+        "t": "BAC",
+        "side": "short",
+        "entry": 45.494998931884766,
+        "exit": 46.504,
+        "date": "2026-12-17",
+        "exitDate": "2026-12-18",
+        "pct": -2.22
+      },
+      {
+        "t": "WFC",
+        "side": "short",
+        "entry": 75.93000030517578,
+        "exit": 78.22,
+        "date": "2026-12-17",
+        "exitDate": "2026-12-18",
+        "pct": -3.02
+      },
+      {
+        "t": "MS",
+        "side": "short",
+        "entry": 166.14999389648438,
+        "exit": 168.5,
+        "date": "2026-12-17",
+        "exitDate": "2026-12-18",
+        "pct": -1.41
+      },
+      {
+        "t": "HOOD",
+        "side": "short",
+        "entry": 69.45500183105469,
+        "exit": 72.065,
+        "date": "2026-12-17",
+        "exitDate": "2026-12-18",
+        "pct": -3.76
+      },
+      {
+        "t": "UNH",
+        "side": "short",
+        "entry": 345.1099853515625,
+        "exit": 350.09,
+        "date": "2026-12-17",
+        "exitDate": "2026-12-18",
+        "pct": -1.44
+      },
+      {
+        "t": "LLY",
+        "side": "long",
+        "entry": 1318.985107421875,
+        "exit": 1294.37,
+        "date": "2026-12-17",
+        "exitDate": "2026-12-18",
+        "pct": -1.87
+      },
+      {
+        "t": "XOM",
+        "side": "short",
+        "entry": 149.6699981689453,
+        "exit": 152.37,
+        "date": "2026-12-17",
+        "exitDate": "2026-12-18",
+        "pct": -1.8
+      },
+      {
+        "t": "SLB",
+        "side": "short",
+        "entry": 43.1150016784668,
+        "exit": 44.32,
+        "date": "2026-12-17",
+        "exitDate": "2026-12-18",
+        "pct": -2.79
+      },
+      {
+        "t": "CMG",
+        "side": "long",
+        "entry": 34.415000915527344,
+        "exit": 35.385,
+        "date": "2026-12-17",
+        "exitDate": "2026-12-18",
+        "pct": 2.82
+      },
+      {
+        "t": "SHOP",
+        "side": "long",
+        "entry": 164.8300018310547,
+        "exit": 169.7,
+        "date": "2026-12-17",
+        "exitDate": "2026-12-18",
+        "pct": 2.95
+      },
+      {
+        "t": "SMCI",
+        "side": "short",
+        "entry": 24.540000915527344,
+        "exit": 25.155,
+        "date": "2026-12-17",
+        "exitDate": "2026-12-18",
+        "pct": -2.51
+      },
+      {
+        "t": "MDB",
+        "side": "short",
+        "entry": 268.1700134277344,
+        "exit": 272.46,
+        "date": "2026-12-17",
+        "exitDate": "2026-12-18",
+        "pct": -1.6
+      },
+      {
+        "t": "XLE",
+        "side": "short",
+        "entry": 58.47999954223633,
+        "exit": 59.625,
+        "date": "2026-12-17",
+        "exitDate": "2026-12-18",
+        "pct": -1.96
+      },
+      {
+        "t": "XLF",
+        "side": "short",
+        "entry": 53.834999084472656,
+        "exit": 54.9,
+        "date": "2026-12-17",
+        "exitDate": "2026-12-18",
+        "pct": -1.98
+      },
+      {
+        "t": "XLK",
+        "side": "short",
+        "entry": 162.5500030517578,
+        "exit": 165.24,
+        "date": "2026-12-17",
+        "exitDate": "2026-12-18",
+        "pct": -1.65
+      },
+      {
         "t": "META",
         "side": "short",
         "entry": 668.4949951171875,
@@ -28395,279 +28560,234 @@
         "date": "2026-12-14",
         "exitDate": "2026-12-16",
         "pct": -3.94
-      },
-      {
-        "t": "AAPL",
-        "side": "long",
-        "entry": 329.29998779296875,
-        "exit": 324.91,
-        "date": "2026-12-15",
-        "exitDate": "2026-12-16",
-        "pct": -1.33
-      },
-      {
-        "t": "AMZN",
-        "side": "short",
-        "entry": 254.96499633789062,
-        "exit": 247.085,
-        "date": "2026-12-15",
-        "exitDate": "2026-12-16",
-        "pct": 3.09
-      },
-      {
-        "t": "ORCL",
-        "side": "long",
-        "entry": 107.77999877929688,
-        "exit": 110.855,
-        "date": "2026-12-15",
-        "exitDate": "2026-12-16",
-        "pct": 2.85
-      },
-      {
-        "t": "MA",
-        "side": "long",
-        "entry": 649.5599975585938,
-        "exit": 641.415,
-        "date": "2026-12-15",
-        "exitDate": "2026-12-16",
-        "pct": -1.25
-      },
-      {
-        "t": "LLY",
-        "side": "long",
-        "entry": 1357.6300048828125,
-        "exit": 1336.97,
-        "date": "2026-12-15",
-        "exitDate": "2026-12-16",
-        "pct": -1.52
-      },
-      {
-        "t": "HD",
-        "side": "long",
-        "entry": 335.70001220703125,
-        "exit": 326.78,
-        "date": "2026-12-15",
-        "exitDate": "2026-12-16",
-        "pct": -2.66
-      },
-      {
-        "t": "LOW",
-        "side": "long",
-        "entry": 221.5,
-        "exit": 215.1,
-        "date": "2026-12-15",
-        "exitDate": "2026-12-16",
-        "pct": -2.89
-      },
-      {
-        "t": "CMG",
-        "side": "long",
-        "entry": 37.349998474121094,
-        "exit": 36.63,
-        "date": "2026-12-15",
-        "exitDate": "2026-12-16",
-        "pct": -1.93
-      },
-      {
-        "t": "DDOG",
-        "side": "short",
-        "entry": 178.13999938964844,
-        "exit": 185.485,
-        "date": "2026-12-15",
-        "exitDate": "2026-12-16",
-        "pct": -4.12
-      },
-      {
-        "t": "NET",
-        "side": "long",
-        "entry": 334.8599853515625,
-        "exit": 349,
-        "date": "2026-12-15",
-        "exitDate": "2026-12-16",
-        "pct": 4.22
-      },
-      {
-        "t": "PANW",
-        "side": "long",
-        "entry": 439.6000061035156,
-        "exit": 454.9,
-        "date": "2026-12-15",
-        "exitDate": "2026-12-16",
-        "pct": 3.48
-      },
-      {
-        "t": "AAPL",
-        "side": "long",
-        "entry": 338.1300048828125,
-        "exit": 329.335,
-        "date": "2026-12-14",
-        "exitDate": "2026-12-15",
-        "pct": -2.6
-      },
-      {
-        "t": "NVDA",
-        "side": "short",
-        "entry": 128.3249969482422,
-        "exit": 120.671,
-        "date": "2026-12-14",
-        "exitDate": "2026-12-15",
-        "pct": 5.96
-      },
-      {
-        "t": "AMD",
-        "side": "short",
-        "entry": 437.2550048828125,
-        "exit": 408.68,
-        "date": "2026-12-14",
-        "exitDate": "2026-12-15",
-        "pct": 6.54
-      },
-      {
-        "t": "AVGO",
-        "side": "short",
-        "entry": 362.1000061035156,
-        "exit": 352.75,
-        "date": "2026-12-14",
-        "exitDate": "2026-12-15",
-        "pct": 2.58
-      },
-      {
-        "t": "ADBE",
-        "side": "short",
-        "entry": 209.52999877929688,
-        "exit": 198.68,
-        "date": "2026-12-14",
-        "exitDate": "2026-12-15",
-        "pct": 5.18
-      },
-      {
-        "t": "ORCL",
-        "side": "short",
-        "entry": 102.95999908447266,
-        "exit": 107.785,
-        "date": "2026-12-14",
-        "exitDate": "2026-12-15",
-        "pct": -4.69
-      },
-      {
-        "t": "GS",
-        "side": "short",
-        "entry": 793.7899780273438,
-        "exit": 772.6,
-        "date": "2026-12-14",
-        "exitDate": "2026-12-15",
-        "pct": 2.67
-      },
-      {
-        "t": "MA",
-        "side": "long",
-        "entry": 660.0900268554688,
-        "exit": 649.56,
-        "date": "2026-12-14",
-        "exitDate": "2026-12-15",
-        "pct": -1.6
-      },
-      {
-        "t": "SOFI",
-        "side": "short",
-        "entry": 12.805000305175781,
-        "exit": 12.26,
-        "date": "2026-12-14",
-        "exitDate": "2026-12-15",
-        "pct": 4.26
-      },
-      {
-        "t": "PFE",
-        "side": "long",
-        "entry": 27.780000686645508,
-        "exit": 26.81,
-        "date": "2026-12-14",
-        "exitDate": "2026-12-15",
-        "pct": -3.49
-      },
-      {
-        "t": "MRK",
-        "side": "long",
-        "entry": 137.89999389648438,
-        "exit": 135.705,
-        "date": "2026-12-14",
-        "exitDate": "2026-12-15",
-        "pct": -1.59
-      },
-      {
-        "t": "NKE",
-        "side": "short",
-        "entry": 35.02159881591797,
-        "exit": 34.13,
-        "date": "2026-12-14",
-        "exitDate": "2026-12-15",
-        "pct": 2.55
-      },
-      {
-        "t": "SPOT",
-        "side": "long",
-        "entry": 627.9099731445312,
-        "exit": 607.18,
-        "date": "2026-12-14",
-        "exitDate": "2026-12-15",
-        "pct": -3.3
-      },
-      {
-        "t": "CRWD",
-        "side": "long",
-        "entry": 238.1699981689453,
-        "exit": 230.825,
-        "date": "2026-12-14",
-        "exitDate": "2026-12-15",
-        "pct": -3.08
-      },
-      {
-        "t": "PANW",
-        "side": "long",
-        "entry": 448.32000732421875,
-        "exit": 439.605,
-        "date": "2026-12-14",
-        "exitDate": "2026-12-15",
-        "pct": -1.94
-      },
-      {
-        "t": "ZS",
-        "side": "long",
-        "entry": 265.739990234375,
-        "exit": 257.91,
-        "date": "2026-12-14",
-        "exitDate": "2026-12-15",
-        "pct": -2.95
-      },
-      {
-        "t": "TSM",
-        "side": "short",
-        "entry": 333.3299865722656,
-        "exit": 319,
-        "date": "2026-12-14",
-        "exitDate": "2026-12-15",
-        "pct": 4.3
-      },
-      {
-        "t": "XLK",
-        "side": "short",
-        "entry": 158.3498992919922,
-        "exit": 153.11,
-        "date": "2026-12-14",
-        "exitDate": "2026-12-15",
-        "pct": 3.31
-      },
-      {
-        "t": "SMH",
-        "side": "short",
-        "entry": 432.57000732421875,
-        "exit": 413.77,
-        "date": "2026-12-14",
-        "exitDate": "2026-12-15",
-        "pct": 4.35
       }
     ],
     "scalp_inverse": [
+      {
+        "t": "AAPL",
+        "side": "short",
+        "entry": 329.510009765625,
+        "exit": 335.71,
+        "date": "2026-12-15",
+        "exitDate": "2026-12-18",
+        "pct": -1.88
+      },
+      {
+        "t": "V",
+        "side": "short",
+        "entry": 424.2349853515625,
+        "exit": 430.29,
+        "date": "2026-12-15",
+        "exitDate": "2026-12-18",
+        "pct": -1.43
+      },
+      {
+        "t": "ABBV",
+        "side": "short",
+        "entry": 284.3699951171875,
+        "exit": 285.16,
+        "date": "2026-12-15",
+        "exitDate": "2026-12-18",
+        "pct": -0.28
+      },
+      {
+        "t": "ABT",
+        "side": "short",
+        "entry": 102.75,
+        "exit": 105.4,
+        "date": "2026-12-15",
+        "exitDate": "2026-12-18",
+        "pct": -2.58
+      },
+      {
+        "t": "PYPL",
+        "side": "short",
+        "entry": 53.580101013183594,
+        "exit": 54.83,
+        "date": "2026-12-15",
+        "exitDate": "2026-12-18",
+        "pct": -2.33
+      },
+      {
+        "t": "COST",
+        "side": "short",
+        "entry": 1010.5150146484375,
+        "exit": 1032.545,
+        "date": "2026-12-16",
+        "exitDate": "2026-12-18",
+        "pct": -2.18
+      },
+      {
+        "t": "WMT",
+        "side": "short",
+        "entry": 119.65184020996094,
+        "exit": 121.85,
+        "date": "2026-12-16",
+        "exitDate": "2026-12-18",
+        "pct": -1.84
+      },
+      {
+        "t": "FTNT",
+        "side": "long",
+        "entry": 173.30999755859375,
+        "exit": 194.755,
+        "date": "2026-12-16",
+        "exitDate": "2026-12-18",
+        "pct": 12.37
+      },
+      {
+        "t": "MSFT",
+        "side": "long",
+        "entry": 436.1700134277344,
+        "exit": 447.75,
+        "date": "2026-12-17",
+        "exitDate": "2026-12-18",
+        "pct": 2.65
+      },
+      {
+        "t": "NFLX",
+        "side": "long",
+        "entry": 59.61000061035156,
+        "exit": 61.265,
+        "date": "2026-12-17",
+        "exitDate": "2026-12-18",
+        "pct": 2.78
+      },
+      {
+        "t": "INTC",
+        "side": "long",
+        "entry": 57.2400016784668,
+        "exit": 56.075,
+        "date": "2026-12-17",
+        "exitDate": "2026-12-18",
+        "pct": -2.04
+      },
+      {
+        "t": "JPM",
+        "side": "long",
+        "entry": 298.2200012207031,
+        "exit": 303.625,
+        "date": "2026-12-17",
+        "exitDate": "2026-12-18",
+        "pct": 1.81
+      },
+      {
+        "t": "BAC",
+        "side": "long",
+        "entry": 45.51499938964844,
+        "exit": 46.51,
+        "date": "2026-12-17",
+        "exitDate": "2026-12-18",
+        "pct": 2.19
+      },
+      {
+        "t": "WFC",
+        "side": "long",
+        "entry": 75.97000122070312,
+        "exit": 78.31,
+        "date": "2026-12-17",
+        "exitDate": "2026-12-18",
+        "pct": 3.08
+      },
+      {
+        "t": "HOOD",
+        "side": "long",
+        "entry": 69.5999984741211,
+        "exit": 72.14,
+        "date": "2026-12-17",
+        "exitDate": "2026-12-18",
+        "pct": 3.65
+      },
+      {
+        "t": "LLY",
+        "side": "short",
+        "entry": 1319.3349609375,
+        "exit": 1294.941,
+        "date": "2026-12-17",
+        "exitDate": "2026-12-18",
+        "pct": 1.85
+      },
+      {
+        "t": "XOM",
+        "side": "long",
+        "entry": 149.6999969482422,
+        "exit": 152.405,
+        "date": "2026-12-17",
+        "exitDate": "2026-12-18",
+        "pct": 1.81
+      },
+      {
+        "t": "SLB",
+        "side": "long",
+        "entry": 43.11000061035156,
+        "exit": 44.33,
+        "date": "2026-12-17",
+        "exitDate": "2026-12-18",
+        "pct": 2.83
+      },
+      {
+        "t": "CMG",
+        "side": "short",
+        "entry": 34.404998779296875,
+        "exit": 35.37,
+        "date": "2026-12-17",
+        "exitDate": "2026-12-18",
+        "pct": -2.8
+      },
+      {
+        "t": "SHOP",
+        "side": "short",
+        "entry": 164.6999969482422,
+        "exit": 169.43,
+        "date": "2026-12-17",
+        "exitDate": "2026-12-18",
+        "pct": -2.87
+      },
+      {
+        "t": "SMCI",
+        "side": "long",
+        "entry": 24.514999389648438,
+        "exit": 25.16,
+        "date": "2026-12-17",
+        "exitDate": "2026-12-18",
+        "pct": 2.63
+      },
+      {
+        "t": "BABA",
+        "side": "long",
+        "entry": 84.08000183105469,
+        "exit": 82.86,
+        "date": "2026-12-17",
+        "exitDate": "2026-12-18",
+        "pct": -1.45
+      },
+      {
+        "t": "XLE",
+        "side": "long",
+        "entry": 58.47999954223633,
+        "exit": 59.645,
+        "date": "2026-12-17",
+        "exitDate": "2026-12-18",
+        "pct": 1.99
+      },
+      {
+        "t": "XLF",
+        "side": "long",
+        "entry": 53.845001220703125,
+        "exit": 54.905,
+        "date": "2026-12-17",
+        "exitDate": "2026-12-18",
+        "pct": 1.97
+      },
+      {
+        "t": "XLK",
+        "side": "long",
+        "entry": 162.42999267578125,
+        "exit": 165.34,
+        "date": "2026-12-17",
+        "exitDate": "2026-12-18",
+        "pct": 1.79
+      },
       {
         "t": "META",
         "side": "long",
@@ -28982,234 +29102,18 @@
         "date": "2026-12-15",
         "exitDate": "2026-12-16",
         "pct": 2.65
-      },
-      {
-        "t": "LOW",
-        "side": "short",
-        "entry": 221.5,
-        "exit": 215.09,
-        "date": "2026-12-15",
-        "exitDate": "2026-12-16",
-        "pct": 2.89
-      },
-      {
-        "t": "CMG",
-        "side": "short",
-        "entry": 37.34000015258789,
-        "exit": 36.605,
-        "date": "2026-12-15",
-        "exitDate": "2026-12-16",
-        "pct": 1.97
-      },
-      {
-        "t": "RBLX",
-        "side": "short",
-        "entry": 70.22000122070312,
-        "exit": 68.835,
-        "date": "2026-12-15",
-        "exitDate": "2026-12-16",
-        "pct": 1.97
-      },
-      {
-        "t": "DDOG",
-        "side": "long",
-        "entry": 177.80999755859375,
-        "exit": 185.485,
-        "date": "2026-12-15",
-        "exitDate": "2026-12-16",
-        "pct": 4.32
-      },
-      {
-        "t": "AAPL",
-        "side": "short",
-        "entry": 338.0950012207031,
-        "exit": 329.44,
-        "date": "2026-12-14",
-        "exitDate": "2026-12-15",
-        "pct": 2.56
-      },
-      {
-        "t": "NVDA",
-        "side": "long",
-        "entry": 128.16000366210938,
-        "exit": 120.735,
-        "date": "2026-12-14",
-        "exitDate": "2026-12-15",
-        "pct": -5.79
-      },
-      {
-        "t": "AMD",
-        "side": "long",
-        "entry": 436.5299987792969,
-        "exit": 408.218,
-        "date": "2026-12-14",
-        "exitDate": "2026-12-15",
-        "pct": -6.49
-      },
-      {
-        "t": "AVGO",
-        "side": "long",
-        "entry": 361.42498779296875,
-        "exit": 352.455,
-        "date": "2026-12-14",
-        "exitDate": "2026-12-15",
-        "pct": -2.48
-      },
-      {
-        "t": "ADBE",
-        "side": "long",
-        "entry": 209.7698974609375,
-        "exit": 198.7,
-        "date": "2026-12-14",
-        "exitDate": "2026-12-15",
-        "pct": -5.28
-      },
-      {
-        "t": "ORCL",
-        "side": "long",
-        "entry": 102.7074966430664,
-        "exit": 107.92,
-        "date": "2026-12-14",
-        "exitDate": "2026-12-15",
-        "pct": 5.08
-      },
-      {
-        "t": "GS",
-        "side": "long",
-        "entry": 794.0903930664062,
-        "exit": 772.755,
-        "date": "2026-12-14",
-        "exitDate": "2026-12-15",
-        "pct": -2.69
-      },
-      {
-        "t": "SOFI",
-        "side": "long",
-        "entry": 12.795000076293945,
-        "exit": 12.255,
-        "date": "2026-12-14",
-        "exitDate": "2026-12-15",
-        "pct": -4.22
-      },
-      {
-        "t": "PFE",
-        "side": "short",
-        "entry": 27.77989959716797,
-        "exit": 26.795,
-        "date": "2026-12-14",
-        "exitDate": "2026-12-15",
-        "pct": 3.55
-      },
-      {
-        "t": "NKE",
-        "side": "long",
-        "entry": 35.02000045776367,
-        "exit": 34.1,
-        "date": "2026-12-14",
-        "exitDate": "2026-12-15",
-        "pct": -2.63
-      },
-      {
-        "t": "RBLX",
-        "side": "long",
-        "entry": 71.21499633789062,
-        "exit": 70.2,
-        "date": "2026-12-14",
-        "exitDate": "2026-12-15",
-        "pct": -1.43
-      },
-      {
-        "t": "SPOT",
-        "side": "short",
-        "entry": 625.6500244140625,
-        "exit": 607.19,
-        "date": "2026-12-14",
-        "exitDate": "2026-12-15",
-        "pct": 2.95
-      },
-      {
-        "t": "CRWD",
-        "side": "short",
-        "entry": 237.5491943359375,
-        "exit": 230.72,
-        "date": "2026-12-14",
-        "exitDate": "2026-12-15",
-        "pct": 2.87
-      },
-      {
-        "t": "ZS",
-        "side": "short",
-        "entry": 265.739990234375,
-        "exit": 257.52,
-        "date": "2026-12-14",
-        "exitDate": "2026-12-15",
-        "pct": 3.09
-      },
-      {
-        "t": "TSM",
-        "side": "long",
-        "entry": 332.9525146484375,
-        "exit": 319.02,
-        "date": "2026-12-14",
-        "exitDate": "2026-12-15",
-        "pct": -4.18
-      },
-      {
-        "t": "MU",
-        "side": "long",
-        "entry": 794.3367919921875,
-        "exit": 758.85,
-        "date": "2026-12-14",
-        "exitDate": "2026-12-15",
-        "pct": -4.47
-      },
-      {
-        "t": "XLK",
-        "side": "long",
-        "entry": 158.13999938964844,
-        "exit": 153.14,
-        "date": "2026-12-14",
-        "exitDate": "2026-12-15",
-        "pct": -3.16
-      },
-      {
-        "t": "SMH",
-        "side": "long",
-        "entry": 431.3599853515625,
-        "exit": 413.885,
-        "date": "2026-12-14",
-        "exitDate": "2026-12-15",
-        "pct": -4.05
-      },
-      {
-        "t": "AMZN",
-        "side": "short",
-        "entry": 253.36000061035156,
-        "exit": 255.16,
-        "date": "2026-12-10",
-        "exitDate": "2026-12-14",
-        "pct": -0.71
-      },
-      {
-        "t": "MA",
-        "side": "short",
-        "entry": 666.93359375,
-        "exit": 660.09,
-        "date": "2026-12-10",
-        "exitDate": "2026-12-14",
-        "pct": 1.03
-      },
-      {
-        "t": "JNJ",
-        "side": "short",
-        "entry": 262.1099853515625,
-        "exit": 260.18,
-        "date": "2026-12-10",
-        "exitDate": "2026-12-14",
-        "pct": 0.74
       }
     ],
     "scalp_v3": [
+      {
+        "t": "HOOD",
+        "side": "short",
+        "entry": 69.55000305175781,
+        "exit": 72.07,
+        "date": "2026-12-17",
+        "exitDate": "2026-12-18",
+        "pct": -3.62
+      },
       {
         "t": "TSLA",
         "side": "short",
@@ -29740,15 +29644,6 @@
         "date": "2026-11-06",
         "exitDate": "2026-11-09",
         "pct": -12.3
-      },
-      {
-        "t": "NET",
-        "side": "short",
-        "entry": 272.2449951171875,
-        "exit": 292.24,
-        "date": "2026-11-06",
-        "exitDate": "2026-11-09",
-        "pct": -7.34
       }
     ],
     "sentiment": [
@@ -32343,6 +32238,132 @@
     ],
     "stc": [
       {
+        "t": "PANW",
+        "side": "short",
+        "entry": 453.6320495605469,
+        "exit": 492.315,
+        "date": "2026-12-10",
+        "exitDate": "2026-12-18",
+        "pct": -8.53
+      },
+      {
+        "t": "AMAT",
+        "side": "short",
+        "entry": 312.44500732421875,
+        "exit": 312.34,
+        "date": "2026-12-10",
+        "exitDate": "2026-12-18",
+        "pct": 0.03
+      },
+      {
+        "t": "SLV",
+        "side": "short",
+        "entry": 40.314998626708984,
+        "exit": 38.203,
+        "date": "2026-12-10",
+        "exitDate": "2026-12-18",
+        "pct": 5.24
+      },
+      {
+        "t": "ENPH",
+        "side": "short",
+        "entry": 20.045000076293945,
+        "exit": 21.53,
+        "date": "2026-12-10",
+        "exitDate": "2026-12-18",
+        "pct": -7.41
+      },
+      {
+        "t": "AXON",
+        "side": "short",
+        "entry": 392.2550048828125,
+        "exit": 427.015,
+        "date": "2026-12-15",
+        "exitDate": "2026-12-18",
+        "pct": -8.86
+      },
+      {
+        "t": "FAS",
+        "side": "long",
+        "entry": 133.4199981689453,
+        "exit": 144.633,
+        "date": "2026-12-15",
+        "exitDate": "2026-12-18",
+        "pct": 8.4
+      },
+      {
+        "t": "CLF",
+        "side": "long",
+        "entry": 10.109999656677246,
+        "exit": 11.12,
+        "date": "2026-12-15",
+        "exitDate": "2026-12-18",
+        "pct": 9.99
+      },
+      {
+        "t": "DFEN",
+        "side": "short",
+        "entry": 46.1349983215332,
+        "exit": 49.66,
+        "date": "2026-12-16",
+        "exitDate": "2026-12-18",
+        "pct": -7.64
+      },
+      {
+        "t": "CRWD",
+        "side": "short",
+        "entry": 236.85000610351562,
+        "exit": 255.22,
+        "date": "2026-12-16",
+        "exitDate": "2026-12-18",
+        "pct": -7.76
+      },
+      {
+        "t": "NFLX",
+        "side": "short",
+        "entry": 58.95500183105469,
+        "exit": 61.123,
+        "date": "2026-12-16",
+        "exitDate": "2026-12-18",
+        "pct": -3.68
+      },
+      {
+        "t": "MPC",
+        "side": "long",
+        "entry": 331.989990234375,
+        "exit": 361.735,
+        "date": "2026-12-16",
+        "exitDate": "2026-12-18",
+        "pct": 8.96
+      },
+      {
+        "t": "USO",
+        "side": "long",
+        "entry": 130.5850067138672,
+        "exit": 136.93,
+        "date": "2026-12-16",
+        "exitDate": "2026-12-18",
+        "pct": 4.86
+      },
+      {
+        "t": "PLTR",
+        "side": "short",
+        "entry": 190.80499267578125,
+        "exit": 203.82,
+        "date": "2026-12-17",
+        "exitDate": "2026-12-18",
+        "pct": -6.82
+      },
+      {
+        "t": "RDDT",
+        "side": "short",
+        "entry": 99.93000030517578,
+        "exit": 104.4,
+        "date": "2026-12-17",
+        "exitDate": "2026-12-18",
+        "pct": -4.47
+      },
+      {
         "t": "ZS",
         "side": "short",
         "entry": 279.7349853515625,
@@ -32755,132 +32776,6 @@
         "date": "2026-12-09",
         "exitDate": "2026-12-15",
         "pct": 23.79
-      },
-      {
-        "t": "COST",
-        "side": "long",
-        "entry": 1072.3399658203125,
-        "exit": 1030.475,
-        "date": "2026-12-10",
-        "exitDate": "2026-12-15",
-        "pct": -3.9
-      },
-      {
-        "t": "CRM",
-        "side": "long",
-        "entry": 172.34030151367188,
-        "exit": 162.715,
-        "date": "2026-12-10",
-        "exitDate": "2026-12-15",
-        "pct": -5.59
-      },
-      {
-        "t": "CIFR",
-        "side": "short",
-        "entry": 7.804999828338623,
-        "exit": 6.205,
-        "date": "2026-12-10",
-        "exitDate": "2026-12-15",
-        "pct": 20.5
-      },
-      {
-        "t": "CLSK",
-        "side": "short",
-        "entry": 5.175000190734863,
-        "exit": 4.125,
-        "date": "2026-12-10",
-        "exitDate": "2026-12-15",
-        "pct": 20.29
-      },
-      {
-        "t": "JPM",
-        "side": "long",
-        "entry": 304.0249938964844,
-        "exit": 291.325,
-        "date": "2026-12-11",
-        "exitDate": "2026-12-15",
-        "pct": -4.18
-      },
-      {
-        "t": "WFC",
-        "side": "long",
-        "entry": 76.5,
-        "exit": 73.15,
-        "date": "2026-12-11",
-        "exitDate": "2026-12-15",
-        "pct": -4.38
-      },
-      {
-        "t": "USB",
-        "side": "long",
-        "entry": 53.08000183105469,
-        "exit": 51.035,
-        "date": "2026-12-11",
-        "exitDate": "2026-12-15",
-        "pct": -3.85
-      },
-      {
-        "t": "FAS",
-        "side": "long",
-        "entry": 143.92999267578125,
-        "exit": 133.825,
-        "date": "2026-12-11",
-        "exitDate": "2026-12-15",
-        "pct": -7.02
-      },
-      {
-        "t": "DECK",
-        "side": "long",
-        "entry": 77.05999755859375,
-        "exit": 74.48,
-        "date": "2026-12-14",
-        "exitDate": "2026-12-15",
-        "pct": -3.35
-      },
-      {
-        "t": "PWR",
-        "side": "short",
-        "entry": 647.885009765625,
-        "exit": 601.905,
-        "date": "2026-12-04",
-        "exitDate": "2026-12-14",
-        "pct": 7.1
-      },
-      {
-        "t": "AAPL",
-        "side": "long",
-        "entry": 347.4599914550781,
-        "exit": 338.89,
-        "date": "2026-12-04",
-        "exitDate": "2026-12-14",
-        "pct": -2.47
-      },
-      {
-        "t": "ARM",
-        "side": "short",
-        "entry": 161.44500732421875,
-        "exit": 160.8,
-        "date": "2026-12-04",
-        "exitDate": "2026-12-14",
-        "pct": 0.4
-      },
-      {
-        "t": "QCOM",
-        "side": "short",
-        "entry": 165.00999450683594,
-        "exit": 154.69,
-        "date": "2026-12-04",
-        "exitDate": "2026-12-14",
-        "pct": 6.25
-      },
-      {
-        "t": "MU",
-        "side": "short",
-        "entry": 727.2100219726562,
-        "exit": 800.31,
-        "date": "2026-12-09",
-        "exitDate": "2026-12-14",
-        "pct": -10.05
       }
     ],
     "supertrend": [
@@ -32985,6 +32880,186 @@
       }
     ],
     "ta": [
+      {
+        "t": "AAPL",
+        "side": "long",
+        "entry": 330.2900085449219,
+        "exit": 331.45,
+        "date": "2026-12-15",
+        "exitDate": "2026-12-18",
+        "pct": 0.35
+      },
+      {
+        "t": "LLY",
+        "side": "long",
+        "entry": 1356.125,
+        "exit": 1298.13,
+        "date": "2026-12-15",
+        "exitDate": "2026-12-18",
+        "pct": -4.28
+      },
+      {
+        "t": "COST",
+        "side": "long",
+        "entry": 1030.25,
+        "exit": 1030.71,
+        "date": "2026-12-15",
+        "exitDate": "2026-12-18",
+        "pct": 0.04
+      },
+      {
+        "t": "CRWD",
+        "side": "long",
+        "entry": 228,
+        "exit": 255.705,
+        "date": "2026-12-15",
+        "exitDate": "2026-12-18",
+        "pct": 12.15
+      },
+      {
+        "t": "XLV",
+        "side": "long",
+        "entry": 176.86000061035156,
+        "exit": 177.42,
+        "date": "2026-12-15",
+        "exitDate": "2026-12-18",
+        "pct": 0.32
+      },
+      {
+        "t": "XLP",
+        "side": "long",
+        "entry": 88.90499877929688,
+        "exit": 88.945,
+        "date": "2026-12-15",
+        "exitDate": "2026-12-18",
+        "pct": 0.04
+      },
+      {
+        "t": "LLY",
+        "side": "long",
+        "entry": 1356.125,
+        "exit": 1298.13,
+        "date": "2026-12-15",
+        "exitDate": "2026-12-18",
+        "pct": -4.28
+      },
+      {
+        "t": "UNP",
+        "side": "long",
+        "entry": 283.9750061035156,
+        "exit": 281.4,
+        "date": "2026-12-15",
+        "exitDate": "2026-12-18",
+        "pct": -0.91
+      },
+      {
+        "t": "CSX",
+        "side": "long",
+        "entry": 47.79999923706055,
+        "exit": 47.7,
+        "date": "2026-12-15",
+        "exitDate": "2026-12-18",
+        "pct": -0.21
+      },
+      {
+        "t": "DAL",
+        "side": "long",
+        "entry": 81.63999938964844,
+        "exit": 80.74,
+        "date": "2026-12-15",
+        "exitDate": "2026-12-18",
+        "pct": -1.1
+      },
+      {
+        "t": "MPC",
+        "side": "long",
+        "entry": 341.3599853515625,
+        "exit": 362.23,
+        "date": "2026-12-15",
+        "exitDate": "2026-12-18",
+        "pct": 6.11
+      },
+      {
+        "t": "VLO",
+        "side": "long",
+        "entry": 330.701904296875,
+        "exit": 356.035,
+        "date": "2026-12-15",
+        "exitDate": "2026-12-18",
+        "pct": 7.66
+      },
+      {
+        "t": "PSX",
+        "side": "long",
+        "entry": 232.48500061035156,
+        "exit": 246.37,
+        "date": "2026-12-15",
+        "exitDate": "2026-12-18",
+        "pct": 5.97
+      },
+      {
+        "t": "VMC",
+        "side": "long",
+        "entry": 282.05499267578125,
+        "exit": 276.91,
+        "date": "2026-12-15",
+        "exitDate": "2026-12-18",
+        "pct": -1.82
+      },
+      {
+        "t": "NUE",
+        "side": "long",
+        "entry": 239.69009399414062,
+        "exit": 255.48,
+        "date": "2026-12-16",
+        "exitDate": "2026-12-18",
+        "pct": 6.59
+      },
+      {
+        "t": "PSX",
+        "side": "long",
+        "entry": 229.38009643554688,
+        "exit": 246.37,
+        "date": "2026-12-16",
+        "exitDate": "2026-12-18",
+        "pct": 7.41
+      },
+      {
+        "t": "MA",
+        "side": "long",
+        "entry": 635.7150268554688,
+        "exit": 656.31,
+        "date": "2026-12-16",
+        "exitDate": "2026-12-18",
+        "pct": 3.24
+      },
+      {
+        "t": "RCL",
+        "side": "long",
+        "entry": 307.6099853515625,
+        "exit": 322.49,
+        "date": "2026-12-16",
+        "exitDate": "2026-12-18",
+        "pct": 4.84
+      },
+      {
+        "t": "RCL",
+        "side": "long",
+        "entry": 305.8599853515625,
+        "exit": 322.49,
+        "date": "2026-12-17",
+        "exitDate": "2026-12-18",
+        "pct": 5.44
+      },
+      {
+        "t": "CELH",
+        "side": "long",
+        "entry": 33.709999084472656,
+        "exit": 35.505,
+        "date": "2026-12-17",
+        "exitDate": "2026-12-18",
+        "pct": 5.32
+      },
       {
         "t": "CSX",
         "side": "long",
@@ -33344,186 +33419,6 @@
         "date": "2026-12-11",
         "exitDate": "2026-12-14",
         "pct": -2.04
-      },
-      {
-        "t": "SNOW",
-        "side": "long",
-        "entry": 270.7300109863281,
-        "exit": 280.82,
-        "date": "2026-12-11",
-        "exitDate": "2026-12-14",
-        "pct": 3.73
-      },
-      {
-        "t": "CVX",
-        "side": "long",
-        "entry": 198.9499969482422,
-        "exit": 199.03,
-        "date": "2026-12-11",
-        "exitDate": "2026-12-14",
-        "pct": 0.04
-      },
-      {
-        "t": "COP",
-        "side": "long",
-        "entry": 128.47999572753906,
-        "exit": 128.23,
-        "date": "2026-12-11",
-        "exitDate": "2026-12-14",
-        "pct": -0.19
-      },
-      {
-        "t": "VLO",
-        "side": "long",
-        "entry": 332.5400085449219,
-        "exit": 334.44,
-        "date": "2026-12-11",
-        "exitDate": "2026-12-14",
-        "pct": 0.57
-      },
-      {
-        "t": "NUE",
-        "side": "long",
-        "entry": 252.44500732421875,
-        "exit": 250.32,
-        "date": "2026-12-11",
-        "exitDate": "2026-12-14",
-        "pct": -0.84
-      },
-      {
-        "t": "ANET",
-        "side": "long",
-        "entry": 186.75,
-        "exit": 196.97,
-        "date": "2026-12-11",
-        "exitDate": "2026-12-14",
-        "pct": 5.47
-      },
-      {
-        "t": "LIN",
-        "side": "long",
-        "entry": 508.1099853515625,
-        "exit": 506.41,
-        "date": "2026-12-11",
-        "exitDate": "2026-12-14",
-        "pct": -0.33
-      },
-      {
-        "t": "DE",
-        "side": "long",
-        "entry": 635,
-        "exit": 633.1,
-        "date": "2026-12-11",
-        "exitDate": "2026-12-14",
-        "pct": -0.3
-      },
-      {
-        "t": "ANET",
-        "side": "long",
-        "entry": 192.1699981689453,
-        "exit": 186.21,
-        "date": "2026-12-07",
-        "exitDate": "2026-12-11",
-        "pct": -3.1
-      },
-      {
-        "t": "RCL",
-        "side": "long",
-        "entry": 323.239990234375,
-        "exit": 337.96,
-        "date": "2026-12-07",
-        "exitDate": "2026-12-11",
-        "pct": 4.55
-      },
-      {
-        "t": "DDOG",
-        "side": "short",
-        "entry": 192.16000366210938,
-        "exit": 167.77,
-        "date": "2026-12-08",
-        "exitDate": "2026-12-11",
-        "pct": 12.69
-      },
-      {
-        "t": "HD",
-        "side": "long",
-        "entry": 349.614990234375,
-        "exit": 348.255,
-        "date": "2026-12-08",
-        "exitDate": "2026-12-11",
-        "pct": -0.39
-      },
-      {
-        "t": "COST",
-        "side": "long",
-        "entry": 1089.06005859375,
-        "exit": 1059.885,
-        "date": "2026-12-08",
-        "exitDate": "2026-12-11",
-        "pct": -2.68
-      },
-      {
-        "t": "UNP",
-        "side": "long",
-        "entry": 293.05999755859375,
-        "exit": 285.11,
-        "date": "2026-12-08",
-        "exitDate": "2026-12-11",
-        "pct": -2.71
-      },
-      {
-        "t": "EOG",
-        "side": "long",
-        "entry": 148.77999877929688,
-        "exit": 139.77,
-        "date": "2026-12-08",
-        "exitDate": "2026-12-11",
-        "pct": -6.06
-      },
-      {
-        "t": "MPC",
-        "side": "long",
-        "entry": 366.7300109863281,
-        "exit": 343.15,
-        "date": "2026-12-08",
-        "exitDate": "2026-12-11",
-        "pct": -6.43
-      },
-      {
-        "t": "VLO",
-        "side": "long",
-        "entry": 345.94500732421875,
-        "exit": 331.43,
-        "date": "2026-12-08",
-        "exitDate": "2026-12-11",
-        "pct": -4.2
-      },
-      {
-        "t": "NUE",
-        "side": "long",
-        "entry": 263.6700134277344,
-        "exit": 251.95,
-        "date": "2026-12-08",
-        "exitDate": "2026-12-11",
-        "pct": -4.44
-      },
-      {
-        "t": "XLP",
-        "side": "long",
-        "entry": 92.19000244140625,
-        "exit": 90.29,
-        "date": "2026-12-08",
-        "exitDate": "2026-12-11",
-        "pct": -2.06
-      },
-      {
-        "t": "FCX",
-        "side": "short",
-        "entry": 54.1150016784668,
-        "exit": 50.25,
-        "date": "2026-12-09",
-        "exitDate": "2026-12-11",
-        "pct": 7.14
       }
     ],
     "tariff_impact": [
@@ -34070,6 +33965,33 @@
     ],
     "threedown": [
       {
+        "t": "PG",
+        "side": "long",
+        "entry": 173,
+        "exit": 174,
+        "date": "2026-12-14",
+        "exitDate": "2026-12-18",
+        "pct": 0.58
+      },
+      {
+        "t": "CL",
+        "side": "long",
+        "entry": 95.84500122070312,
+        "exit": 94.68000030517578,
+        "date": "2026-12-14",
+        "exitDate": "2026-12-18",
+        "pct": -1.22
+      },
+      {
+        "t": "MCD",
+        "side": "long",
+        "entry": 278.06500244140625,
+        "exit": 281.760009765625,
+        "date": "2026-12-17",
+        "exitDate": "2026-12-18",
+        "pct": 1.33
+      },
+      {
         "t": "CME",
         "side": "long",
         "entry": 313.18499755859375,
@@ -34581,33 +34503,6 @@
         "date": "2026-12-02",
         "exitDate": "2026-12-03",
         "pct": -3.3
-      },
-      {
-        "t": "SWKS",
-        "side": "long",
-        "entry": 79.19999694824219,
-        "exit": 79.66500091552734,
-        "date": "2026-12-02",
-        "exitDate": "2026-12-03",
-        "pct": 0.59
-      },
-      {
-        "t": "ABBV",
-        "side": "long",
-        "entry": 290.7550048828125,
-        "exit": 289.5450134277344,
-        "date": "2026-11-30",
-        "exitDate": "2026-12-02",
-        "pct": -0.42
-      },
-      {
-        "t": "KO",
-        "side": "long",
-        "entry": 96.4917984008789,
-        "exit": 95.27999877929688,
-        "date": "2026-11-30",
-        "exitDate": "2026-12-02",
-        "pct": -1.26
       }
     ],
     "v3_winners": [
@@ -34784,6 +34679,24 @@
       }
     ],
     "vulture": [
+      {
+        "t": "CRWD",
+        "side": "short",
+        "entry": 236.4199981689453,
+        "exit": 260.815,
+        "date": "2026-12-11",
+        "exitDate": "2026-12-18",
+        "pct": -10.32
+      },
+      {
+        "t": "PINS",
+        "side": "short",
+        "entry": 18.844999313354492,
+        "exit": 19.845,
+        "date": "2026-12-15",
+        "exitDate": "2026-12-18",
+        "pct": -5.31
+      },
       {
         "t": "AMD",
         "side": "short",
@@ -35305,24 +35218,6 @@
         "date": "2026-10-27",
         "exitDate": "2026-10-30",
         "pct": 11.74
-      },
-      {
-        "t": "PINS",
-        "side": "short",
-        "entry": 20.71500015258789,
-        "exit": 18.325,
-        "date": "2026-10-27",
-        "exitDate": "2026-10-30",
-        "pct": 11.54
-      },
-      {
-        "t": "SMCI",
-        "side": "short",
-        "entry": 33.334999084472656,
-        "exit": 35.445,
-        "date": "2026-10-26",
-        "exitDate": "2026-10-29",
-        "pct": -6.33
       }
     ],
     "weekend": [
@@ -36100,6 +35995,24 @@
     ],
     "witching": [
       {
+        "t": "SOFI",
+        "side": "long",
+        "entry": 11.985,
+        "exit": 12.838,
+        "date": "2026-12-16",
+        "exitDate": "2026-12-18",
+        "pct": 7.12
+      },
+      {
+        "t": "PLTR",
+        "side": "long",
+        "entry": 190.26,
+        "exit": 203.41,
+        "date": "2026-12-17",
+        "exitDate": "2026-12-18",
+        "pct": 6.91
+      },
+      {
         "t": "PLTR",
         "side": "long",
         "entry": 176.98,
@@ -36480,12 +36393,12 @@
     ]
   },
   "swingAnalysis": {
-    "asOf": "2026-12-18",
-    "trades": 35776,
+    "asOf": "2026-12-21",
+    "trades": 35979,
     "house": {
-      "n": 35776,
-      "w": 17252,
-      "l": 18524,
+      "n": 35979,
+      "w": 17359,
+      "l": 18620,
       "avg": 0.07,
       "avgWin": 4.75,
       "avgLoss": -4.28,
@@ -36494,55 +36407,55 @@
     "medHold": 3,
     "bySide": {
       "long": {
-        "n": 23787,
-        "w": 11501,
-        "l": 12286,
-        "avg": 0.16,
+        "n": 23902,
+        "w": 11594,
+        "l": 12308,
+        "avg": 0.17,
         "avgWin": 4.78,
-        "avgLoss": -4.17,
-        "pf": 1.07
+        "avgLoss": -4.16,
+        "pf": 1.08
       },
       "short": {
-        "n": 11701,
-        "w": 5610,
-        "l": 6091,
-        "avg": -0.11,
+        "n": 11787,
+        "w": 5622,
+        "l": 6165,
+        "avg": -0.13,
         "avgWin": 4.75,
-        "avgLoss": -4.58,
-        "pf": 0.96
+        "avgLoss": -4.57,
+        "pf": 0.95
       }
     },
     "byExit": [
       {
         "k": "STOPPED",
         "a": {
-          "n": 10935,
-          "w": 301,
-          "l": 10634,
-          "avg": -4.96,
-          "avgWin": 11.92,
-          "avgLoss": -5.43,
+          "n": 11013,
+          "w": 303,
+          "l": 10710,
+          "avg": -4.95,
+          "avgWin": 11.88,
+          "avgLoss": -5.42,
           "pf": 0.06
         }
       },
       {
         "k": "TARGET",
         "a": {
-          "n": 10901,
-          "w": 10603,
-          "l": 298,
-          "avg": 5.58,
-          "avgWin": 6.05,
-          "avgLoss": -11.22,
-          "pf": 19.19
+          "n": 10981,
+          "w": 10682,
+          "l": 299,
+          "avg": 5.57,
+          "avgWin": 6.04,
+          "avgLoss": -11.28,
+          "pf": 19.12
         }
       },
       {
         "k": "EXPIRED",
         "a": {
-          "n": 7027,
-          "w": 3780,
-          "l": 3247,
+          "n": 7042,
+          "w": 3789,
+          "l": 3253,
           "avg": 0.25,
           "avgWin": 1.73,
           "avgLoss": -1.48,
@@ -36552,9 +36465,9 @@
       {
         "k": "TIME_STOP",
         "a": {
-          "n": 1878,
-          "w": 349,
-          "l": 1529,
+          "n": 1890,
+          "w": 354,
+          "l": 1536,
           "avg": -1.34,
           "avgWin": 0.36,
           "avgLoss": -1.73,
@@ -36564,8 +36477,8 @@
       {
         "k": "TRAIL_STOP",
         "a": {
-          "n": 1214,
-          "w": 581,
+          "n": 1215,
+          "w": 582,
           "l": 633,
           "avg": -0.1,
           "avgWin": 1.31,
@@ -36576,9 +36489,9 @@
       {
         "k": "(none)",
         "a": {
-          "n": 1109,
-          "w": 536,
-          "l": 573,
+          "n": 1112,
+          "w": 538,
+          "l": 574,
           "avg": -0.3,
           "avgWin": 3.69,
           "avgLoss": -4.04,
@@ -36588,13 +36501,13 @@
       {
         "k": "FIRST_UP",
         "a": {
-          "n": 510,
-          "w": 284,
-          "l": 226,
+          "n": 512,
+          "w": 285,
+          "l": 227,
           "avg": 0.42,
           "avgWin": 1.53,
           "avgLoss": -0.97,
-          "pf": 1.98
+          "pf": 1.97
         }
       },
       {
@@ -36638,8 +36551,8 @@
       {
         "k": "SIDEWAYS",
         "a": {
-          "n": 1235,
-          "w": 593,
+          "n": 1236,
+          "w": 594,
           "l": 642,
           "avg": -0.02,
           "avgWin": 4.44,
@@ -36650,12 +36563,12 @@
       {
         "k": "BEAR_TRENDING",
         "a": {
-          "n": 1064,
-          "w": 524,
-          "l": 540,
-          "avg": 0.21,
+          "n": 1131,
+          "w": 551,
+          "l": 580,
+          "avg": 0.19,
           "avgWin": 5.06,
-          "avgLoss": -4.49,
+          "avgLoss": -4.43,
           "pf": 1.09
         }
       },
@@ -36688,58 +36601,58 @@
       {
         "k": "Mon",
         "a": {
-          "n": 7676,
-          "w": 3614,
-          "l": 4062,
+          "n": 7692,
+          "w": 3622,
+          "l": 4070,
           "avg": -0.15,
-          "avgWin": 4.71,
-          "avgLoss": -4.48,
+          "avgWin": 4.7,
+          "avgLoss": -4.47,
           "pf": 0.94
         }
       },
       {
         "k": "Tue",
         "a": {
-          "n": 7231,
-          "w": 3418,
-          "l": 3813,
+          "n": 7277,
+          "w": 3442,
+          "l": 3835,
           "avg": -0.17,
-          "avgWin": 4.51,
-          "avgLoss": -4.36,
+          "avgWin": 4.5,
+          "avgLoss": -4.35,
           "pf": 0.93
         }
       },
       {
         "k": "Wed",
         "a": {
-          "n": 6624,
-          "w": 3290,
-          "l": 3334,
-          "avg": 0.09,
-          "avgWin": 4.72,
+          "n": 6667,
+          "w": 3320,
+          "l": 3347,
+          "avg": 0.11,
+          "avgWin": 4.73,
           "avgLoss": -4.47,
-          "pf": 1.04
+          "pf": 1.05
         }
       },
       {
         "k": "Thu",
         "a": {
-          "n": 7254,
-          "w": 3579,
-          "l": 3675,
+          "n": 7341,
+          "w": 3620,
+          "l": 3721,
           "avg": 0.07,
           "avgWin": 4.44,
-          "avgLoss": -4.19,
+          "avgLoss": -4.18,
           "pf": 1.03
         }
       },
       {
         "k": "Fri",
         "a": {
-          "n": 6477,
+          "n": 6482,
           "w": 3102,
-          "l": 3375,
-          "avg": 0.6,
+          "l": 3380,
+          "avg": 0.59,
           "avgWin": 5.51,
           "avgLoss": -3.92,
           "pf": 1.29
@@ -36750,34 +36663,34 @@
       {
         "k": "\u003C=1d",
         "a": {
-          "n": 8065,
-          "w": 4022,
-          "l": 4043,
-          "avg": 0.01,
-          "avgWin": 5.08,
-          "avgLoss": -5.02,
+          "n": 8142,
+          "w": 4057,
+          "l": 4085,
+          "avg": 0.02,
+          "avgWin": 5.07,
+          "avgLoss": -5,
           "pf": 1.01
         }
       },
       {
         "k": "1-3d",
         "a": {
-          "n": 9988,
-          "w": 4533,
-          "l": 5455,
-          "avg": -0.33,
-          "avgWin": 4.25,
-          "avgLoss": -4.14,
-          "pf": 0.85
+          "n": 10072,
+          "w": 4582,
+          "l": 5490,
+          "avg": -0.32,
+          "avgWin": 4.24,
+          "avgLoss": -4.13,
+          "pf": 0.86
         }
       },
       {
         "k": "3-10d",
         "a": {
-          "n": 14046,
-          "w": 6975,
-          "l": 7071,
-          "avg": 0.11,
+          "n": 14075,
+          "w": 6988,
+          "l": 7087,
+          "avg": 0.1,
           "avgWin": 3.98,
           "avgLoss": -3.71,
           "pf": 1.06
@@ -36812,24 +36725,24 @@
       {
         "t": "MU",
         "a": {
-          "n": 545,
-          "w": 274,
-          "l": 271,
+          "n": 547,
+          "w": 275,
+          "l": 272,
           "avg": 0.29,
           "avgWin": 6.29,
-          "avgLoss": -5.77,
+          "avgLoss": -5.78,
           "pf": 1.1
         }
       },
       {
         "t": "INTC",
         "a": {
-          "n": 526,
-          "w": 233,
-          "l": 293,
+          "n": 528,
+          "w": 234,
+          "l": 294,
           "avg": -0.4,
-          "avgWin": 6.35,
-          "avgLoss": -5.77,
+          "avgWin": 6.33,
+          "avgLoss": -5.75,
           "pf": 0.88
         }
       },
@@ -36848,12 +36761,12 @@
       {
         "t": "SMCI",
         "a": {
-          "n": 427,
-          "w": 196,
-          "l": 231,
+          "n": 429,
+          "w": 197,
+          "l": 232,
           "avg": -0.62,
-          "avgWin": 6.98,
-          "avgLoss": -7.07,
+          "avgWin": 6.96,
+          "avgLoss": -7.06,
           "pf": 0.84
         }
       },
@@ -36872,49 +36785,49 @@
       {
         "t": "NVDA",
         "a": {
-          "n": 402,
+          "n": 404,
           "w": 192,
-          "l": 210,
-          "avg": -0.34,
+          "l": 212,
+          "avg": -0.35,
           "avgWin": 3.69,
-          "avgLoss": -4.03,
-          "pf": 0.84
+          "avgLoss": -4.01,
+          "pf": 0.83
         }
       },
       {
         "t": "PLTR",
         "a": {
-          "n": 395,
-          "w": 190,
-          "l": 205,
-          "avg": 0.13,
-          "avgWin": 5.25,
-          "avgLoss": -4.61,
-          "pf": 1.06
-        }
-      },
-      {
-        "t": "AMZN",
-        "a": {
-          "n": 394,
-          "w": 174,
-          "l": 220,
-          "avg": -0.4,
-          "avgWin": 2.55,
-          "avgLoss": -2.73,
-          "pf": 0.74
+          "n": 400,
+          "w": 194,
+          "l": 206,
+          "avg": 0.19,
+          "avgWin": 5.29,
+          "avgLoss": -4.62,
+          "pf": 1.08
         }
       },
       {
         "t": "AVGO",
         "a": {
-          "n": 393,
-          "w": 179,
+          "n": 395,
+          "w": 181,
           "l": 214,
-          "avg": -0.08,
-          "avgWin": 4.4,
+          "avg": -0.05,
+          "avgWin": 4.42,
           "avgLoss": -3.83,
-          "pf": 0.96
+          "pf": 0.98
+        }
+      },
+      {
+        "t": "AMZN",
+        "a": {
+          "n": 395,
+          "w": 174,
+          "l": 221,
+          "avg": -0.4,
+          "avgWin": 2.55,
+          "avgLoss": -2.73,
+          "pf": 0.74
         }
       }
     ],
@@ -36922,13 +36835,13 @@
       {
         "k": "buyback_timing",
         "a": {
-          "n": 405,
-          "w": 207,
+          "n": 406,
+          "w": 208,
           "l": 198,
-          "avg": 10.23,
-          "avgWin": 24.32,
+          "avg": 10.24,
+          "avgWin": 24.26,
           "avgLoss": -4.49,
-          "pf": 5.66
+          "pf": 5.68
         }
       },
       {
@@ -36970,13 +36883,13 @@
       {
         "k": "ceo_linkedin",
         "a": {
-          "n": 458,
-          "w": 198,
-          "l": 260,
-          "avg": 0.76,
-          "avgWin": 12.36,
-          "avgLoss": -8.07,
-          "pf": 1.17
+          "n": 460,
+          "w": 199,
+          "l": 261,
+          "avg": 0.7,
+          "avgWin": 12.32,
+          "avgLoss": -8.16,
+          "pf": 1.15
         }
       },
       {
@@ -36994,18 +36907,6 @@
     ],
     "worst": [
       {
-        "k": "aggregator",
-        "a": {
-          "n": 147,
-          "w": 72,
-          "l": 75,
-          "avg": -0.72,
-          "avgWin": 4.32,
-          "avgLoss": -5.55,
-          "pf": 0.75
-        }
-      },
-      {
         "k": "pead",
         "a": {
           "n": 167,
@@ -37018,13 +36919,25 @@
         }
       },
       {
+        "k": "aggregator",
+        "a": {
+          "n": 148,
+          "w": 72,
+          "l": 76,
+          "avg": -0.77,
+          "avgWin": 4.32,
+          "avgLoss": -5.58,
+          "pf": 0.73
+        }
+      },
+      {
         "k": "corrbreak",
         "a": {
-          "n": 115,
-          "w": 48,
+          "n": 116,
+          "w": 49,
           "l": 67,
-          "avg": -0.81,
-          "avgWin": 5.44,
+          "avg": -0.79,
+          "avgWin": 5.37,
           "avgLoss": -5.29,
           "pf": 0.74
         }
@@ -37032,13 +36945,13 @@
       {
         "k": "vulture",
         "a": {
-          "n": 198,
+          "n": 200,
           "w": 83,
-          "l": 115,
-          "avg": -1.2,
+          "l": 117,
+          "avg": -1.26,
           "avgWin": 8.02,
           "avgLoss": -7.85,
-          "pf": 0.74
+          "pf": 0.72
         }
       },
       {
@@ -37068,73 +36981,73 @@
     ]
   },
   "records": {
-    "aggregator": "9-9",
-    "altdata": "27-35",
-    "buyback_timing": "25-34",
-    "cassandra": "33-29",
-    "ceo_linkedin": "37-25",
-    "chameleon": "36-26",
-    "cobra": "13-16",
-    "coiled": "22-40",
+    "aggregator": "9-10",
+    "altdata": "28-35",
+    "buyback_timing": "25-35",
+    "cassandra": "33-30",
+    "ceo_linkedin": "37-26",
+    "chameleon": "36-27",
+    "cobra": "13-17",
+    "coiled": "23-40",
     "corrbreak": "7-4",
-    "daily": "24-38",
+    "daily": "25-38",
     "darkpool": "9-2",
     "divcap": "5-5",
-    "donchian": "3-4",
-    "dualmomentum": "24-20",
-    "earnings__whisper": "31-30",
-    "electricity": "22-19",
-    "elite": "26-36",
-    "fda_calendar": "28-34",
-    "filing": "10-8",
+    "donchian": "3-5",
+    "dualmomentum": "25-20",
+    "earnings__whisper": "32-30",
+    "electricity": "23-19",
+    "elite": "27-36",
+    "fda_calendar": "29-34",
+    "filing": "11-8",
     "fridaymon": "10-11",
-    "gapfill": "26-24",
-    "golden_stack": "14-25",
+    "gapfill": "27-24",
+    "golden_stack": "15-25",
     "household": "30-31",
-    "ichimoku": "28-24",
-    "inverse_stc": "33-29",
+    "ichimoku": "28-25",
+    "inverse_stc": "34-29",
     "kestrel": "4-1",
     "kestrel_connors_r3": "6-10",
     "kestrel_connors_tps": "20-24",
-    "kestrel_ibs_mean_rev": "28-29",
-    "kestrel_nr7_breakout": "15-27",
+    "kestrel_ibs_mean_rev": "28-30",
+    "kestrel_nr7_breakout": "15-28",
     "kestrel_oops_reversa": "18-16",
     "leader_pullback": "1-1",
-    "macro": "30-32",
-    "momentum": "7-9",
-    "multi_winners_connor": "26-36",
-    "multi_winners_ibs_me": "33-29",
-    "multi_winners_nr7_br": "27-35",
-    "multi_winners_oops_r": "32-30",
-    "onepct": "31-31",
-    "onepct_2": "32-29",
-    "onepct_v3": "32-30",
-    "onepct_v3_2": "30-32",
-    "onepct_v3_ascendent": "29-34",
-    "options_flow": "32-30",
-    "options_flow_v2": "36-26",
-    "oracle": "29-33",
-    "pead": "32-28",
-    "previral": "27-23",
-    "riskreversal": "35-27",
-    "scalp": "28-34",
-    "scalp_inverse": "30-32",
-    "scalp_v3": "26-34",
+    "macro": "30-33",
+    "momentum": "8-9",
+    "multi_winners_connor": "27-36",
+    "multi_winners_ibs_me": "34-29",
+    "multi_winners_nr7_br": "28-35",
+    "multi_winners_oops_r": "33-30",
+    "onepct": "32-31",
+    "onepct_2": "33-29",
+    "onepct_v3": "33-30",
+    "onepct_v3_2": "30-33",
+    "onepct_v3_ascendent": "30-34",
+    "options_flow": "32-31",
+    "options_flow_v2": "36-27",
+    "oracle": "29-34",
+    "pead": "33-28",
+    "previral": "28-23",
+    "riskreversal": "36-27",
+    "scalp": "28-35",
+    "scalp_inverse": "30-33",
+    "scalp_v3": "26-35",
     "sentiment": "10-15",
     "sentiment_v5": "9-6",
     "shipping": "5-7",
-    "squeeze": "28-33",
-    "sss": "31-30",
-    "stc": "37-25",
+    "squeeze": "28-34",
+    "sss": "32-30",
+    "stc": "37-26",
     "supertrend": "2-4",
-    "ta": "28-34",
-    "tariff_impact": "32-27",
-    "threedown": "32-28",
-    "vulture": "32-26",
-    "weather": "31-31",
-    "weird": "13-12",
-    "wiki": "30-21",
-    "winnersonly": "34-28",
-    "witching": "2-4"
+    "ta": "28-35",
+    "tariff_impact": "32-28",
+    "threedown": "33-28",
+    "vulture": "32-27",
+    "weather": "31-32",
+    "weird": "13-13",
+    "wiki": "30-22",
+    "winnersonly": "35-28",
+    "witching": "3-4"
   }
 }
