@@ -1,26 +1,110 @@
 window.V3KR_DATA = {
-  "generatedAt": "2026-12-18T15:36:05Z",
-  "totalClosed": 44,
-  "totalOpen": 7,
-  "winRate": 59.1,
-  "avgReturnPct": 2.12,
-  "avgQqqReturnPct": 1.27,
+  "generatedAt": "2026-12-21T15:35:42Z",
+  "totalClosed": 51,
+  "totalOpen": 0,
+  "winRate": 62.7,
+  "avgReturnPct": 2.2,
+  "avgQqqReturnPct": 1.58,
   "strategies": [
     {
       "strategy": "Leading Witching",
       "verdict": "KEEP",
-      "closed": 44,
-      "open": 7,
-      "winRate": 59.1,
-      "avgReturnPct": 2.12,
-      "expectancy": 2.12,
-      "returnOnCapital": 11.6,
-      "avgPeakPct": 4.58,
-      "insight": "Left 2.5% on the table — avg peak +4.6% but exits realize +2.1%. Exits fire too late; a faster profit-take is the lever.",
+      "closed": 51,
+      "open": 0,
+      "winRate": 62.7,
+      "avgReturnPct": 2.2,
+      "expectancy": 2.2,
+      "returnOnCapital": 14.0,
+      "avgPeakPct": 4.39,
+      "insight": "Left 2.2% on the table — avg peak +4.4% but exits realize +2.2%. Exits fire too late; a faster profit-take is the lever.",
       "insightKind": "peak"
     }
   ],
   "trades": [
+    {
+      "strategy": "Leading Witching",
+      "ticker": "SOFI",
+      "direction": "LONG",
+      "entryPrice": 12.84,
+      "entryTime": "2026-12-18T15:16:43Z",
+      "exitPrice": 13.18,
+      "exitTime": "2026-12-21T15:16:48Z",
+      "open": false,
+      "returnPct": 2.63,
+      "qqqReturnPct": -0.38
+    },
+    {
+      "strategy": "Leading Witching",
+      "ticker": "MSTR",
+      "direction": "LONG",
+      "entryPrice": 58.03,
+      "entryTime": "2026-12-17T15:17:01Z",
+      "exitPrice": 59.77,
+      "exitTime": "2026-12-21T15:16:47Z",
+      "open": false,
+      "returnPct": 3.0,
+      "qqqReturnPct": 1.19
+    },
+    {
+      "strategy": "Leading Witching",
+      "ticker": "HOOD",
+      "direction": "LONG",
+      "entryPrice": 70.19,
+      "entryTime": "2026-12-17T15:17:01Z",
+      "exitPrice": 73.72,
+      "exitTime": "2026-12-21T15:16:47Z",
+      "open": false,
+      "returnPct": 5.03,
+      "qqqReturnPct": 1.19
+    },
+    {
+      "strategy": "Leading Witching",
+      "ticker": "PLTR",
+      "direction": "LONG",
+      "entryPrice": 203.41,
+      "entryTime": "2026-12-18T15:16:43Z",
+      "exitPrice": 207.02,
+      "exitTime": "2026-12-21T15:16:47Z",
+      "open": false,
+      "returnPct": 1.77,
+      "qqqReturnPct": -0.38
+    },
+    {
+      "strategy": "Leading Witching",
+      "ticker": "GME",
+      "direction": "LONG",
+      "entryPrice": 20.87,
+      "entryTime": "2026-12-14T15:17:08Z",
+      "exitPrice": 20.78,
+      "exitTime": "2026-12-21T15:16:46Z",
+      "open": false,
+      "returnPct": -0.43,
+      "qqqReturnPct": 6.89
+    },
+    {
+      "strategy": "Leading Witching",
+      "ticker": "COIN",
+      "direction": "LONG",
+      "entryPrice": 90.83,
+      "entryTime": "2026-12-15T15:17:31Z",
+      "exitPrice": 96.46,
+      "exitTime": "2026-12-21T15:16:46Z",
+      "open": false,
+      "returnPct": 6.2,
+      "qqqReturnPct": 7.79
+    },
+    {
+      "strategy": "Leading Witching",
+      "ticker": "AMC",
+      "direction": "LONG",
+      "entryPrice": 3.49,
+      "entryTime": "2026-12-16T15:17:24Z",
+      "exitPrice": 3.52,
+      "exitTime": "2026-12-21T15:16:46Z",
+      "open": false,
+      "returnPct": 1.03,
+      "qqqReturnPct": 5.69
+    },
     {
       "strategy": "Leading Witching",
       "ticker": "PLTR",
@@ -31,31 +115,7 @@ window.V3KR_DATA = {
       "exitTime": "2026-12-18T15:16:43Z",
       "open": false,
       "returnPct": 6.91,
-      "qqqReturnPct": 0.21
-    },
-    {
-      "strategy": "Leading Witching",
-      "ticker": "PLTR",
-      "direction": "LONG",
-      "entryPrice": 203.41,
-      "entryTime": "2026-12-18T15:16:43Z",
-      "exitPrice": null,
-      "exitTime": null,
-      "open": true,
-      "returnPct": 0.0,
-      "qqqReturnPct": null
-    },
-    {
-      "strategy": "Leading Witching",
-      "ticker": "SOFI",
-      "direction": "LONG",
-      "entryPrice": 12.84,
-      "entryTime": "2026-12-18T15:16:43Z",
-      "exitPrice": null,
-      "exitTime": null,
-      "open": true,
-      "returnPct": 0.0,
-      "qqqReturnPct": null
+      "qqqReturnPct": 1.57
     },
     {
       "strategy": "Leading Witching",
@@ -67,7 +127,7 @@ window.V3KR_DATA = {
       "exitTime": "2026-12-18T15:16:42Z",
       "open": false,
       "returnPct": 7.12,
-      "qqqReturnPct": 4.67
+      "qqqReturnPct": 6.1
     },
     {
       "strategy": "Leading Witching",
@@ -80,30 +140,6 @@ window.V3KR_DATA = {
       "open": false,
       "returnPct": 9.47,
       "qqqReturnPct": 4.45
-    },
-    {
-      "strategy": "Leading Witching",
-      "ticker": "MSTR",
-      "direction": "LONG",
-      "entryPrice": 58.03,
-      "entryTime": "2026-12-17T15:17:01Z",
-      "exitPrice": null,
-      "exitTime": null,
-      "open": true,
-      "returnPct": -1.68,
-      "qqqReturnPct": null
-    },
-    {
-      "strategy": "Leading Witching",
-      "ticker": "HOOD",
-      "direction": "LONG",
-      "entryPrice": 70.19,
-      "entryTime": "2026-12-17T15:17:01Z",
-      "exitPrice": null,
-      "exitTime": null,
-      "open": true,
-      "returnPct": 3.2,
-      "qqqReturnPct": null
     },
     {
       "strategy": "Leading Witching",
@@ -140,18 +176,6 @@ window.V3KR_DATA = {
       "open": false,
       "returnPct": -5.89,
       "qqqReturnPct": 1.98
-    },
-    {
-      "strategy": "Leading Witching",
-      "ticker": "AMC",
-      "direction": "LONG",
-      "entryPrice": 3.49,
-      "entryTime": "2026-12-16T15:17:24Z",
-      "exitPrice": null,
-      "exitTime": null,
-      "open": true,
-      "returnPct": 0.03,
-      "qqqReturnPct": null
     },
     {
       "strategy": "Leading Witching",
@@ -193,18 +217,6 @@ window.V3KR_DATA = {
       "strategy": "Leading Witching",
       "ticker": "COIN",
       "direction": "LONG",
-      "entryPrice": 90.83,
-      "entryTime": "2026-12-15T15:17:31Z",
-      "exitPrice": null,
-      "exitTime": null,
-      "open": true,
-      "returnPct": 1.52,
-      "qqqReturnPct": null
-    },
-    {
-      "strategy": "Leading Witching",
-      "ticker": "COIN",
-      "direction": "LONG",
       "entryPrice": 97.82,
       "entryTime": "2026-12-11T15:18:11Z",
       "exitPrice": 90.83,
@@ -224,18 +236,6 @@ window.V3KR_DATA = {
       "open": false,
       "returnPct": -7.0,
       "qqqReturnPct": -2.19
-    },
-    {
-      "strategy": "Leading Witching",
-      "ticker": "GME",
-      "direction": "LONG",
-      "entryPrice": 20.87,
-      "entryTime": "2026-12-14T15:17:08Z",
-      "exitPrice": null,
-      "exitTime": null,
-      "open": true,
-      "returnPct": 1.03,
-      "qqqReturnPct": null
     },
     {
       "strategy": "Leading Witching",
