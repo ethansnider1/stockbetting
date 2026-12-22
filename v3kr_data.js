@@ -1,10 +1,10 @@
 window.V3KR_DATA = {
-  "generatedAt": "2026-12-21T15:35:42Z",
+  "generatedAt": "2026-12-22T15:33:27Z",
   "totalClosed": 51,
   "totalOpen": 0,
   "winRate": 62.7,
   "avgReturnPct": 2.2,
-  "avgQqqReturnPct": 1.58,
+  "avgQqqReturnPct": 1.63,
   "strategies": [
     {
       "strategy": "Leading Witching",
@@ -31,7 +31,7 @@ window.V3KR_DATA = {
       "exitTime": "2026-12-21T15:16:48Z",
       "open": false,
       "returnPct": 2.63,
-      "qqqReturnPct": -0.38
+      "qqqReturnPct": 0.01
     },
     {
       "strategy": "Leading Witching",
@@ -43,7 +43,7 @@ window.V3KR_DATA = {
       "exitTime": "2026-12-21T15:16:47Z",
       "open": false,
       "returnPct": 3.0,
-      "qqqReturnPct": 1.19
+      "qqqReturnPct": 1.59
     },
     {
       "strategy": "Leading Witching",
@@ -55,7 +55,7 @@ window.V3KR_DATA = {
       "exitTime": "2026-12-21T15:16:47Z",
       "open": false,
       "returnPct": 5.03,
-      "qqqReturnPct": 1.19
+      "qqqReturnPct": 1.59
     },
     {
       "strategy": "Leading Witching",
@@ -67,7 +67,7 @@ window.V3KR_DATA = {
       "exitTime": "2026-12-21T15:16:47Z",
       "open": false,
       "returnPct": 1.77,
-      "qqqReturnPct": -0.38
+      "qqqReturnPct": 0.01
     },
     {
       "strategy": "Leading Witching",
@@ -79,7 +79,7 @@ window.V3KR_DATA = {
       "exitTime": "2026-12-21T15:16:46Z",
       "open": false,
       "returnPct": -0.43,
-      "qqqReturnPct": 6.89
+      "qqqReturnPct": 7.31
     },
     {
       "strategy": "Leading Witching",
@@ -91,7 +91,7 @@ window.V3KR_DATA = {
       "exitTime": "2026-12-21T15:16:46Z",
       "open": false,
       "returnPct": 6.2,
-      "qqqReturnPct": 7.79
+      "qqqReturnPct": 8.21
     },
     {
       "strategy": "Leading Witching",
@@ -103,7 +103,7 @@ window.V3KR_DATA = {
       "exitTime": "2026-12-21T15:16:46Z",
       "open": false,
       "returnPct": 1.03,
-      "qqqReturnPct": 5.69
+      "qqqReturnPct": 6.11
     },
     {
       "strategy": "Leading Witching",
